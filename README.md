@@ -45,26 +45,37 @@ The random split alone overstates quality, because the dataset is built from tem
 
 ## Results
 
-*Fill in after running the notebook.*
+All numbers below come from `results/summary.csv` and `results/human_rating_summary.csv`.
 
 | Model | Split | BLEU | chrF | Exact match % | Object kept % | Ending match % |
 |---|---|---|---|---|---|---|
-| LSTM | Random | | | | | |
-| mT5-small | Random | | | | | |
-| LSTM | Unseen object | | | | | |
-| mT5-small | Unseen object | | | | | |
+| LSTM | Random | 98.7 | 99.2 | 97.5 | 96.8 | 98.4 |
+| mT5-small | Random | 99.0 | 99.4 | 98.1 | 96.9 | 98.7 |
+| LSTM | Unseen object | 39.7 | 62.5 | 8.7 | 12.0 | 86.8 |
+| mT5-small | Unseen object | 67.5 | 86.6 | 47.3 | 94.2 | 92.2 |
 
 ![Comparison](results/comparison.png)
 
-**Human rating** (20 unseen-object test inputs, blind A/B, 1 to 5 scale): LSTM fluency __ / meaning __, mT5 fluency __ / meaning __.
+**Human rating** (20 unseen-object test inputs, blind A/B, 1 to 5 scale): LSTM fluency 4.60 / meaning 2.60, mT5 fluency 4.85 / meaning 3.70.
 
 ### Key findings
-- *[e.g. On seen words both models are close (chrF X vs Y).]*
-- *[e.g. On new objects the LSTM keeps the object in only X% of sentences, because a word-level model cannot produce words outside its training vocabulary; mT5 keeps it in Y%.]*
-- *[e.g. Agreement (ending match) is high for both models, so the main gap is in content words.]*
+- On seen words both models are close: chrF 99.2 (LSTM) vs 99.4 (mT5), exact match 97.5% vs 98.1%.
+- On new objects the LSTM keeps the object in only 12.0% of sentences, because a word-level model cannot produce words outside its training vocabulary. mT5 keeps it in 94.2%, and exact match rises from 8.7% to 47.3%.
+- Agreement is high for both models on new objects (ending match 86.8% vs 92.2%), and human fluency is similar (4.60 vs 4.85), so the main gap is in content: human meaning scores are 2.60 vs 3.70.
 
 ### Error analysis
-*[2 to 3 short examples from the predictions files showing typical LSTM and mT5 errors.]*
+Typical errors on the unseen-object split (from `results/*_unseen_obj_predictions.jsonl`).
+
+| Model | Cards | Reference | Prediction | Error |
+|---|---|---|---|---|
+| LSTM | والد + تلاش + پینسل | والد پینسل تلاش کر رہے ہیں۔ | والد تلاش کر رہے ہیں۔ | The new object (pencil) is dropped. |
+| LSTM | میں + کھیلنا + ٹینس | میں ٹینس کھیلنا چاہتا ہوں۔ | میں میں کھیلنا چاہتا ہوں۔ | The subject is repeated in the object slot. |
+| LSTM | نانا جان + شام + جیکٹ | نانا جان شام کے وقت جیکٹ دھونا چاہتے ہیں | نانا جان شام کے وقت جوتا دھونا چاہتے ہیں | A seen object (shoe) replaces the new one (jacket). |
+| mT5 | دادا جان + صبح + جیکٹ | دادا جان صبح کے وقت جیکٹ دھونا چاہتے ہیں | دادا جان صبح کے وقت جائز دھونا چاہتے ہیں | The new word is rebuilt as a similar but wrong word ("permissible"). |
+| mT5 | چھوٹی بہن + کھانا بناتی + ہسپتال | چھوٹی بہن ہسپتال میں کھانا بناتی ہے | چھوٹی بہن ہسپتال پہن کر کھانا بناتی ہے | A place is used with the clothing template ("wearing the hospital"). |
+| mT5 | ماما + ڈرائنگ کرتی + جرابیں | ماما جرابوں کی ڈرائنگ کرتی ہیں | ماما جرابے کی ڈرائنگ کرتی ہیں | Wrong plural inflection of the object. |
+
+The LSTM fails mainly by losing or replacing the new word. mT5 usually keeps the new word but sometimes misspells it or picks the wrong sentence template for an unfamiliar object type.
 
 ## Reproduce
 

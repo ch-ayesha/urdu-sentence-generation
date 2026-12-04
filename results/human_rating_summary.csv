@@ -1,0 +1,3 @@
+model,n,fluency_mean,meaning_mean
+lstm,20,4.6,2.6
+mt5,20,4.85,3.7
