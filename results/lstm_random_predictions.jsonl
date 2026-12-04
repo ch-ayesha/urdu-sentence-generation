@@ -1,0 +1,1184 @@
+{"input": "subject: چھوٹی بہن | verb: کھانا بنانا | object: پسند", "prediction": "چھوٹی بہن کھانا بنانا پسند کرتی ہے", "references": ["چھوٹی بہن کھانا بنانا پسند کرتی ہے"]}
+{"input": "subject: بڑا بھائی | verb: دھونا | object: سکارف", "prediction": "بڑا بھائی سکارف دھونا چاہتا ہے", "references": ["بڑا بھائی سکارف دھونا چاہتا ہے"]}
+{"input": "subject: بابا | verb: پسند نہیں | object: چاول", "prediction": "بابا کو چاول پسند نہیں ہے۔", "references": ["بابا کو چاول پسند نہیں ہے۔"]}
+{"input": "subject: نانی جان | verb: - | object: شلوار", "prediction": "نانی جان شلوار پہن کرکھانا بناتی ہیں", "references": ["نانی جان شلوار پہن کرکھانا بناتی ہیں"]}
+{"input": "subject: میں | verb: کھانا بناتی | object: بابا", "prediction": "میں بابا کے ساتھ کھانا بناتی ہوں", "references": ["میں بابا کے ساتھ کھانا بناتی ہوں"]}
+{"input": "subject: دادی جان | verb: صفائی | object: سائیکل", "prediction": "دادی جان سائیکل کی صفائی کر رہی ہیں", "references": ["دادی جان سائیکل کی صفائی کر رہی ہیں"]}
+{"input": "subject: ماما | verb: پینٹنگ کرتی | object: کوکروچ", "prediction": "ماما کوکروچ کی پینٹنگ کرتی ہیں", "references": ["ماما کوکروچ کی پینٹنگ کرتی ہیں"]}
+{"input": "subject: داداجان | verb: پینٹنگ کرتے | object: رات", "prediction": "داداجان رات کےوقت پینٹنگ کرتے ہیں", "references": ["داداجان رات کےوقت پینٹنگ کرتے ہیں"]}
+{"input": "subject: ناناجان | verb: ساٰٰئیکل چلاتے | object: بس سٹاپ", "prediction": "ناناجان بس سٹاپ پہ ساٰٰئیکل چلاتے ہیں", "references": ["ناناجان بس سٹاپ پہ ساٰٰئیکل چلاتے ہیں"]}
+{"input": "subject: والد | verb: تلاش | object: بلی", "prediction": "والد بلی تلاش کر رہے ہیں۔", "references": ["والد بلی تلاش کر رہے ہیں۔"]}
+{"input": "subject: میں | verb: تلاش | object: جوس", "prediction": "میں جوس تلاش کر رہی ہوں۔", "references": ["میں جوس تلاش کر رہا ہوں۔", "میں جوس تلاش کر رہی ہوں۔"]}
+{"input": "subject: بڑے بھائی | verb: کھیلنا | object: ٹیڈی بیئر", "prediction": "بڑے بھائی ٹیڈی بیئر سے کھیلنا چاہتا ہے۔", "references": ["بڑے بھائی ٹیڈی بیئر سے کھیلنا چاہتا ہے۔"]}
+{"input": "subject: دوست | verb: پسند نہیں | object: ڈبل روٹی", "prediction": "دوست کو ڈبل روٹی پسند نہیں ہے۔", "references": ["دوست کو ڈبل روٹی پسند نہیں ہے۔"]}
+{"input": "subject: ماما | verb: ڈرائنگ کرتی | object: گھر", "prediction": "ماما گھر میں ڈرائنگ کرتی ہیں", "references": ["ماما گھر میں ڈرائنگ کرتی ہیں"]}
+{"input": "subject: دوست | verb: اتارنا | object: ٹوپی", "prediction": "دوست ٹوپی اتارنا چاہتا ہے۔", "references": ["دوست ٹوپی اتارنا چاہتا ہے۔"]}
+{"input": "subject: دادی جان | verb: جانا | object: دادا جان", "prediction": "دادی جان دادا جان کے ساتھ جانا چاہتی ہیں۔", "references": ["دادی جان دادا جان کے ساتھ جانا چاہتی ہیں۔", "دادی جان دادا جان کے پاس جانا چاہتی ہیں۔"]}
+{"input": "subject: بڑا بھائی | verb: پینٹنگ کرتا | object: تتلی", "prediction": "بڑا بھائی تتلی کی پینٹنگ کرتا ہے", "references": ["بڑا بھائی تتلی کی پینٹنگ کرتا ہے"]}
+{"input": "subject: چھوٹی بہن | verb: پہننا | object: شرٹ", "prediction": "چھوٹی بہن شرٹ پہننا چاہتی ہے۔", "references": ["چھوٹی بہن شرٹ پہننا چاہتی ہے۔"]}
+{"input": "subject: دادا | verb: تلاش | object: ہوائی جہاز", "prediction": "دادا ہوائی جہاز تلاش کر رہے ہیں۔", "references": ["دادا ہوائی جہاز تلاش کر رہے ہیں۔"]}
+{"input": "subject: دادا جان | verb: دھونا | object: یونیفارم", "prediction": "دادا جان یونیفارم دھونا چاہتے ہیں", "references": ["دادا جان یونیفارم دھونا چاہتے ہیں"]}
+{"input": "subject: نانی جان | verb: کھانا | object: لنچ باکس", "prediction": "نانی جان اپنا لنچ باکس کھانا چاہتی ہیں۔", "references": ["نانی جان اپنا لنچ باکس کھانا چاہتی ہیں۔"]}
+{"input": "subject: بڑا بھائی | verb: رات | object: بنیان", "prediction": "بڑا بھائی رات کے وقت بنیان دھونا چاہتا ہے", "references": ["بڑا بھائی رات کے وقت بنیان دھونا چاہتا ہے"]}
+{"input": "subject: داداجان | verb: ورزش کرتے | object: گلفز", "prediction": "داداجان گلفز پہن کر ورزش کرتے ہیں", "references": ["داداجان گلفز پہن کر ورزش کرتے ہیں"]}
+{"input": "subject: داداجان | verb: پہننا | object: بنیان", "prediction": "داداجان بنیان پہننا چاہتے ہیں۔", "references": ["داداجان بنیان پہننا چاہتے ہیں۔"]}
+{"input": "subject: چھوٹی بہن | verb: کھانا بناتی | object: دوپہر", "prediction": "چھوٹی بہن دوپہر کا کھانا بناتی ہے", "references": ["چھوٹی بہن دوپہر کا کھانا بناتی ہے"]}
+{"input": "subject: بڑا بھائی | verb: ورزش کرتا | object: بازار", "prediction": "بڑا بھائی بازار میں ورزش کرتا ہے", "references": ["بڑا بھائی بازار میں ورزش کرتا ہے"]}
+{"input": "subject: دادی | verb: خریدنا | object: روٹی", "prediction": "دادی روٹی خریدنا چاہتی ہیں۔", "references": ["دادی روٹی خریدنا چاہتی ہیں۔"]}
+{"input": "subject: داداجان | verb: ناک | object: درد", "prediction": "داداجان کے ناک میں درد ہو رہا ہے۔", "references": ["داداجان کے ناک میں درد ہو رہا ہے۔"]}
+{"input": "subject: میں | verb: تیرتا | object: ٹی وی روم", "prediction": "میں ٹی وی روم میں تیرتا ہوں", "references": ["میں ٹی وی روم میں تیرتا ہوں", "میں ٹی وی روم میں تیرتی ہوں"]}
+{"input": "subject: ڈاکٹر | verb: - | object: ہسپتال", "prediction": "ڈاکٹر ہسپتال میں ہیں۔", "references": ["ڈاکٹر ہسپتال میں ہیں۔"]}
+{"input": "subject: دوست | verb: ڈرائنگ کرتے | object: بس سٹاپ", "prediction": "دوست بس سٹاپ پہ ڈرائنگ کرتے ہیں", "references": ["دوست بس سٹاپ پہ ڈرائنگ کرتے ہیں"]}
+{"input": "subject: ماما | verb: - | object: پاستا", "prediction": "ماما کو پاستا چاہیے۔", "references": ["ماما کو پاستا چاہیے۔"]}
+{"input": "subject: نانی جان | verb: اتارنا | object: اسکارف", "prediction": "نانی جان اسکارف اتارنا چاہتی ہیں۔", "references": ["نانی جان اسکارف اتارنا چاہتی ہیں۔"]}
+{"input": "subject: چھوٹی بہن | verb: ساٰٰئیکل چلاتی | object: ہسپتال", "prediction": "چھوٹی بہن ہسپتال میں سائیکل چلاتی ہے", "references": ["چھوٹی بہن ہسپتال میں سائیکل چلاتی ہے"]}
+{"input": "subject: بابا | verb: اتارنا | object: جیکٹ", "prediction": "بابا جیکٹ اتارنا چاہتے ہیں۔", "references": ["بابا جیکٹ اتارنا چاہتے ہیں۔"]}
+{"input": "subject: لڑکی | verb: ڈرائنگ کرتی | object: کتا", "prediction": "لڑکی کتے کی ڈرائنگ کرتی ہے", "references": ["لڑکی کتے کی ڈرائنگ کرتی ہے"]}
+{"input": "subject: دادی جان | verb: - | object: پینٹ", "prediction": "دادی جان پینٹ پہن کرکھانا بناتی ہیں", "references": ["دادی جان پینٹ پہن کرکھانا بناتی ہیں"]}
+{"input": "subject: دادی جان | verb: ڈرائنگ کرتی | object: ٹوپی", "prediction": "دادی جان ٹوپی کی ڈرائنگ کرتی ہیں", "references": ["دادی جان ٹوپی کی ڈرائنگ کرتی ہیں"]}
+{"input": "subject: میں | verb: تلاش | object: ٹافی", "prediction": "میں ٹافی تلاش کر رہی ہوں۔", "references": ["میں ٹافی تلاش کر رہا ہوں۔", "میں ٹافی تلاش کر رہی ہوں۔"]}
+{"input": "subject: داداجان | verb: پینٹنگ کرتے | object: چیونٹی", "prediction": "داداجان چیونٹی کی پینٹنگ کرتے ہیں", "references": ["داداجان چیونٹی کی پینٹنگ کرتے ہیں"]}
+{"input": "subject: بچہ | verb: - | object: پانی کا گلاس", "prediction": "بچہ کو پانی کا گلاس چاہیے۔", "references": ["بچہ کو پانی کا گلاس چاہیے۔"]}
+{"input": "subject: ٹیچر | verb: ساٰٰئیکل چلاتا | object: سینڈوچ", "prediction": "ٹیچر سینڈوچ کھا کر سائیکل چلاتا ہے", "references": ["ٹیچر سینڈوچ کھا کر سائیکل چلاتا ہے"]}
+{"input": "subject: میں | verb: پہننا | object: جوتے", "prediction": "میں جوتے پہننا چاہتا ہوں۔", "references": ["میں جوتے پہننا چاہتا ہوں۔"]}
+{"input": "subject: بچہ | verb: جانا | object: ڈاکٹر", "prediction": "بچہ ڈاکٹر کے ساتھ جانا چاہتا ہے۔", "references": ["بچہ ڈاکٹر کے ساتھ جانا چاہتا ہے۔", "بچہ ڈاکٹر کے پاس جانا چاہتا ہے۔"]}
+{"input": "subject: میں | verb: پسند نہیں | object: کافی", "prediction": "میں کافی پسند نہیں کرتا ہوں۔", "references": ["میں کافی پسند نہیں کرتا ہوں۔"]}
+{"input": "subject: چھوٹا بھائی | verb: رات | object: جوتا", "prediction": "چھوٹا بھائی رات کے وقت جوتا دھونا چاہتا ہے", "references": ["چھوٹا بھائی رات کے وقت جوتا دھونا چاہتا ہے"]}
+{"input": "subject: چھوٹی بہن | verb: کھیلنا | object: ٹی وی", "prediction": "چھوٹی بہن ٹی وی سے کھیلنا چاہتی ہے۔", "references": ["چھوٹی بہن ٹی وی سے کھیلنا چاہتی ہے۔"]}
+{"input": "subject: بڑی بہن | verb: پینٹنگ کرتی | object: شرٹ", "prediction": "بڑی بہن شرٹ کی پینٹنگ کرتی ہے", "references": ["بڑی بہن شرٹ کی پینٹنگ کرتی ہے"]}
+{"input": "subject: ناناجان | verb: پسند نہیں | object: برگر", "prediction": "ناناجان کو برگر پسند نہیں ہے۔", "references": ["ناناجان کو برگر پسند نہیں ہے۔"]}
+{"input": "subject: چھوٹا بھائی | verb: ورزش کرتا | object: سینڈوچ", "prediction": "چھوٹا بھائی سینڈوچ کھا کر ورزش کرتا ہے", "references": ["چھوٹا بھائی سینڈوچ کھا کر ورزش کرتا ہے"]}
+{"input": "subject: بابا | verb: ساٰٰئیکل چلاتے | object: میکرونی", "prediction": "بابا میکرونی کھا کر ساٰٰئیکل چلاتے ہیں", "references": ["بابا میکرونی کھا کر ساٰٰئیکل چلاتے ہیں"]}
+{"input": "subject: بچہ | verb: - | object: شلوار", "prediction": "بچہ شلوار پہن کرکھانا بناتا ہے", "references": ["بچہ شلوار پہن کرکھانا بناتا ہے"]}
+{"input": "subject: ماما | verb: رات | object: جوتا", "prediction": "ماما رات کے وقت جوتا دھونا چاہتی ہیں", "references": ["ماما رات کے وقت جوتا دھونا چاہتی ہیں"]}
+{"input": "subject: لڑکی | verb: سینڈوچ | object: -", "prediction": "لڑکی سینڈوچ بناتی ہے", "references": ["لڑکی سینڈوچ بناتی ہے"]}
+{"input": "subject: بڑی بہن | verb: بازو | object: درد", "prediction": "بڑی بہن کے بازو میں درد ہو رہا ہے۔", "references": ["بڑی بہن کے بازو میں درد ہو رہا ہے۔"]}
+{"input": "subject: ٹیچر | verb: کھیلنا | object: سٹیشن", "prediction": "ٹیچر سٹیشن میں کھیلنا چاہتی ہیں۔", "references": ["ٹیچر سٹیشن میں کھیلنا چاہتی ہیں۔"]}
+{"input": "subject: بابا | verb: گرنا | object: کار", "prediction": "بابا کار سے گرگئے", "references": ["بابا کار سے گرگئے"]}
+{"input": "subject: ڈاکٹر | verb: کھانا بناتا | object: بیڈ روم", "prediction": "ڈاکٹر بیڈ روم میں کھانا بناتا ہے", "references": ["ڈاکٹر بیڈ روم میں کھانا بناتا ہے"]}
+{"input": "subject: مجھے | verb: ہاتھ | object: درد", "prediction": "مجھے ہاتھ میں درد ہو رہا ہے۔", "references": ["مجھے ہاتھ میں درد ہو رہا ہے۔"]}
+{"input": "subject: بڑے بھائی | verb: پہننا | object: اسکرٹ", "prediction": "بڑے بھائی اسکرٹ پہننا چاہتا ہے۔", "references": ["بڑے بھائی اسکرٹ پہننا چاہتا ہے۔"]}
+{"input": "subject: بابا | verb: - | object: شوز", "prediction": "بابا شوز پہن کرکھانا بناتے ہیں", "references": ["بابا شوز پہن کرکھانا بناتے ہیں"]}
+{"input": "subject: دادی جان | verb: صفائی | object: گھر", "prediction": "دادی جان گھر کی صفائی کر رہی ہیں", "references": ["دادی جان گھر کی صفائی کر رہی ہیں"]}
+{"input": "subject: دادی | verb: تلاش | object: ٹینس", "prediction": "دادی ٹینس تلاش کر رہی ہیں۔", "references": ["دادی ٹینس تلاش کر رہی ہیں۔"]}
+{"input": "subject: دادا | verb: خریدنا | object: رنگین پنسل", "prediction": "دادا رنگین پنسل خریدنا چاہتے ہیں۔", "references": ["دادا رنگین پنسل خریدنا چاہتے ہیں۔"]}
+{"input": "subject: بڑی بہن | verb: پسند | object: چاکلیٹ", "prediction": "بڑی بہن کو چاکلیٹ پسند ہے۔", "references": ["بڑی بہن کو چاکلیٹ پسند ہے۔"]}
+{"input": "subject: چھوٹی بہن | verb: پسند | object: پاستا", "prediction": "چھوٹی بہن کو پاستا پسند ہے۔", "references": ["چھوٹی بہن کو پاستا پسند ہے۔"]}
+{"input": "subject: داداجان | verb: بازو | object: درد", "prediction": "داداجان کے بازو میں درد ہو رہا ہے۔", "references": ["داداجان کے بازو میں درد ہو رہا ہے۔"]}
+{"input": "subject: میں | verb: ڈرائنگ کرتا | object: بازار", "prediction": "میں بازار میں ڈرائنگ کرتا ہوں", "references": ["میں بازار میں ڈرائنگ کرتا ہوں", "میں بازار میں ڈرائنگ کرتی ہوں"]}
+{"input": "subject: ماما | verb: پسند | object: انڈا", "prediction": "ماما کو انڈا پسند ہے۔", "references": ["ماما کو انڈا پسند ہے۔"]}
+{"input": "subject: چھوٹی بہن | verb: تیرتی | object: ٹی وی روم", "prediction": "چھوٹی بہن ٹی وی روم میں تیرتی ہے", "references": ["چھوٹی بہن ٹی وی روم میں تیرتی ہے"]}
+{"input": "subject: میں | verb: دھونا | object: بال", "prediction": "میں بال دھونا چاہتا ہوں", "references": ["میں بال دھونا چاہتا ہوں", "میں بال دھونا چاہتی ہوں"]}
+{"input": "subject: ماما | verb: - | object: پیزا", "prediction": "ماما کو پیزا چاہیے۔", "references": ["ماما کو پیزا چاہیے۔"]}
+{"input": "subject: بڑا بھائی | verb: پینٹنگ کرتا | object: شام", "prediction": "بڑا بھائی شام کےوقت پینٹنگ کرتا ہے", "references": ["بڑا بھائی شام کےوقت پینٹنگ کرتا ہے"]}
+{"input": "subject: دوست | verb: - | object: جرابیں", "prediction": "دوست جرابیں پہن کرکھانا بناتے ہیں", "references": ["دوست جرابیں پہن کرکھانا بناتے ہیں"]}
+{"input": "subject: ٹیچر | verb: کھیلنا | object: گھر", "prediction": "ٹیچر گھر میں کھیلنا چاہتی ہیں۔", "references": ["ٹیچر گھر میں کھیلنا چاہتی ہیں۔"]}
+{"input": "subject: بڑے بھائی | verb: جانا | object: دوپہر", "prediction": "بڑے بھائی دوپہر کو جانا چاہتا ہے۔", "references": ["بڑے بھائی دوپہر کو جانا چاہتا ہے۔"]}
+{"input": "subject: بڑی بہن | verb: ساٰٰئیکل چلاتی | object: پیزا", "prediction": "بڑی بہن پیزا کھا کر سائیکل چلاتی ہے", "references": ["بڑی بہن پیزا کھا کر سائیکل چلاتی ہے"]}
+{"input": "subject: لڑکا | verb: ساٰٰئیکل چلاتا | object: ٹوفی", "prediction": "لڑکا ٹوفی کھا کر سائیکل چلاتا ہے", "references": ["لڑکا ٹوفی کھا کر سائیکل چلاتا ہے"]}
+{"input": "subject: بڑی بہن | verb: ورزش کرتی | object: پینٹ", "prediction": "بڑی بہن پینٹ پہن کر ورزش کرتی ہے", "references": ["بڑی بہن پینٹ پہن کر ورزش کرتی ہے"]}
+{"input": "subject: بچہ | verb: تیرنا | object: پسند نہیں", "prediction": "بچہ تیرنا پسند نہیں کرتا ہے", "references": ["بچہ تیرنا پسند نہیں کرتا ہے"]}
+{"input": "subject: بچہ | verb: ورزش کرتا | object: قمیص", "prediction": "بچہ قمیص پہن کر ورزش کرتا ہے", "references": ["بچہ قمیص پہن کر ورزش کرتا ہے"]}
+{"input": "subject: بڑی بہن | verb: ساٰٰئیکل چلاتی | object: باتھ روم", "prediction": "بڑی بہن باتھ روم میں سائیکل چلاتی ہے", "references": ["بڑی بہن باتھ روم میں سائیکل چلاتی ہے"]}
+{"input": "subject: بابا | verb: صفائی | object: سکول", "prediction": "بابا سکول کی صفائی کر رہے ہیں", "references": ["بابا سکول کی صفائی کر رہے ہیں"]}
+{"input": "subject: بچہ | verb: تیرتا | object: باتھ روم", "prediction": "بچہ باتھ روم میں تیرتا ہے", "references": ["بچہ باتھ روم میں تیرتا ہے"]}
+{"input": "subject: نانی جان | verb: کھیلنا | object: سٹیشن", "prediction": "نانی جان سٹیشن میں کھیلنا چاہتی ہیں۔", "references": ["نانی جان سٹیشن میں کھیلنا چاہتی ہیں۔"]}
+{"input": "subject: ناناجان | verb: ڈرائنگ کرتے | object: کبوتر", "prediction": "ناناجان کبوتر کی ڈرائنگ کرتے ہیں", "references": ["ناناجان کبوتر کی ڈرائنگ کرتے ہیں"]}
+{"input": "subject: چھوٹا بھائی | verb: اسکیٹنگ کرتا | object: ڈبل روٹی", "prediction": "چھوٹا بھائی ڈبل روٹی کھا کر اسکیٹنگ کرتا ہے", "references": ["چھوٹا بھائی ڈبل روٹی کھا کر اسکیٹنگ کرتا ہے"]}
+{"input": "subject: لڑکا | verb: صفائی | object: سٹیشن", "prediction": "لڑکا سٹیشن کی صفائی کر رہا ہے", "references": ["لڑکا سٹیشن کی صفائی کر رہا ہے"]}
+{"input": "subject: لڑکی | verb: صفائی | object: رات", "prediction": "لڑکی رات سے صفائی کر رہی ہے", "references": ["لڑکی رات سے صفائی کر رہی ہے"]}
+{"input": "subject: لڑکی | verb: ساٰٰئیکل چلاتی | object: سکرٹ", "prediction": "لڑکی سکرٹ پہن کر سائیکل چلاتی ہے", "references": ["لڑکی سکرٹ پہن کر سائیکل چلاتی ہے"]}
+{"input": "subject: میں | verb: پسند | object: بلی", "prediction": "میں بلی پسند کرتا ہوں", "references": ["میں بلی پسند کرتا ہوں"]}
+{"input": "subject: لڑکا | verb: ڈرائنگ کرتا | object: پارک", "prediction": "لڑکا پارک میں ڈرائنگ کرتا ہے", "references": ["لڑکا پارک میں ڈرائنگ کرتا ہے"]}
+{"input": "subject: نانا جان | verb: تیرتے | object: بازار", "prediction": "نانا جان بازار میں تیرتے ہیں", "references": ["نانا جان بازار میں تیرتے ہیں"]}
+{"input": "subject: بچہ | verb: پہننا | object: اسکارف", "prediction": "بچہ اسکارف پہننا چاہتا ہے۔", "references": ["بچہ اسکارف پہننا چاہتا ہے۔"]}
+{"input": "subject: لڑکی | verb: ساٰٰئیکل چلاتی | object: چائے", "prediction": "لڑکی چائے پی کر سائیکل چلاتی ہے", "references": ["لڑکی چائے پی کر ساٰٰئیکل چلاتی ہے"]}
+{"input": "subject: ناناجان | verb: ساٰٰئیکل چلاتے | object: آ ئسکریم", "prediction": "ناناجان آ ئسکریم کھا کرساٰٰئیکل چلاتے ہیں", "references": ["ناناجان آ ئسکریم کھا کرساٰٰئیکل چلاتے ہیں"]}
+{"input": "subject: بڑا بھائی | verb: کھانا بناتا | object: صبح", "prediction": "بڑا بھائی صبح کا کھانا بناتا ہے", "references": ["چھوٹا بھائی گاجر کا حلوہ بناتا ہے"]}
+{"input": "subject: دادی جان | verb: جانا | object: بڑے بھائی", "prediction": "دادی جان بڑے بھائی کے ساتھ جانا چاہتی ہیں۔", "references": ["دادی جان بڑے بھائی کے ساتھ جانا چاہتی ہیں۔", "دادی جان بڑے بھائی کے پاس جانا چاہتی ہیں۔"]}
+{"input": "subject: چھوٹا بھائی | verb: دکھی | object: -", "prediction": "چھوٹا بھائی دکھی ہے۔", "references": ["چھوٹا بھائی دکھی ہے۔"]}
+{"input": "subject: داداجان | verb: گرنا | object: پانی", "prediction": "داداجان پانی پیتے ہوئے گرگئے", "references": ["داداجان پانی پیتے ہوئے گرگئے"]}
+{"input": "subject: بڑی بہن | verb: - | object: جیم", "prediction": "بڑی بہن کو جیم چاہیے۔", "references": ["بڑی بہن کو جیم چاہیے۔"]}
+{"input": "subject: دادی جان | verb: جانا | object: نانی جان", "prediction": "دادی جان نانی جان کے ساتھ جانا چاہتی ہیں۔", "references": ["دادی جان نانی جان کے ساتھ جانا چاہتی ہیں۔", "دادی جان نانی جان کے پاس جانا چاہتی ہیں۔"]}
+{"input": "subject: بچہ | verb: پینٹنگ کرتا | object: قمیص", "prediction": "بچہ قمیص کی پینٹنگ کرتا ہے", "references": ["بچہ قمیص کی پینٹنگ کرتا ہے"]}
+{"input": "subject: بڑی بہن | verb: جوس | object: -", "prediction": "بڑی بہن جوس بناتی ہے", "references": ["بڑی بہن جوس بناتی ہے"]}
+{"input": "subject: بڑے بھائی | verb: کھیلنا | object: چڑیاگھر", "prediction": "بڑے بھائی چڑیاگھر میں کھیلنا چاہتا ہے۔", "references": ["بڑے بھائی چڑیاگھر میں کھیلنا چاہتا ہے۔"]}
+{"input": "subject: نانی جان | verb: ورزش کرتی | object: پانی", "prediction": "نانی جان پانی پی کر ورزش کرتی ہیں", "references": ["نانی جان پانی پی کر ورزش کرتی ہیں"]}
+{"input": "subject: بڑی بہن | verb: جانا | object: ہسپتال", "prediction": "بڑی بہن ہسپتال جانا چاہتی ہے۔", "references": ["بڑی بہن ہسپتال جانا چاہتی ہے۔"]}
+{"input": "subject: دوست | verb: اسکیٹنگ کرتے | object: باتھ روم", "prediction": "دوست باتھ روم میں اسکیٹنگ کرتے ہیں", "references": ["دوست باتھ روم میں اسکیٹنگ کرتے ہیں"]}
+{"input": "subject: دوست | verb: ڈرائنگ کرتے | object: چھپکلی", "prediction": "دوست چھپکلی کی ڈرائنگ کرتے ہیں", "references": ["دوست چھپکلی کی ڈرائنگ کرتے ہیں"]}
+{"input": "subject: لڑکی | verb: کھانا بناتی | object: لڑکا", "prediction": "لڑکی لڑکے کے ساتھ کھانا بناتی ہے", "references": ["لڑکی لڑکے کے ساتھ کھانا بناتی ہے"]}
+{"input": "subject: ماما | verb: کھانا بناتی | object: کیچن", "prediction": "ماما کیچن میں کھانا بناتی ہیں", "references": ["ماما کیچن میں کھانا بناتی ہیں"]}
+{"input": "subject: میں | verb: پینا | object: جوس", "prediction": "میں جوس پینا چاہتا ہوں۔", "references": ["میں جوس پینا چاہتا ہوں۔", "میں جوس پینا چاہتی ہوں۔"]}
+{"input": "subject: میں | verb: - | object: چاول", "prediction": "میں چاول کھانا چاہتا ہوں۔", "references": ["میں چاول کھانا چاہتا ہوں۔"]}
+{"input": "subject: نانی جان | verb: گرنا | object: کشتی", "prediction": "نانی جان کشتی سے گرگئیں", "references": ["نانی جان کشتی سے گرگئیں"]}
+{"input": "subject: چھو ٹا بھائی | verb: اتارنا | object: بنیان", "prediction": "چھو ٹا بھائی بنیان اتارنا چاہتا ہے۔", "references": ["چھو ٹا بھائی بنیان اتارنا چاہتا ہے۔"]}
+{"input": "subject: چھوٹا بھائی | verb: ورزش کرتا | object: دوپہر", "prediction": "چھوٹا بھائی دوپہر کے وقت ورزش کرتا ہے", "references": ["چھوٹا بھائی دوپہر کے وقت ورزش کرتا ہے"]}
+{"input": "subject: چھوٹا بھائی | verb: ڈرائنگ کرتا | object: بنیان", "prediction": "چھوٹا بھائی بنیان کی ڈرائنگ کرتا ہے", "references": ["چھوٹا بھائی بنیان کی ڈرائنگ کرتا ہے"]}
+{"input": "subject: بڑی بہن | verb: تیرتی | object: شلوار", "prediction": "بڑی بہن شلوار پہن کرتیرتی ہے", "references": ["بڑی بہن شلوار پہن کرتیرتی ہے"]}
+{"input": "subject: بچہ | verb: صفائی | object: بوٹ", "prediction": "بچہ بوٹ کی صفائی کر رہا ہے", "references": ["بچہ بوٹ کی صفائی کر رہا ہے"]}
+{"input": "subject: بابا | verb: پینٹنگ کرتے | object: کتا", "prediction": "بابا کتے کی پینٹنگ کرتے ہیں", "references": ["بابا کتے کی پینٹنگ کرتے ہیں"]}
+{"input": "subject: دادی جان | verb: صفائی | object: ہوائی جہاز", "prediction": "دادی جان ہوائی جہاز کی صفائی کر رہی ہیں", "references": ["دادی جان ہوائی جہاز کی صفائی کر رہی ہیں"]}
+{"input": "subject: میں | verb: ورزش کرتا | object: شوز", "prediction": "میں شوز پہن کر ورزش کرتا ہوں", "references": ["میں شوز پہن کر ورزش کرتا ہوں"]}
+{"input": "subject: امی | verb: الٹی | object: -", "prediction": "مجھےالٹی کو الٹی آ رہی ہے", "references": ["امی کو الٹی آ رہی ہے"]}
+{"input": "subject: میں | verb: صفائی | object: چڑیاگھر", "prediction": "میں چڑیاگھر کی صفائی کر رہی ہوں", "references": ["میں چڑیاگھر کی صفائی کر رہا ہوں", "میں چڑیاگھر کی صفائی کر رہی ہوں"]}
+{"input": "subject: دادا | verb: خریدنا | object: شارپنر", "prediction": "دادا شارپنر خریدنا چاہتے ہیں۔", "references": ["دادا شارپنر خریدنا چاہتے ہیں۔"]}
+{"input": "subject: دوست | verb: خریدنا | object: دوپٹہ", "prediction": "دوست دوپٹہ خریدنا چاہتا ہے۔", "references": ["دوست دوپٹہ خریدنا چاہتا ہے۔"]}
+{"input": "subject: نانی جان | verb: گرنا | object: چاکلیٹ", "prediction": "نانی جان چاکلیٹ کھاتے ہوئے گرگئیں", "references": ["نانی جان چاکلیٹ کھاتے ہوئے گرگئیں"]}
+{"input": "subject: چھوٹی بہن | verb: ڈرائنگ کرتی | object: گھر", "prediction": "چھوٹی بہن گھر میں ڈرائنگ کرتی ہے", "references": ["چھوٹی بہن گھر میں ڈرائنگ کرتی ہے"]}
+{"input": "subject: ماما | verb: پینا | object: پانی", "prediction": "ماما پانی پینا چاہتی ہیں۔", "references": ["ماما پانی پینا چاہتی ہیں۔"]}
+{"input": "subject: نانی جان | verb: کھیلنا | object: بیڈ روم", "prediction": "نانی جان بیڈ روم میں کھیلنا چاہتی ہیں۔", "references": ["نانی جان بیڈ روم میں کھیلنا چاہتی ہیں۔"]}
+{"input": "subject: نانی جان | verb: ساٰٰئیکل چلاتی | object: ڈبل روٹی", "prediction": "نانی جان ڈبل روٹی کھا کر ساٰٰئیکل چلاتی ہیں", "references": ["نانی جان ڈبل روٹی کھا کر ساٰٰئیکل چلاتی ہیں"]}
+{"input": "subject: میں | verb: کھانا بنانا | object: مزے دار", "prediction": "میں ہر ہفتے کچھ مزے داربناتی ہوں", "references": ["میں ہر ہفتے کچھ مزے داربناتا ہوں"]}
+{"input": "subject: لڑکا | verb: ورزش کرتا | object: چاول", "prediction": "لڑکا چائے کھا کر ورزش کرتا ہے", "references": ["لڑکا چائے کھا کر ورزش کرتا ہے"]}
+{"input": "subject: لڑکی | verb: ڈرائنگ کرتی | object: پپی", "prediction": "لڑکی پپی کی ڈرائنگ کرتی ہے", "references": ["لڑکی پپی کی ڈرائنگ کرتی ہے"]}
+{"input": "subject: داداجان | verb: ورزش کرتے | object: شرٹ", "prediction": "داداجان شرٹ پہن کر ورزش کرتے ہیں", "references": ["داداجان شرٹ پہن کر ورزش کرتے ہیں"]}
+{"input": "subject: لڑکا | verb: صفائی | object: ٹا ءلٹ", "prediction": "لڑکا ٹا ءلٹ کی صفائی کر رہا ہے", "references": ["لڑکا ٹا ءلٹ کی صفائی کر رہا ہے"]}
+{"input": "subject: بڑی بہن | verb: کھانا بناتی | object: سکول", "prediction": "بڑی بہن سکول میں کھانا بناتی ہے", "references": ["بڑی بہن سکول میں کھانا بناتی ہے"]}
+{"input": "subject: ڈاکٹر | verb: پسند نہیں | object: ڈبل روٹی جیم", "prediction": "ڈاکٹر کو ڈبل روٹی جیم پسند نہیں ہے۔", "references": ["ڈاکٹر کو ڈبل روٹی جیم پسند نہیں ہے۔"]}
+{"input": "subject: نانا جان | verb: جیم | object: -", "prediction": "نانا جان جیم بناتے ہیں", "references": ["نانا جان جیم بناتے ہیں"]}
+{"input": "subject: بڑے بھائی | verb: جانا | object: باتھ روم", "prediction": "بڑے بھائی باتھ روم جانا چاہتا ہے۔", "references": ["بڑے بھائی باتھ روم جانا چاہتا ہے۔"]}
+{"input": "subject: لڑکا | verb: اسکیٹنگ کرتا | object: آ ئسکریم", "prediction": "لڑکا آ ئسکریم کھا کر اسکیٹنگ کرتا ہے", "references": ["لڑکا آ ئسکریم کھا کر اسکیٹنگ کرتا ہے"]}
+{"input": "subject: داداجان | verb: پینٹنگ کرتے | object: چھپکلی", "prediction": "داداجان چھپکلی کی پینٹنگ کرتے ہیں", "references": ["داداجان چھپکلی کی پینٹنگ کرتے ہیں"]}
+{"input": "subject: ناناجان | verb: پسند نہیں | object: پانی", "prediction": "ناناجان کو پانی پسند نہیں ہے۔", "references": ["ناناجان کو پانی پسند نہیں ہے۔"]}
+{"input": "subject: بڑا بھائی | verb: ڈرائنگ کرتا | object: بلی", "prediction": "بڑا بھائی بلی کی ڈرائنگ کرتا ہے", "references": ["بڑا بھائی بلی کی ڈرائنگ کرتا ہے"]}
+{"input": "subject: چھوٹی بہن | verb: ساٰٰئیکل چلاتی | object: دوپہر", "prediction": "چھوٹی بہن دوپہر کے وقت سائیکل چلاتی ہے", "references": ["چھوٹی بہن دوپہر کے وقت سائیکل چلاتی ہے"]}
+{"input": "subject: بابا | verb: جانا | object: دادی جان", "prediction": "بابا دادی جان کے ساتھ جانا چاہتے ہیں۔", "references": ["بابا دادی جان کے ساتھ جانا چاہتے ہیں۔", "بابا دادی جان کے پاس جانا چاہتے ہیں۔"]}
+{"input": "subject: بڑا بھائی | verb: خریدنا | object: گیند", "prediction": "بڑا بھائی گیند خریدنا چاہتا ہے۔", "references": ["بڑا بھائی گیند خریدنا چاہتا ہے۔"]}
+{"input": "subject: میں | verb: کھانا بناتی | object: سکارف", "prediction": "میں سکارف پہن کر ساٰٰئیکل چلاتی ہوں", "references": ["میں سکارف پہن کرکھانا بناتی ہوں"]}
+{"input": "subject: نانی جان | verb: پینٹنگ کرتی | object: چڑیاگھر", "prediction": "نانی جان چڑیاگھر میں پینٹنگ کرتی ہیں", "references": ["نانی جان چڑیاگھر میں پینٹنگ کرتی ہیں"]}
+{"input": "subject: داداجان | verb: پہننا | object: یونیفارم", "prediction": "داداجان یونیفارم پہننا چاہتے ہیں۔", "references": ["داداجان یونیفارم پہننا چاہتے ہیں۔"]}
+{"input": "subject: ڈاکٹر | verb: ٹوفی | object: -", "prediction": "ڈاکٹر ٹوفی بناتا ہے", "references": ["ڈاکٹر ٹوفی بناتا ہے"]}
+{"input": "subject: بڑی بہن | verb: - | object: جرابیں", "prediction": "بڑی بہن جرابیں پہن کرکھانا بناتی ہے", "references": ["بڑی بہن جرابیں پہن کرکھانا بناتی ہے"]}
+{"input": "subject: دادا | verb: تلاش | object: سبزیاں", "prediction": "دادا سبزیاں تلاش کر رہے ہیں۔", "references": ["دادا سبزیاں تلاش کر رہے ہیں۔"]}
+{"input": "subject: چھوٹی بہن | verb: ساٰٰئیکل چلاتی | object: پینٹ", "prediction": "چھوٹی بہن پینٹ پہن کر سائیکل چلاتی ہے", "references": ["چھوٹی بہن پینٹ پہن کر سائیکل چلاتی ہے"]}
+{"input": "subject: چھوٹا بھائی | verb: ورزش کرتا | object: کیچن", "prediction": "چھوٹا بھائی کیچن میں ورزش کرتا ہے", "references": ["چھوٹا بھائی کیچن میں ورزش کرتا ہے"]}
+{"input": "subject: بچہ | verb: کھانا | object: سینڈوچ", "prediction": "بچہ سینڈوچ کھانا چاہتا ہوں۔", "references": ["بچہ سینڈوچ کھانا چاہتا ہوں۔"]}
+{"input": "subject: ناناجان | verb: ورزش کرتے | object: پینٹ", "prediction": "ناناجان پینٹ پہن کر ورزش کرتے ہیں", "references": ["ناناجان پینٹ پہن کر ورزش کرتے ہیں"]}
+{"input": "subject: بڑا بھائی | verb: دھونا | object: جوتا", "prediction": "بڑا بھائی جوتا دھونا چاہتا ہے", "references": ["بڑا بھائی جوتا دھونا چاہتا ہے"]}
+{"input": "subject: لڑکا | verb: اسکیٹنگ کرتا | object: ٹوفی", "prediction": "لڑکا ٹوفی کھا کر اسکیٹنگ کرتا ہے", "references": ["لڑکا ٹوفی کھا کر اسکیٹنگ کرتا ہے"]}
+{"input": "subject: بڑی بہن | verb: اسکیٹنگ کرتی | object: جرابیں", "prediction": "بڑی بہن جرابیں پہن کر اسکیٹنگ کرتی ہے", "references": ["بڑی بہن جرابیں پہن کر اسکیٹنگ کرتی ہے"]}
+{"input": "subject: ڈاکٹر | verb: کھانا بناتا | object: لڑکا", "prediction": "ڈاکٹر لڑکے کے ساتھ کھانا بناتا ہے", "references": ["ڈاکٹر لڑکے کے ساتھ کھانا بناتا ہے"]}
+{"input": "subject: بڑی بہن | verb: ساٰٰئیکل چلاتی | object: سوپ", "prediction": "بڑی بہن سوپ پی کر سائیکل چلاتی ہے", "references": ["بڑی بہن سوپ پی کر سائیکل چلاتی ہے"]}
+{"input": "subject: ٹیچر | verb: ورزش کرتا | object: آ ئسکریم", "prediction": "ٹیچر آ ئسکریم کھا کر ورزش کرتا ہے", "references": ["ٹیچر آ ئسکریم کھا کر ورزش کرتا ہے"]}
+{"input": "subject: ماما | verb: - | object: یونیفارم", "prediction": "ماما یونیفارم پہن کرکھانا بناتی ہیں", "references": ["ماما یونیفارم پہن کرکھانا بناتی ہیں"]}
+{"input": "subject: بابا | verb: جانا | object: کچن", "prediction": "بابا کچن جانا چاہتے ہیں۔", "references": ["بابا کچن جانا چاہتے ہیں۔"]}
+{"input": "subject: چھوٹی بہن | verb: ورزش کرتی | object: چڑیاگھر", "prediction": "چھوٹی بہن چڑیاگھر میں ورزش کرتی ہے", "references": ["چھوٹی بہن چڑیاگھر میں ورزش کرتی ہے"]}
+{"input": "subject: چھوٹا بھائی | verb: اسکیٹنگ کرتا | object: ہسپتال", "prediction": "چھوٹا بھائی ہسپتال میں اسکیٹنگ کرتا ہے", "references": ["چھوٹا بھائی ہسپتال میں اسکیٹنگ کرتا ہے"]}
+{"input": "subject: نانی جان | verb: صبح | object: بنیان", "prediction": "نانی جان صبح کے وقت بنیان دھونا چاہتی ہیں", "references": ["نانی جان صبح کے وقت بنیان دھونا چاہتی ہیں"]}
+{"input": "subject: دادی | verb: تلاش | object: موزے", "prediction": "دادی موزے تلاش کر رہی ہیں۔", "references": ["دادی موزے تلاش کر رہی ہیں۔"]}
+{"input": "subject: بڑی بہن | verb: - | object: کافی", "prediction": "بڑی بہن کو کافی چاہیے۔", "references": ["بڑی بہن کو کافی چاہیے۔"]}
+{"input": "subject: میں | verb: اسکیٹنگ کرتا | object: سوپ", "prediction": "میں سوپ پی کر اسکیٹنگ کرتا ہوں", "references": ["میں سوپ پی کر اسکیٹنگ کرتا ہوں"]}
+{"input": "subject: دادی جان | verb: نزلہ زکام | object: -", "prediction": "دادی جان کو نزلہ زکام ہے۔", "references": ["دادی جان کو نزلہ زکام ہے۔"]}
+{"input": "subject: بڑا بھائی | verb: ڈرائنگ کرتا | object: رات", "prediction": "بڑا بھائی رات کےوقت ڈرائنگ کرتا ہے", "references": ["بڑا بھائی رات کےوقت ڈرائنگ کرتا ہے"]}
+{"input": "subject: بڑا بھائی | verb: ورزش کرتا | object: پیزا", "prediction": "بڑا بھائی پیزا کھا کر ورزش کرتا ہے", "references": ["بڑا بھائی پیزا کھا کر ورزش کرتا ہے"]}
+{"input": "subject: ٹیچر | verb: بات کرنا | object: چھوٹی بہن", "prediction": "ٹیچر چھوٹی بہن سے بات کرنا چاہتے ہیں ۔", "references": ["ٹیچر چھوٹی بہن سے بات کرنا چاہتے ہیں ۔"]}
+{"input": "subject: ماما | verb: ساٰٰئیکل چلانا | object: پسند", "prediction": "ماما ساٰٰئیکل چلانا پسند کرتی ہیں", "references": ["ماما ساٰٰئیکل چلانا پسند کرتی ہیں"]}
+{"input": "subject: چھوٹی بہن | verb: ورزش کرتی | object: بیڈ روم", "prediction": "چھوٹی بہن بیڈ روم میں ورزش کرتی ہے", "references": ["چھوٹی بہن بیڈ روم میں ورزش کرتی ہے"]}
+{"input": "subject: ماما | verb: صفائی | object: سکول", "prediction": "ماما سکول کی صفائی کر رہی ہیں", "references": ["ماما سکول کی صفائی کر رہی ہیں"]}
+{"input": "subject: دادی جان | verb: صفائی | object: بوٹ", "prediction": "دادی جان بوٹ کی صفائی کر رہی ہیں", "references": ["دادی جان بوٹ کی صفائی کر رہی ہیں"]}
+{"input": "subject: بابا | verb: جانا | object: اسکول", "prediction": "بابا اسکول جانا چاہتے ہیں۔", "references": ["بابا اسکول جانا چاہتے ہیں۔"]}
+{"input": "subject: نانی جان | verb: جانا | object: اسٹیشن", "prediction": "نانی جان اسٹیشن جانا چاہتی ہیں۔", "references": ["نانی جان اسٹیشن جانا چاہتی ہیں۔"]}
+{"input": "subject: ٹیچر | verb: کھانا | object: سینڈوچ", "prediction": "ٹیچر سینڈوچ کھانا چاہتی ہیں۔", "references": ["ٹیچر سینڈوچ کھانا چاہتی ہیں۔"]}
+{"input": "subject: نانی جان | verb: ڈبل روٹی | object: -", "prediction": "نانی جان ڈبل روٹی بناتی ہیں", "references": ["نانی جان ڈبل روٹی بناتی ہیں"]}
+{"input": "subject: ماما | verb: ڈبل روٹی | object: -", "prediction": "ماما ڈبل روٹی بناتی ہیں", "references": ["ماما ڈبل روٹی بناتی ہیں"]}
+{"input": "subject: چھوٹی بہن | verb: پسند نہیں | object: چاکلیٹ", "prediction": "چھوٹی بہن کو چاکلیٹ پسند نہیں ہے۔", "references": ["چھوٹی بہن کو چاکلیٹ پسند نہیں ہے۔"]}
+{"input": "subject: بچہ | verb: اتارنا | object: جرابیں", "prediction": "بچہ جرابیں اتارنا چاہتا ہے۔", "references": ["بچہ جرابیں اتارنا چاہتا ہے۔"]}
+{"input": "subject: دادی جان | verb: ورزش کرنا | object: پسند", "prediction": "دادی جان ورزش کرنا پسند کرتی ہیں", "references": ["دادی جان ورزش کرنا پسند کرتی ہیں"]}
+{"input": "subject: لڑکا | verb: ڈرائنگ کرتا | object: صبح", "prediction": "لڑکا صبح کےوقت ڈرائنگ کرتا ہے", "references": ["لڑکا صبح کےوقت ڈرائنگ کرتا ہے"]}
+{"input": "subject: بڑی بہن | verb: کھانا بناتی | object: بس سٹاپ", "prediction": "بڑی بہن بس سٹاپ پہ کھانا بناتی ہے", "references": ["بڑی بہن بس سٹاپ پہ کھانا بناتی ہے"]}
+{"input": "subject: بابا | verb: - | object: گلفز", "prediction": "بابا گلفز پہن کرکھانا بناتے ہیں", "references": ["بابا گلفز پہن کرکھانا بناتے ہیں"]}
+{"input": "subject: نانی جان | verb: اسکیٹنگ کرتی | object: شام", "prediction": "نانی جان شام کے وقت اسکیٹنگ کرتی ہیں", "references": ["نانی جان شام کے وقت اسکیٹنگ کرتی ہیں"]}
+{"input": "subject: لڑکی | verb: ڈرائنگ کرتی | object: گھر", "prediction": "لڑکی گھر میں ڈرائنگ کرتی ہے", "references": ["لڑکی گھر میں ڈرائنگ کرتی ہے"]}
+{"input": "subject: نانا جان | verb: دھونا | object: کان", "prediction": "نانا جان کان دھونا چاہتے ہیں", "references": ["نانا جان کان دھونا چاہتے ہیں"]}
+{"input": "subject: ناناجان | verb: ڈرائنگ کرتے | object: ٹی شرٹ", "prediction": "ناناجان ٹی شرٹ کی ڈرائنگ کرتے ہیں", "references": ["ناناجان ٹی شرٹ کی ڈرائنگ کرتے ہیں"]}
+{"input": "subject: میں | verb: سوپ | object: -", "prediction": "میں سوپ بناتا ہوں", "references": ["میں سوپ بناتا ہوں", "میں سوپ بناتی ہوں"]}
+{"input": "subject: ابو | verb: الٹی | object: -", "prediction": "میں کو الٹی آ رہی ہے", "references": ["ابو کو الٹی آ رہی ہے"]}
+{"input": "subject: لڑکا | verb: ساٰٰئیکل چلاتا | object: آ ئسکریم", "prediction": "لڑکا آ ئسکریم کھا کر سائیکل چلاتا ہے", "references": ["لڑکا آ ئسکریم کھا کر سائیکل چلاتا ہے"]}
+{"input": "subject: نانی جان | verb: صفائی | object: باتھ روم", "prediction": "نانی جان باتھ روم کی صفائی کر رہی ہیں", "references": ["نانی جان باتھ روم کی صفائی کر رہی ہیں"]}
+{"input": "subject: چھوٹی بہن | verb: اسکیٹنگ کرتی | object: بازار", "prediction": "چھوٹی بہن بازار میں اسکیٹنگ کرتی ہے", "references": ["چھوٹی بہن بازار میں اسکیٹنگ کرتی ہے"]}
+{"input": "subject: دادی جان | verb: پسند نہیں | object: جیم", "prediction": "دادی جان کو جیم پسند نہیں ہے۔", "references": ["دادی جان کو جیم پسند نہیں ہے۔"]}
+{"input": "subject: بچہ | verb: صفائی | object: بس", "prediction": "بچہ بس کی صفائی کر رہا ہے", "references": ["بچہ بس کی صفائی کر رہا ہے"]}
+{"input": "subject: بڑی بہن | verb: کھیلنا | object: ٹی وی روم", "prediction": "بڑی بہن ٹی وی روم میں کھیلنا چاہتی ہے۔", "references": ["بڑی بہن ٹی وی روم میں کھیلنا چاہتی ہے۔"]}
+{"input": "subject: ناناجان | verb: ساٰٰئیکل چلاتے | object: ڈبل روٹی", "prediction": "ناناجان ڈبل روٹی کھا کرساٰٰئیکل چلاتے ہیں", "references": ["ناناجان ڈبل روٹی کھا کرساٰٰئیکل چلاتے ہیں"]}
+{"input": "subject: نانی جان | verb: ڈرائنگ کرتی | object: شام", "prediction": "نانی جان شام کےوقت ڈرائنگ کرتی ہیں", "references": ["نانی جان شام کےوقت ڈرائنگ کرتی ہیں"]}
+{"input": "subject: دادی | verb: تلاش | object: شلوار قمیض", "prediction": "دادی شلوار قمیض تلاش کر رہی ہیں۔", "references": ["دادی شلوار قمیض تلاش کر رہی ہیں۔"]}
+{"input": "subject: چھوٹا بھائی | verb: پینٹنگ کرتا | object: جیکٹ", "prediction": "چھوٹا بھائی جیکٹ کی پینٹنگ کرتا ہے", "references": ["چھوٹا بھائی جیکٹ کی پینٹنگ کرتا ہے"]}
+{"input": "subject: داداجان | verb: پینٹنگ کرتے | object: صبح", "prediction": "داداجان صبح کےوقت پینٹنگ کرتے ہیں", "references": ["داداجان صبح کےوقت پینٹنگ کرتے ہیں"]}
+{"input": "subject: میں | verb: اسکیٹنگ کرتا | object: دوپہر", "prediction": "میں دوپہر کے وقت اسکیٹنگ کرتا ہوں", "references": ["میں دوپہر کے وقت اسکیٹنگ کرتا ہوں"]}
+{"input": "subject: چھوٹی بہن | verb: - | object: چاکلیٹ", "prediction": "چھوٹی بہن کو چاکلیٹ چاہیے۔", "references": ["چھوٹی بہن کو چاکلیٹ چاہیے۔"]}
+{"input": "subject: مجھے | verb: - | object: عینک", "prediction": "مجھے عینک چاہیے۔", "references": ["مجھے عینک چاہیے۔"]}
+{"input": "subject: لڑکی | verb: - | object: سکرٹ", "prediction": "لڑکی سکرٹ پہن کرکھانا بناتی ہے", "references": ["لڑکی سکرٹ پہن کرکھانا بناتی ہے"]}
+{"input": "subject: بڑا بھائی | verb: خریدنا | object: ہوائی جہاز", "prediction": "بڑا بھائی ہوائی جہاز خریدنا چاہتا ہے۔", "references": ["بڑا بھائی ہوائی جہاز خریدنا چاہتا ہے۔"]}
+{"input": "subject: بڑا بھائی | verb: شام | object: ٹی شرٹ", "prediction": "بڑا بھائی شام کے وقت ٹی شرٹ دھونا چاہتا ہے", "references": ["بڑا بھائی شام کے وقت ٹی شرٹ دھونا چاہتا ہے"]}
+{"input": "subject: چھوٹا بھائی | verb: منہ | object: درد", "prediction": "چھوٹا بھائی کے منہ میں درد ہو رہا ہے۔", "references": ["چھوٹا بھائی کے منہ میں درد ہو رہا ہے۔"]}
+{"input": "subject: چھوٹی بہن | verb: ورزش کرتی | object: سکارف", "prediction": "چھوٹی بہن سکارف پہن کر ورزش کرتی ہے", "references": ["چھوٹی بہن سکارف پہن کر ورزش کرتی ہے"]}
+{"input": "subject: نانی جان | verb: گرنا | object: چائے", "prediction": "نانی جان چائے پیتے ہوئے گرگئیں", "references": ["نانی جان چائے پیتے ہوئے گرگئیں"]}
+{"input": "subject: دادی | verb: خریدنا | object: موبائل", "prediction": "دادی موبائل خریدنا چاہتی ہیں۔", "references": ["دادی موبائل خریدنا چاہتی ہیں۔"]}
+{"input": "subject: ڈاکٹر | verb: - | object: نوڈلز", "prediction": "ڈاکٹر کو نوڈلز چاہیے۔", "references": ["ڈاکٹر کو نوڈلز چاہیے۔"]}
+{"input": "subject: چھوٹا بھائی | verb: ورزش کرتا | object: ٹوپی", "prediction": "چھوٹا بھائی ٹوپی پہن کر ورزش کرتا ہے", "references": ["چھوٹا بھائی ٹوپی پہن کر ورزش کرتا ہے"]}
+{"input": "subject: چھوٹا بھائی | verb: - | object: سکرٹ", "prediction": "چھوٹا بھائی سکرٹ پہن کرکھانا بناتا ہے", "references": ["چھوٹا بھائی سکرٹ پہن کرکھانا بناتا ہے"]}
+{"input": "subject: بڑا بھائی | verb: صفائی | object: بیڈ روم", "prediction": "بڑا بھائی بیڈ روم کی صفائی کر رہا ہے", "references": ["بڑا بھائی بیڈ روم کی صفائی کر رہا ہے"]}
+{"input": "subject: لڑکا | verb: صفائی | object: بس سٹاپ", "prediction": "لڑکا بس سٹاپ کی صفائی کر رہا ہے", "references": ["لڑکا بس سٹاپ کی صفائی کر رہا ہے"]}
+{"input": "subject: بہن | verb: خریدنا | object: تتلی", "prediction": "بہن تتلی خریدنا چاہتی ہے۔", "references": ["بہن تتلی خریدنا چاہتی ہے۔"]}
+{"input": "subject: ڈاکٹر | verb: کھیلنا | object: بازار", "prediction": "ڈاکٹر بازار میں کھیلنا چاہتا ہے۔", "references": ["ڈاکٹر بازار میں کھیلنا چاہتا ہے۔"]}
+{"input": "subject: بڑی بہن | verb: پیٹ | object: درد", "prediction": "بڑی بہن کے پیٹ میں درد ہو رہا ہے۔", "references": ["بڑی بہن کے پیٹ میں درد ہو رہا ہے۔"]}
+{"input": "subject: ماں | verb: خریدنا | object: ٹینس", "prediction": "ماں ٹینس خریدنا چاہتی ہیں۔", "references": ["ماں ٹینس خریدنا چاہتی ہیں۔"]}
+{"input": "subject: مجھے | verb: کھولنا | object: لنچ باکس", "prediction": "مجھے لنچ باکس چاہیے۔", "references": ["مجھے لنچ باکس کھول دو"]}
+{"input": "subject: میں | verb: کھانا | object: کیچپ", "prediction": "میں کیچپ کھانا چاہتی ہوں۔", "references": ["میں کیچپ کھانا چاہتا ہوں۔"]}
+{"input": "subject: ٹیچر | verb: - | object: کافی", "prediction": "ٹیچر کو کافی چاہیے۔", "references": ["ٹیچر کو کافی چاہیے۔"]}
+{"input": "subject: دادی جان | verb: صفائی | object: بس", "prediction": "دادی جان بس کی صفائی کر رہی ہیں", "references": ["دادی جان بس کی صفائی کر رہی ہیں"]}
+{"input": "subject: ماما | verb: پسند | object: نوڈلز", "prediction": "ماما کو نوڈلز پسند ہے۔", "references": ["ماما کو نوڈلز پسند ہے۔"]}
+{"input": "subject: چھوٹا بھائی | verb: دھونا | object: جرابیں", "prediction": "چھوٹا بھائی جرابیں دھونا چاہتا ہے", "references": ["چھوٹا بھائی جرابیں دھونا چاہتا ہے"]}
+{"input": "subject: نانی جان | verb: ڈرائنگ کرتی | object: ٹی شرٹ", "prediction": "نانی جان ٹی شرٹ کی ڈرائنگ کرتی ہیں", "references": ["نانی جان ٹی شرٹ کی ڈرائنگ کرتی ہیں"]}
+{"input": "subject: چھوٹا بھائی | verb: دھونا | object: بنیان", "prediction": "چھوٹا بھائی بنیان دھونا چاہتا ہے", "references": ["چھوٹا بھائی بنیان دھونا چاہتا ہے"]}
+{"input": "subject: بابا | verb: جانا | object: بیڈروم", "prediction": "بابا بیڈروم جانا چاہتے ہیں۔", "references": ["بابا بیڈروم جانا چاہتے ہیں۔"]}
+{"input": "subject: نانا جان | verb: نوڈلز | object: -", "prediction": "نانا جان نوڈلز بناتے ہیں", "references": ["نانا جان نوڈلز بناتے ہیں"]}
+{"input": "subject: میں | verb: ورزش کرتا | object: بیڈ روم", "prediction": "میں بیڈ روم میں ورزش کرتا ہوں", "references": ["میں بیڈ روم میں ورزش کرتا ہوں"]}
+{"input": "subject: ٹیچر | verb: جانا | object: نانی جان", "prediction": "ٹیچر نانی جان کے ساتھ جانا چاہتی ہیں۔", "references": ["ٹیچر نانی جان کے ساتھ جانا چاہتی ہیں۔", "ٹیچر نانی جان کے پاس جانا چاہتی ہیں۔"]}
+{"input": "subject: ماما | verb: رات | object: سکارف", "prediction": "ماما رات کے وقت سکارف دھونا چاہتی ہیں", "references": ["ماما رات کے وقت سکارف دھونا چاہتی ہیں"]}
+{"input": "subject: داداجان | verb: ڈرائنگ کرنا | object: پسند", "prediction": "داداجان ڈرائنگ کرنا پسند کرتے ہیں", "references": ["داداجان ڈرائنگ کرنا پسند کرتے ہیں"]}
+{"input": "subject: ماما | verb: صفائی | object: موٹر بائیک", "prediction": "ماما موٹر بائیک کی صفائی کر رہی ہیں", "references": ["ماما موٹر بائیک کی صفائی کر رہی ہیں"]}
+{"input": "subject: دوست | verb: - | object: ٹی شرٹ", "prediction": "دوست ٹی شرٹ پہن کرکھانا بناتے ہیں", "references": ["دوست ٹی شرٹ پہن کرکھانا بناتے ہیں"]}
+{"input": "subject: بابا | verb: اتارنا | object: جوتے", "prediction": "بابا جوتے اتارنا چاہتے ہیں۔", "references": ["بابا جوتے اتارنا چاہتے ہیں۔"]}
+{"input": "subject: میں | verb: ورزش کرتی | object: ٹی وی روم", "prediction": "میں ٹی وی روم میں ورزش کرتی ہوں", "references": ["میں ٹی وی روم میں ورزش کرتی ہوں"]}
+{"input": "subject: ماما | verb: ساٰٰئیکل چلاتی | object: گلفز", "prediction": "ماما گلفز پہن کر ساٰٰئیکل چلاتی ہیں", "references": ["ماما گلفز پہن کر ساٰٰئیکل چلاتی ہیں"]}
+{"input": "subject: بچہ | verb: ڈرائنگ کرتا | object: سٹیشن", "prediction": "بچہ سٹیشن پہ ڈرائنگ کرتا ہے", "references": ["بچہ سٹیشن پہ ڈرائنگ کرتا ہے"]}
+{"input": "subject: بڑا بھائی | verb: کھانا بناتا | object: چڑیاگھر", "prediction": "بڑا بھائی چڑیاگھر میں کھانا بناتا ہے", "references": ["بڑا بھائی چڑیاگھر میں کھانا بناتا ہے"]}
+{"input": "subject: چھوٹی بہن | verb: چائے | object: -", "prediction": "چھوٹی بہن چائے بناتی ہے", "references": ["چھوٹی بہن چائے بناتی ہے"]}
+{"input": "subject: چھوٹی بہن | verb: پینا | object: پانی", "prediction": "چھوٹی بہن پانی پینا چاہتی ہیں۔", "references": ["چھوٹی بہن پانی پینا چاہتی ہیں۔"]}
+{"input": "subject: چھوٹا بھائی | verb: تیرتا | object: یونیفارم", "prediction": "چھوٹا بھائی یونیفارم پہن کرتیرتا ہے", "references": ["چھوٹا بھائی یونیفارم پہن کرتیرتا ہے"]}
+{"input": "subject: لڑکی | verb: ساٰٰئیکل چلاتی | object: قمیص", "prediction": "لڑکی قمیص پہن کر سائیکل چلاتی ہے", "references": ["لڑکی قمیص پہن کر سائیکل چلاتی ہے"]}
+{"input": "subject: نانا جان | verb: تیرتے | object: ٹوپی", "prediction": "نانا جان ٹوپی پہن کرتیرتے ہیں", "references": ["نانا جان ٹوپی پہن کرتیرتے ہیں"]}
+{"input": "subject: دادا جان | verb: ٹوفی | object: -", "prediction": "دادا جان ٹوفی بناتے ہیں", "references": ["دادا جان ٹوفی بناتے ہیں"]}
+{"input": "subject: چھوٹی بہن | verb: ساٰٰئیکل چلاتی | object: ٹا ءلٹ", "prediction": "چھوٹی بہن ٹا ءلٹ میں سائیکل چلاتی ہے", "references": ["چھوٹی بہن ٹا ءلٹ میں سائیکل چلاتی ہے"]}
+{"input": "subject: مجھے | verb: ڈر | object: چیونٹی", "prediction": "مجھے چیونٹی سے ڈر لگتا ہے۔", "references": ["مجھے چیونٹی سے ڈر لگتا ہے۔"]}
+{"input": "subject: چھوٹی بہن | verb: صفائی | object: رات", "prediction": "چھوٹی بہن رات سے صفائی کر رہی ہے", "references": ["چھوٹی بہن رات سے صفائی کر رہی ہے"]}
+{"input": "subject: میں | verb: پسند | object: بیڈمنٹن", "prediction": "میں بیڈمنٹن پسند کرتا ہوں", "references": ["میں بیڈمنٹن پسند کرتا ہوں"]}
+{"input": "subject: داداجان | verb: صفائی | object: دوپہر", "prediction": "داداجان دوپہر سے صفائی کر رہے ہیں", "references": ["داداجان دوپہر سے صفائی کر رہے ہیں"]}
+{"input": "subject: نانا جان | verb: دھونا | object: بینگلز", "prediction": "نانا جان بینگلز دھونا چاہتے ہیں", "references": ["نانا جان بینگلز دھونا چاہتے ہیں"]}
+{"input": "subject: چھوٹی بہن | verb: پہننا | object: بنیان", "prediction": "چھوٹی بہن بنیان پہننا چاہتی ہے۔", "references": ["چھوٹی بہن بنیان پہننا چاہتی ہے۔"]}
+{"input": "subject: لڑکی | verb: پینٹنگ کرتی | object: بازار", "prediction": "لڑکی بازار میں پینٹنگ کرتی ہے", "references": ["لڑکی بازار میں پینٹنگ کرتی ہے"]}
+{"input": "subject: ماما | verb: ڈرائنگ کرتی | object: کبوتر", "prediction": "ماما کبوتر کی ڈرائنگ کرتی ہیں", "references": ["ماما کبوتر کی ڈرائنگ کرتی ہیں"]}
+{"input": "subject: دادا | verb: الٹی | object: -", "prediction": "دادا کو الٹی آ رہی ہے", "references": ["دادا کو الٹی آ رہی ہے"]}
+{"input": "subject: بچہ | verb: بخار | object: -", "prediction": "بچہ کو بخار ہوا ہے۔", "references": ["بچے کو بخار ہوا ہے۔"]}
+{"input": "subject: بڑا بھائی | verb: رات | object: بینگلز", "prediction": "بڑا بھائی رات کے وقت بینگلز دھونا چاہتا ہے", "references": ["بڑا بھائی رات کے وقت بینگلز دھونا چاہتا ہے"]}
+{"input": "subject: دوست | verb: ڈرائنگ کرتے | object: سکارف", "prediction": "دوست سکارف کی ڈرائنگ کرتے ہیں", "references": ["دوست سکارف کی ڈرائنگ کرتے ہیں"]}
+{"input": "subject: دوست | verb: ڈرائنگ کرتے | object: شرٹ", "prediction": "دوست شرٹ کی ڈرائنگ کرتے ہیں", "references": ["دوست شرٹ کی ڈرائنگ کرتے ہیں"]}
+{"input": "subject: دوست | verb: - | object: سینڈوچ", "prediction": "دوست کو سینڈوچ چاہیے۔", "references": ["دوست کو سینڈوچ چاہیے۔"]}
+{"input": "subject: مجھے | verb: بارش | object: اسکول", "prediction": "مجھے بارش میں درد ہو رہا ہے۔", "references": ["میں بارش میں اسکول نہیں جا سکتا"]}
+{"input": "subject: بابا | verb: ساٰٰئیکل چلاتے | object: کیچن", "prediction": "بابا کیچن میں ساٰٰئیکل چلاتے ہیں", "references": ["بابا کیچن میں ساٰٰئیکل چلاتے ہیں"]}
+{"input": "subject: بڑی بہن | verb: تیرتی | object: بنیان", "prediction": "بڑی بہن بنیان پہن کرتیرتی ہے", "references": ["بڑی بہن بنیان پہن کرتیرتی ہے"]}
+{"input": "subject: نانا جان | verb: تیرتے | object: قمیص", "prediction": "نانا جان قمیص پہن کرتیرتے ہیں", "references": ["نانا جان قمیص پہن کرتیرتے ہیں"]}
+{"input": "subject: ناناجان | verb: گرنا | object: رات", "prediction": "ناناجان رات کے وقت گرگئے", "references": ["ناناجان رات کے وقت گرگئے"]}
+{"input": "subject: استاد | verb: خریدنا | object: ٹینس", "prediction": "استاد ٹینس خریدنا چاہتا ہے۔", "references": ["استاد ٹینس خریدنا چاہتا ہے۔"]}
+{"input": "subject: بابا | verb: ڈرائنگ کرتے | object: صبح", "prediction": "بابا صبح کےوقت ڈرائنگ کرتے ہیں", "references": ["بابا صبح کےوقت ڈرائنگ کرتے ہیں"]}
+{"input": "subject: بابا | verb: رات | object: بینگلز", "prediction": "بابا رات کے وقت بینگلز دھونا چاہتے ہیں", "references": ["بابا رات کے وقت بینگلز دھونا چاہتے ہیں"]}
+{"input": "subject: لڑکی | verb: ورزش کرتی | object: باتھ روم", "prediction": "لڑکی باتھ روم میں ورزش کرتی ہے", "references": ["لڑکی باتھ روم میں ورزش کرتی ہے"]}
+{"input": "subject: بچہ | verb: چائے | object: -", "prediction": "بچہ چائے بناتا ہے", "references": ["بچہ چائے بناتا ہے"]}
+{"input": "subject: چھوٹا بھائی | verb: تیرتا | object: جوتا", "prediction": "چھوٹا بھائی جوتا پہن کرتیرتا ہے", "references": ["چھوٹا بھائی جوتا پہن کرتیرتا ہے"]}
+{"input": "subject: دادی جان | verb: ڈرائنگ کرتی | object: تتلی", "prediction": "دادی جان تتلی کی ڈرائنگ کرتی ہیں", "references": ["دادی جان تتلی کی ڈرائنگ کرتی ہیں"]}
+{"input": "subject: داداجان | verb: کھیلنا | object: پینسل", "prediction": "داداجان پینسل سے کھیلنا چاہتے ہیں۔", "references": ["داداجان پینسل سے کھیلنا چاہتے ہیں۔"]}
+{"input": "subject: دادی جان | verb: ساٰٰئیکل چلاتی | object: ٹوفی", "prediction": "دادی جان ٹوفی کھا کر ساٰٰئیکل چلاتی ہیں", "references": ["دادی جان ٹوفی کھا کر ساٰٰئیکل چلاتی ہیں"]}
+{"input": "subject: دادا | verb: خریدنا | object: بسکٹ", "prediction": "دادا بسکٹ خریدنا چاہتے ہیں۔", "references": ["دادا بسکٹ خریدنا چاہتے ہیں۔"]}
+{"input": "subject: ماما | verb: ڈرائنگ کرتی | object: قمیص", "prediction": "ماما قمیص کی ڈرائنگ کرتی ہیں", "references": ["ماما قمیص کی ڈرائنگ کرتی ہیں"]}
+{"input": "subject: چھوٹا بھائی | verb: صبح | object: شلوار", "prediction": "چھوٹا بھائی صبح کے وقت شلوار دھونا چاہتا ہے", "references": ["چھوٹا بھائی صبح کے وقت شلوار دھونا چاہتا ہے"]}
+{"input": "subject: چھوٹا بھائی | verb: شام | object: بینگلز", "prediction": "چھوٹا بھائی شام کے وقت بینگلز دھونا چاہتا ہے", "references": ["چھوٹا بھائی شام کے وقت بینگلز دھونا چاہتا ہے"]}
+{"input": "subject: لڑکا | verb: - | object: جرابیں", "prediction": "لڑکا جرابیں پہن کرکھانا بناتا ہے", "references": ["لڑکا جرابیں پہن کرکھانا بناتا ہے"]}
+{"input": "subject: چھوٹی بہن | verb: پسند نہیں | object: نوڈلز", "prediction": "چھوٹی بہن کو نوڈلز پسند نہیں ہے۔", "references": ["چھوٹی بہن کو نوڈلز پسند نہیں ہے۔"]}
+{"input": "subject: چھوٹا بھائی | verb: صفائی | object: باتھ روم", "prediction": "چھوٹا بھائی باتھ روم کی صفائی کر رہا ہے", "references": ["چھوٹا بھائی باتھ روم کی صفائی کر رہا ہے"]}
+{"input": "subject: میں | verb: - | object: ٹی شرٹ", "prediction": "میں ٹی شرٹ پہن کرکھانا بناتا ہوں", "references": ["میں ٹی شرٹ پہن کرکھانا بناتا ہوں", "میں ٹی شرٹ پہن کرکھانا بناتی ہوں"]}
+{"input": "subject: میں | verb: جانا | object: کار", "prediction": "میں کار پر جانا چاہتا ہوں۔", "references": ["میں کار پر جانا چاہتا ہوں۔"]}
+{"input": "subject: ٹیچر | verb: پسند نہیں | object: برگر", "prediction": "ٹیچر کو برگر پسند نہیں ہے۔", "references": ["ٹیچر کو برگر پسند نہیں ہے۔"]}
+{"input": "subject: چھو ٹا بھائی | verb: کھیلنا | object: گڑیا", "prediction": "چھو ٹا بھائی گڑیا سے کھیلنا چاہتا ہے۔", "references": ["چھو ٹا بھائی گڑیا سے کھیلنا چاہتا ہے۔"]}
+{"input": "subject: بڑی بہن | verb: کھیلنا | object: ٹیڈی بیئر", "prediction": "بڑی بہن ٹیڈی بیئر سے کھیلنا چاہتی ہے۔", "references": ["بڑی بہن ٹیڈی بیئر سے کھیلنا چاہتی ہے۔"]}
+{"input": "subject: بڑی بہن | verb: پسند نہیں | object: پیزا", "prediction": "بڑی بہن کو پیزا پسند نہیں ہے۔", "references": ["بڑی بہن کو پیزا پسند نہیں ہے۔"]}
+{"input": "subject: بابا | verb: پسند نہیں | object: دودھ", "prediction": "بابا کو دودھ پسند نہیں ہے۔", "references": ["بابا کو دودھ پسند نہیں ہے۔"]}
+{"input": "subject: ماما | verb: پسند | object: پیزا", "prediction": "ماما کو پیزا پسند ہے۔", "references": ["ماما کو پیزا پسند ہے۔"]}
+{"input": "subject: میں | verb: اسکیٹنگ کرتا | object: جرابیں", "prediction": "میں جرابیں پہن کر اسکیٹنگ کرتا ہوں", "references": ["میں جرابیں پہن کر اسکیٹنگ کرتا ہوں"]}
+{"input": "subject: ماں | verb: تلاش | object: چاول", "prediction": "ماں چاول تلاش کر رہی ہیں۔", "references": ["ماں چاول تلاش کر رہی ہیں۔"]}
+{"input": "subject: دادی جان | verb: اتارنا | object: ٹائی", "prediction": "دادی جان ٹائی اتارنا چاہتی ہیں۔", "references": ["دادی جان ٹائی اتارنا چاہتی ہیں۔"]}
+{"input": "subject: ڈاکٹر | verb: - | object: چائے", "prediction": "ڈاکٹر کو پانی چائے چاہیے۔", "references": ["ڈاکٹر کو پانی چائے چاہیے۔"]}
+{"input": "subject: لڑکا | verb: ڈرائنگ کرتا | object: یونیفارم", "prediction": "لڑکا یونیفارم کی ڈرائنگ کرتا ہے", "references": ["لڑکا یونیفارم کی ڈرائنگ کرتا ہے"]}
+{"input": "subject: چھوٹی بہن | verb: ورزش کرتی | object: پینٹ", "prediction": "چھوٹی بہن پینٹ پہن کر ورزش کرتی ہے", "references": ["چھوٹی بہن پینٹ پہن کر ورزش کرتی ہے"]}
+{"input": "subject: میں | verb: کھانا بناتا | object: لڑکا", "prediction": "میں لڑکے کے ساتھ کھانا بناتا ہوں", "references": ["میں لڑکے کے ساتھ کھانا بناتا ہوں"]}
+{"input": "subject: میں | verb: ورزش کرتا | object: سٹیشن", "prediction": "میں سٹیشن پہ ورزش کرتا ہوں", "references": ["میں سٹیشن پہ ورزش کرتا ہوں"]}
+{"input": "subject: مجھے | verb: - | object: ٹیڈی بیئر", "prediction": "مجھے ٹیڈی بیئر چاہیے۔", "references": ["مجھے ٹیڈی بیئر چاہیے۔"]}
+{"input": "subject: چھو ٹا بھائی | verb: کھیلنا | object: گھر", "prediction": "چھو ٹا بھائی گھر میں کھیلنا چاہتا ہے۔", "references": ["چھو ٹا بھائی گھر میں کھیلنا چاہتا ہے۔"]}
+{"input": "subject: بابا | verb: کھانا | object: دوپہر کا کھانا", "prediction": "بابا دوپہر کا کھانا کھانا چاہتے ہیں۔", "references": ["بابا دوپہر کا کھانا کھانا چاہتے ہیں۔"]}
+{"input": "subject: دادی جان | verb: صبح | object: جرابیں", "prediction": "دادی جان صبح کے وقت جرابیں دھونا چاہتی ہیں", "references": ["دادی جان صبح کے وقت جرابیں دھونا چاہتی ہیں"]}
+{"input": "subject: بابا | verb: کھانا | object: آئس کریم", "prediction": "بابا آئس کریم کھانا چاہتے ہیں۔", "references": ["بابا آئس کریم کھانا چاہتے ہیں۔"]}
+{"input": "subject: داداجان | verb: جانا | object: چھوٹے بھائی", "prediction": "داداجان چھوٹے بھائی کے ساتھ جانا چاہتے ہیں۔", "references": ["داداجان چھوٹے بھائی کے ساتھ جانا چاہتے ہیں۔", "داداجان چھوٹے بھائی کے پاس جانا چاہتے ہیں۔"]}
+{"input": "subject: بڑا بھائی | verb: پینٹنگ کرتا | object: کوا", "prediction": "بڑا بھائی کوے کی پینٹنگ کرتا ہے", "references": ["بڑا بھائی کوے کی پینٹنگ کرتا ہے"]}
+{"input": "subject: ناناجان | verb: ناک | object: درد", "prediction": "ناناجان کے ناک میں درد ہو رہا ہے۔", "references": ["ناناجان کے ناک میں درد ہو رہا ہے۔"]}
+{"input": "subject: ٹیچر | verb: ورزش کرتا | object: کیچن", "prediction": "ٹیچر کیچن میں ورزش کرتا ہے", "references": ["ٹیچر کیچن میں ورزش کرتا ہے"]}
+{"input": "subject: نانی جان | verb: شام | object: یونیفارم", "prediction": "نانی جان شام کے وقت یونیفارم دھونا چاہتی ہیں", "references": ["نانی جان شام کے وقت یونیفارم دھونا چاہتی ہیں"]}
+{"input": "subject: میں | verb: پسند | object: سینڈوچ", "prediction": "میں سینڈوچ پسند کرتا ہوں۔", "references": ["میں سینڈوچ پسند کرتا ہوں۔"]}
+{"input": "subject: ماما | verb: - | object: چاول", "prediction": "ماما کو چاول چاہیے۔", "references": ["ماما کو چاول چاہیے۔"]}
+{"input": "subject: ماما | verb: اسکیٹنگ کرتی | object: کیچن", "prediction": "ماما کیچن میں اسکیٹنگ کرتی ہیں", "references": ["ماما کیچن میں اسکیٹنگ کرتی ہیں"]}
+{"input": "subject: ماما | verb: شام | object: بینگلز", "prediction": "ماما شام کے وقت بینگلز دھونا چاہتی ہیں", "references": ["ماما شام کے وقت بینگلز دھونا چاہتی ہیں"]}
+{"input": "subject: میں | verb: دھونا | object: چہرہ", "prediction": "میں چہرہ دھونا چاہتا ہوں", "references": ["میں چہرہ دھونا چاہتا ہوں", "میں چہرہ دھونا چاہتی ہوں"]}
+{"input": "subject: میں | verb: پینٹگ کرنا | object: شوز", "prediction": "میں شوز کی پینٹنگ کرتا ہوں", "references": ["میں شوز کی پینٹنگ کرتا ہوں", "میں شوز کی پینٹنگ کرتی ہوں"]}
+{"input": "subject: بابا | verb: گرنا | object: بس سٹاپ", "prediction": "بابا بس سٹاپ پہ گرگئے", "references": ["بابا بس سٹاپ پہ گرگئے"]}
+{"input": "subject: ماما | verb: صبح | object: بنیان", "prediction": "ماما صبح کے وقت بنیان دھونا چاہتی ہیں", "references": ["ماما صبح کے وقت بنیان دھونا چاہتی ہیں"]}
+{"input": "subject: بڑا بھائی | verb: ڈرائنگ کرتا | object: بازار", "prediction": "بڑا بھائی بازار میں ڈرائنگ کرتا ہے", "references": ["بڑا بھائی بازار میں ڈرائنگ کرتا ہے"]}
+{"input": "subject: دادی | verb: خریدنا | object: ویڈیو گیم", "prediction": "دادی ویڈیو گیم خریدنا چاہتی ہیں۔", "references": ["دادی ویڈیو گیم خریدنا چاہتی ہیں۔"]}
+{"input": "subject: ماما | verb: صبح | object: گلفز", "prediction": "ماما صبح کے وقت گلفز دھونا چاہتی ہیں", "references": ["ماما صبح کے وقت گلفز دھونا چاہتی ہیں"]}
+{"input": "subject: دادی جان | verb: پسند | object: سوپ", "prediction": "دادی جان کو سوپ پسند ہے۔", "references": ["دادی جان کو سوپ پسند ہے۔"]}
+{"input": "subject: لڑکا | verb: ڈرائنگ کرتا | object: پینٹ", "prediction": "لڑکا پینٹ کی ڈرائنگ کرتا ہے", "references": ["لڑکا پینٹ کی ڈرائنگ کرتا ہے"]}
+{"input": "subject: میں | verb: کھانا | object: ڈبل روٹی", "prediction": "میں ڈبل روٹی کھانا چاہتی ہوں۔", "references": ["میں ڈبل روٹی کھانا چاہتا ہوں۔", "میں ڈبل روٹی کھانا چاہتی ہوں۔"]}
+{"input": "subject: چھوٹی بہن | verb: اسکیٹنگ کرتی | object: آ ئسکریم", "prediction": "چھوٹی بہن آ ئسکریم کھا کر اسکیٹنگ کرتی ہے", "references": ["چھوٹی بہن آ ئسکریم کھا کر اسکیٹنگ کرتی ہے"]}
+{"input": "subject: دادی جان | verb: ساٰٰئیکل چلانا | object: پسند نہیں", "prediction": "دادی جان ساٰٰئیکل چلانا پسند نہیں کرتی ہیں", "references": ["دادی جان ساٰٰئیکل چلانا پسند نہیں کرتی ہیں"]}
+{"input": "subject: لڑکی | verb: کھانا بناتی | object: بازار", "prediction": "لڑکی بازار میں کھانا بناتی ہے", "references": ["لڑکی بازار میں کھانا بناتی ہے"]}
+{"input": "subject: داداجان | verb: ڈرائنگ کرتے | object: پینٹ", "prediction": "داداجان پینٹ کی ڈرائنگ کرتے ہیں", "references": ["داداجان پینٹ کی ڈرائنگ کرتے ہیں"]}
+{"input": "subject: دادا | verb: تلاش | object: طوطا", "prediction": "دادا طوطا تلاش کر رہے ہیں۔", "references": ["دادا طوطا تلاش کر رہے ہیں۔"]}
+{"input": "subject: لڑکا | verb: ورزش کرتا | object: شلوار", "prediction": "لڑکا شلوار پہن کر ورزش کرتا ہے", "references": ["لڑکا شلوار پہن کر ورزش کرتا ہے"]}
+{"input": "subject: داداجان | verb: پسند نہیں | object: کافی", "prediction": "داداجان کو کافی پسند نہیں ہے۔", "references": ["داداجان کو کافی پسند نہیں ہے۔"]}
+{"input": "subject: ماما | verb: ورزش کرتی | object: صبح", "prediction": "ماما صبح کے وقت ورزش کرتی ہیں", "references": ["ماما صبح کے وقت ورزش کرتی ہیں"]}
+{"input": "subject: بابا | verb: اتارنا | object: یونیفارم", "prediction": "بابا یونیفارم اتارنا چاہتے ہیں۔", "references": ["بابا یونیفارم اتارنا چاہتے ہیں۔"]}
+{"input": "subject: میں | verb: اسکیٹنگ کرتی | object: سکرٹ", "prediction": "میں سکرٹ پہن کر اسکیٹنگ کرتی ہوں", "references": ["میں سکرٹ پہن کر اسکیٹنگ کرتی ہوں"]}
+{"input": "subject: دوست | verb: ساٰٰئیکل چلاتے | object: سینڈوچ", "prediction": "دوست سینڈوچ کھا کر سائیکل چلاتے ہیں", "references": ["دوست سینڈوچ کھا کر سائیکل چلاتے ہیں"]}
+{"input": "subject: بڑی بہن | verb: جانا | object: پارک", "prediction": "بڑی بہن پارک جانا چاہتی ہے۔", "references": ["بڑی بہن پارک جانا چاہتی ہے۔"]}
+{"input": "subject: چھوٹا بھائی | verb: خریدنا | object: ٹیڈی بیئر", "prediction": "چھوٹا بھائی ٹیڈی بیئر خریدنا چاہتا ہے۔", "references": ["چھوٹا بھائی ٹیڈی بیئر خریدنا چاہتا ہے۔"]}
+{"input": "subject: میں | verb: پسند | object: ڈبل روٹی", "prediction": "میں ڈبل روٹی پسند کرتا ہوں۔", "references": ["میں ڈبل روٹی پسند کرتا ہوں۔"]}
+{"input": "subject: داداجان | verb: اسکیٹنگ کرتے | object: بازار", "prediction": "داداجان بازار میں اسکیٹنگ کرتے ہیں", "references": ["داداجان بازار میں اسکیٹنگ کرتے ہیں"]}
+{"input": "subject: دوست | verb: خریدنا | object: پزل", "prediction": "دوست پزل خریدنا چاہتا ہے۔", "references": ["دوست پزل خریدنا چاہتا ہے۔"]}
+{"input": "subject: دوست | verb: - | object: پیزا", "prediction": "دوست کو پیزا چاہیے۔", "references": ["دوست کو پیزا چاہیے۔"]}
+{"input": "subject: دوست | verb: ڈرائنگ کرتے | object: جرابیں", "prediction": "دوست جرابوں کی ڈرائنگ کرتے ہیں", "references": ["دوست جرابوں کی ڈرائنگ کرتے ہیں"]}
+{"input": "subject: چھوٹی بہن | verb: صفائی | object: بس", "prediction": "چھوٹی بہن بس کی صفائی کر رہی ہے", "references": ["چھوٹی بہن بس کی صفائی کر رہی ہے"]}
+{"input": "subject: میں | verb: ورزش کرتی | object: چاول", "prediction": "میں چائے کھا کر ورزش کرتی ہوں", "references": ["میں چائے کھا کر ورزش کرتی ہوں"]}
+{"input": "subject: دادی جان | verb: ورزش کرتی | object: شوز", "prediction": "دادی جان شوز پہن کر ورزش کرتی ہیں", "references": ["دادی جان شوز پہن کر ورزش کرتی ہیں"]}
+{"input": "subject: بچہ | verb: ڈرائنگ کرنا | object: پسند نہیں", "prediction": "بچہ ڈرائنگ کرنا پسند نہیں کرتا ہے", "references": ["بچہ ڈرائنگ کرنا پسند نہیں کرتا ہے"]}
+{"input": "subject: چھوٹا بھائی | verb: اسکیٹنگ کرتا | object: میکرونی", "prediction": "چھوٹا بھائی میکرونی کھا کر اسکیٹنگ کرتا ہے", "references": ["چھوٹا بھائی میکرونی کھا کر اسکیٹنگ کرتا ہے"]}
+{"input": "subject: چھوٹا بھائی | verb: ڈرائنگ کرتا | object: کبوتر", "prediction": "چھوٹا بھائی کبوتر کی ڈرائنگ کرتا ہے", "references": ["چھوٹا بھائی کبوتر کی ڈرائنگ کرتا ہے"]}
+{"input": "subject: میں | verb: اسکیٹنگ کرتا | object: ٹا ءلٹ", "prediction": "میں ٹا ءلٹ میں اسکیٹنگ کرتا ہوں", "references": ["میں ٹا ءلٹ میں اسکیٹنگ کرتا ہوں"]}
+{"input": "subject: والد | verb: تلاش | object: شیر", "prediction": "والد شیر تلاش کر رہے ہیں۔", "references": ["والد شیر تلاش کر رہے ہیں۔"]}
+{"input": "subject: میں | verb: - | object: پینٹ", "prediction": "میں پینٹ پہن کرکھانا بناتا ہوں", "references": ["میں پینٹ پہن کرکھانا بناتا ہوں", "میں پینٹ پہن کرکھانا بناتی ہوں"]}
+{"input": "subject: میں | verb: کھیلنا | object: بببلز", "prediction": "میں بببلز سے کھیلنا چاہتا ہوں۔", "references": ["میں بببلز سے کھیلنا چاہتا ہوں۔"]}
+{"input": "subject: ماما | verb: شام | object: جیکٹ", "prediction": "ماما شام کے وقت جیکٹ دھونا چاہتی ہیں", "references": ["ماما شام کے وقت جیکٹ دھونا چاہتی ہیں"]}
+{"input": "subject: والد | verb: تلاش | object: بس", "prediction": "والد بس تلاش کر رہے ہیں۔", "references": ["والد بس تلاش کر رہے ہیں۔"]}
+{"input": "subject: ڈاکٹر | verb: کھیلنا | object: کلے", "prediction": "ڈاکٹر کلے سے کھیلنا چاہتا ہے۔", "references": ["ڈاکٹر کلے سے کھیلنا چاہتا ہے۔"]}
+{"input": "subject: مجھے | verb: ڈر | object: چھپکلی", "prediction": "مجھے چھپکلی سے ڈر لگتا ہے۔", "references": ["مجھے چھپکلی سے ڈر لگتا ہے۔"]}
+{"input": "subject: چھوٹا بھائی | verb: دودھ | object: -", "prediction": "چھوٹا بھائی دودھ بناتا ہے", "references": ["چھوٹا بھائی دودھ بناتا ہے"]}
+{"input": "subject: دادی جان | verb: کھیلنا | object: بس سٹاپ", "prediction": "دادی جان بس سٹاپ پر کھیلنا چاہتی ہیں۔", "references": ["دادی جان بس سٹاپ پر کھیلنا چاہتی ہیں۔"]}
+{"input": "subject: چھوٹا بھائی | verb: خریدنا | object: ٹافی", "prediction": "چھوٹا بھائی ٹافی خریدنا چاہتا ہے۔", "references": ["چھوٹا بھائی ٹافی خریدنا چاہتا ہے۔"]}
+{"input": "subject: دوست | verb: اسکیٹنگ کرتے | object: بس سٹاپ", "prediction": "دوست بس سٹاپ پہ اسکیٹنگ کرتے ہیں", "references": ["دوست بس سٹاپ پہ اسکیٹنگ کرتے ہیں"]}
+{"input": "subject: میں | verb: اسکیٹنگ کرتا | object: شوز", "prediction": "میں شوز پہن کر اسکیٹنگ کرتا ہوں", "references": ["میں شوز پہن کر اسکیٹنگ کرتا ہوں"]}
+{"input": "subject: بچہ | verb: پینٹنگ کرتا | object: ٹی وی روم", "prediction": "بچہ ٹی وی روم میں پینٹنگ کرتا ہے", "references": ["بچہ ٹی وی روم میں پینٹنگ کرتا ہے"]}
+{"input": "subject: داداجان | verb: ورزش کرتے | object: بس سٹاپ", "prediction": "داداجان بس سٹاپ پہ ورزش کرتے ہیں", "references": ["داداجان بس سٹاپ پہ ورزش کرتے ہیں"]}
+{"input": "subject: دادا | verb: تلاش | object: دادا", "prediction": "دادا دادا تلاش کر رہے ہیں۔", "references": ["دادا دادا تلاش کر رہے ہیں۔"]}
+{"input": "subject: دوست | verb: اسکیٹنگ کرتے | object: یونیفارم", "prediction": "دوست یونیفارم پہن کر اسکیٹنگ کرتے ہیں", "references": ["دوست یونیفارم پہن کر اسکیٹنگ کرتے ہیں"]}
+{"input": "subject: ماما | verb: کھانا بناتی | object: بڑی بہن", "prediction": "ماما بڑی بہن کے ساتھ کھانا بناتی ہیں", "references": ["ماما بڑی بہن کے ساتھ کھانا بناتی ہیں"]}
+{"input": "subject: ٹیچر | verb: کھیلنا | object: کتاب", "prediction": "ٹیچر کتاب سے کھیلنا چاہتی ہیں۔", "references": ["ٹیچر کتاب سے کھیلنا چاہتی ہیں۔"]}
+{"input": "subject: دوست | verb: خریدنا | object: پینٹ", "prediction": "دوست پینٹ خریدنا چاہتا ہے۔", "references": ["دوست پینٹ خریدنا چاہتا ہے۔"]}
+{"input": "subject: میں | verb: ڈرائنگ کرتا | object: کتاب", "prediction": "میں کتاب پہ ڈرائنگ کرتا ہوں", "references": ["میں کتاب پہ ڈرائنگ کرتا ہوں", "میں کتاب پہ ڈرائنگ کرتی ہوں"]}
+{"input": "subject: ناناجان | verb: پینا | object: چائے", "prediction": "ناناجان چائے پینا چاہتے ہیں۔", "references": ["ناناجان چائے پینا چاہتے ہیں۔"]}
+{"input": "subject: ناناجان | verb: ساٰٰئیکل چلاتے | object: پیزا", "prediction": "ناناجان پیزا کھا کرساٰٰئیکل چلاتے ہیں", "references": ["ناناجان پیزا کھا کرساٰٰئیکل چلاتے ہیں"]}
+{"input": "subject: بچہ | verb: صفائی | object: موٹر بائیک", "prediction": "بچہ موٹر بائیک کی صفائی کر رہا ہے", "references": ["بچہ موٹر بائیک کی صفائی کر رہا ہے"]}
+{"input": "subject: چھوٹا بھائی | verb: - | object: یونیفارم", "prediction": "چھوٹا بھائی یونیفارم پہن کرکھانا بناتا ہے", "references": ["چھوٹا بھائی یونیفارم پہن کرکھانا بناتا ہے"]}
+{"input": "subject: دادی جان | verb: پینا | object: جوس", "prediction": "دادی جان جوس پینا چاہتی ہیں۔", "references": ["دادی جان جوس پینا چاہتی ہیں۔"]}
+{"input": "subject: بابا | verb: گرنا | object: سٹیشن", "prediction": "بابا سٹیشن پہ گرگئے", "references": ["بابا سٹیشن پہ گرگئے"]}
+{"input": "subject: چھوٹا بھائی | verb: دھونا | object: سکارف", "prediction": "چھوٹا بھائی سکارف دھونا چاہتا ہے", "references": ["چھوٹا بھائی سکارف دھونا چاہتا ہے"]}
+{"input": "subject: نانی جان | verb: اسکیٹنگ کرتی | object: گھر", "prediction": "نانی جان گھر میں اسکیٹنگ کرتی ہیں", "references": ["نانی جان گھر میں اسکیٹنگ کرتی ہیں"]}
+{"input": "subject: بابا | verb: جانا | object: ٹی وی روم", "prediction": "بابا ٹی وی روم جانا چاہتے ہیں۔", "references": ["بابا ٹی وی روم جانا چاہتے ہیں۔"]}
+{"input": "subject: ٹیچر | verb: بات کرنا | object: چھوٹے بھائی", "prediction": "ٹیچر چھوٹے بھائی سے بات کرنا چاہتے ہیں ۔", "references": ["ٹیچر چھوٹے بھائی سے بات کرنا چاہتے ہیں ۔"]}
+{"input": "subject: میں | verb: جانا | object: ڈاکٹر", "prediction": "میں ڈاکٹر کے ساتھ جانا چاہتا ہوں۔", "references": ["میں ڈاکٹر کے ساتھ جانا چاہتا ہوں۔", "میں ڈاکٹر کے پاس جانا چاہتا ہوں۔"]}
+{"input": "subject: داداجان | verb: ورزش کرتے | object: ہسپتال", "prediction": "داداجان ہسپتال میں ورزش کرتے ہیں", "references": ["داداجان ہسپتال میں ورزش کرتے ہیں"]}
+{"input": "subject: چھوٹا بھائی | verb: خریدنا | object: آئس کریم", "prediction": "چھوٹا بھائی آئس کریم خریدنا چاہتا ہے۔", "references": ["چھوٹا بھائی آئس کریم خریدنا چاہتا ہے۔"]}
+{"input": "subject: ٹیچر | verb: کھانا بنانا | object: پسند", "prediction": "ٹیچر کھانا بنانا پسند کرتا ہے", "references": ["ٹیچر کھانا بنانا پسند کرتا ہے"]}
+{"input": "subject: دوست | verb: ورزش کرتے | object: کیچن", "prediction": "دوست کیچن میں ورزش کرتے ہیں", "references": ["دوست کیچن میں ورزش کرتے ہیں"]}
+{"input": "subject: دادی جان | verb: کھیلنا | object: ٹینس", "prediction": "دادی جان ٹینس کھیلنا چاہتی ہیں۔", "references": ["دادی جان ٹینس کھیلنا چاہتی ہیں۔"]}
+{"input": "subject: لڑکا | verb: ڈرائنگ کرتا | object: ٹی شرٹ", "prediction": "لڑکا ٹی شرٹ کی ڈرائنگ کرتا ہے", "references": ["لڑکا ٹی شرٹ کی ڈرائنگ کرتا ہے"]}
+{"input": "subject: میں | verb: کھانا | object: چاول", "prediction": "میں چاول کھانا چاہتی ہوں۔", "references": ["میں چاول کھانا چاہتا ہوں۔", "میں چاول کھانا چاہتی ہوں۔"]}
+{"input": "subject: بابا | verb: کھانا بناتے | object: گھر", "prediction": "بابا گھر میں کھانا بناتے ہیں", "references": ["بابا گھر میں کھانا بناتے ہیں"]}
+{"input": "subject: ڈاکٹر | verb: اتارنا | object: ٹائی", "prediction": "ڈاکٹر ٹائی اتارنا چاہتا ہے۔", "references": ["ڈاکٹر ٹائی اتارنا چاہتا ہے۔"]}
+{"input": "subject: بڑی بہن | verb: اتارنا | object: گلفز", "prediction": "بڑی بہن گلفز اتارنا چاہتی ہے۔", "references": ["بڑی بہن گلفز اتارنا چاہتی ہے۔"]}
+{"input": "subject: لڑکی | verb: کھانا بنانا | object: پسند نہیں", "prediction": "لڑکی کھانا بنانا پسند نہیں کرتی ہے", "references": ["لڑکی کھانا بنانا پسند نہیں کرتی ہے"]}
+{"input": "subject: ماما | verb: گرنا | object: ٹی وی روم", "prediction": "ماما ٹی وی روم میں گرگئیں", "references": ["ماما ٹی وی روم میں گرگئیں"]}
+{"input": "subject: میں | verb: جانا | object: ہسپتال", "prediction": "میں ہسپتال جانا چاہتا ہوں۔", "references": ["میں ہسپتال جانا چاہتا ہوں۔"]}
+{"input": "subject: دادی جان | verb: شام | object: قمیص", "prediction": "دادی جان شام کے وقت قمیص دھونا چاہتی ہیں", "references": ["دادی جان شام کے وقت قمیص دھونا چاہتی ہیں"]}
+{"input": "subject: دوست | verb: خریدنا | object: بسکٹ", "prediction": "دوست بسکٹ خریدنا چاہتا ہے۔", "references": ["دوست بسکٹ خریدنا چاہتا ہے۔"]}
+{"input": "subject: چھوٹی بہن | verb: جانا | object: چڑیا گھر", "prediction": "چھوٹی بہن چڑیا گھر جانا چاہتی ہے۔", "references": ["چھوٹی بہن چڑیا گھر جانا چاہتی ہے۔"]}
+{"input": "subject: چھوٹی بہن | verb: چپس | object: -", "prediction": "چھوٹی بہن چپس بناتی ہے", "references": ["چھوٹی بہن چپس بناتی ہے"]}
+{"input": "subject: میں | verb: تلاش | object: موٹر سائیکل", "prediction": "میں موٹر سائیکل تلاش کر رہی ہوں۔", "references": ["میں موٹر سائیکل تلاش کر رہا ہوں۔", "میں موٹر سائیکل تلاش کر رہی ہوں۔"]}
+{"input": "subject: میں | verb: تیرتا | object: شام", "prediction": "میں شام کےوقت تیرتی ہوں", "references": ["میں شام کےوقت تیرتا ہوں", "میں شام کےوقت تیرتی ہوں"]}
+{"input": "subject: بڑا بھائی | verb: اسکیٹنگ کرتا | object: شام", "prediction": "بڑا بھائی شام کے وقت اسکیٹنگ کرتا ہے", "references": ["بڑا بھائی شام کے وقت اسکیٹنگ کرتا ہے"]}
+{"input": "subject: لڑکی | verb: کھانا بناتی | object: چھوٹا بھائی", "prediction": "لڑکی چھوٹے بھائی کے ساتھ کھانا بناتی ہے", "references": ["لڑکی چھوٹے بھائی کے ساتھ کھانا بناتی ہے"]}
+{"input": "subject: ٹیچر | verb: ساٰٰئیکل چلاتا | object: گھر", "prediction": "ٹیچر گھر میں سائیکل چلاتا ہے", "references": ["ٹیچر گھر میں سائیکل چلاتا ہے"]}
+{"input": "subject: چھوٹی بہن | verb: ساٰٰئیکل چلاتی | object: جوس", "prediction": "چھوٹی بہن جوس پی کر سائیکل چلاتی ہے", "references": ["چھوٹی بہن جوس پی کر سائیکل چلاتی ہے"]}
+{"input": "subject: بڑی بہن | verb: - | object: دودھ", "prediction": "بڑی بہن کو دودھ چاہیے۔", "references": ["بڑی بہن کو دودھ چاہیے۔"]}
+{"input": "subject: نانا جان | verb: دھونا | object: جیکٹ", "prediction": "نانا جان جیکٹ دھونا چاہتے ہیں", "references": ["نانا جان جیکٹ دھونا چاہتے ہیں"]}
+{"input": "subject: بابا | verb: صبح | object: پینٹ", "prediction": "بابا صبح کے وقت پینٹ دھونا چاہتے ہیں", "references": ["بابا صبح کے وقت پینٹ دھونا چاہتے ہیں"]}
+{"input": "subject: بابا | verb: شام | object: ٹائی", "prediction": "بابا شام کے وقت ٹائی دھونا چاہتے ہیں", "references": ["بابا شام کے وقت ٹائی دھونا چاہتے ہیں"]}
+{"input": "subject: چھوٹی بہن | verb: پینٹنگ کرتی | object: سٹوری بک", "prediction": "چھوٹی بہن سٹوری بک پہ پینٹنگ کرتی ہے", "references": ["چھوٹی بہن سٹوری بک پہ پینٹنگ کرتی ہے"]}
+{"input": "subject: چھوٹی بہن | verb: ڈرائنگ کرتی | object: بلی", "prediction": "چھوٹی بہن بلی کی ڈرائنگ کرتی ہے", "references": ["چھوٹی بہن بلی کی ڈرائنگ کرتی ہے"]}
+{"input": "subject: چھوٹا بھائی | verb: دھونا | object: آ نکھ", "prediction": "چھوٹا بھائی آ نکھ دھونا چاہتا ہے", "references": ["چھوٹا بھائی آ نکھ دھونا چاہتا ہے"]}
+{"input": "subject: بڑا بھائی | verb: دھونا | object: ناک", "prediction": "بڑا بھائی ناک دھونا چاہتا ہے", "references": ["بڑا بھائی ناک دھونا چاہتا ہے"]}
+{"input": "subject: چھوٹی بہن | verb: کھانا بناتی | object: سکول", "prediction": "چھوٹی بہن سکول میں کھانا بناتی ہے", "references": ["چھوٹی بہن سکول میں کھانا بناتی ہے"]}
+{"input": "subject: دوست | verb: جانا | object: ماما", "prediction": "دوست ماما کے ساتھ جانا چاہتا ہے۔", "references": ["دوست ماما کے ساتھ جانا چاہتا ہے۔", "دوست ماما کے پاس جانا چاہتا ہے۔"]}
+{"input": "subject: چھوٹی بہن | verb: پینٹنگ کرتی | object: ٹوپی", "prediction": "چھوٹی بہن ٹوپی کی پینٹنگ کرتی ہے", "references": ["چھوٹی بہن ٹوپی کی پینٹنگ کرتی ہے"]}
+{"input": "subject: میں | verb: اداس | object: نہیں", "prediction": "میں بور نہیں ہو رہا ہوں۔", "references": ["میں اُداس نہیں ہوں۔"]}
+{"input": "subject: دادی جان | verb: اسکیٹنگ کرتی | object: سوپ", "prediction": "دادی جان سوپ پی کر اسکیٹنگ کرتی ہیں", "references": ["دادی جان سوپ پی کر اسکیٹنگ کرتی ہیں"]}
+{"input": "subject: دادی جان | verb: ساٰٰئیکل چلاتی | object: کیچن", "prediction": "دادی جان کیچن میں سائیکل چلاتی ہیں", "references": ["دادی جان کیچن میں سائیکل چلاتی ہیں"]}
+{"input": "subject: میں | verb: ساٰٰئیکل چلاتی | object: شلوار", "prediction": "میں شلوار پہن کر ساٰٰئیکل چلاتی ہوں", "references": ["میں شلوار پہن کر ساٰٰئیکل چلاتی ہوں"]}
+{"input": "subject: ناناجان | verb: ساٰٰئیکل چلاتے | object: لنچ باکس", "prediction": "ناناجان لنچ باکس کھا کرساٰٰئیکل چلاتے ہیں", "references": ["ناناجان لنچ باکس کھا کرساٰٰئیکل چلاتے ہیں"]}
+{"input": "subject: بڑی بہن | verb: جیم | object: -", "prediction": "بڑی بہن جیم بناتی ہے", "references": ["بڑی بہن جیم بناتی ہے"]}
+{"input": "subject: ٹیچر | verb: کھانا بنانا | object: پسند نہیں", "prediction": "ٹیچر کھانا بنانا پسند نہیں کرتا ہے", "references": ["ٹیچر کھانا بنانا پسند نہیں کرتا ہے"]}
+{"input": "subject: بچہ | verb: ساٰٰئیکل چلاتا | object: دودھ", "prediction": "بچہ دودھ پی کر سائیکل چلاتا ہے", "references": ["بچہ دودھ پی کر سائیکل چلاتا ہے"]}
+{"input": "subject: دوست | verb: ڈرائنگ کرتے | object: سکول", "prediction": "دوست سکول میں ڈرائنگ کرتے ہیں", "references": ["دوست سکول میں ڈرائنگ کرتے ہیں"]}
+{"input": "subject: میں | verb: ساٰٰئیکل چلا تا | object: چڑیاگھر", "prediction": "میں چڑیاگھر میں ساٰٰئیکل چلاتا ہوں", "references": ["میں چڑیاگھر میں ساٰٰئیکل چلاتا ہوں"]}
+{"input": "subject: میں | verb: ساٰٰئیکل چلا تا | object: پارک", "prediction": "میں پارک میں ساٰٰئیکل چلاتا ہوں", "references": ["میں پارک میں ساٰٰئیکل چلاتا ہوں"]}
+{"input": "subject: نانی جان | verb: دھونا | object: ٹی شرٹ", "prediction": "نانی جان ٹی شرٹ دھونا چاہتی ہیں", "references": ["نانی جان ٹی شرٹ دھونا چاہتی ہیں"]}
+{"input": "subject: دادا | verb: تلاش | object: گیند", "prediction": "دادا گیند تلاش کر رہے ہیں۔", "references": ["دادا گیند تلاش کر رہے ہیں۔"]}
+{"input": "subject: استاد | verb: خریدنا | object: آئس کریم", "prediction": "استاد آئس کریم خریدنا چاہتا ہے۔", "references": ["استاد آئس کریم خریدنا چاہتا ہے۔"]}
+{"input": "subject: چھو ٹا بھائی | verb: کھیلنا | object: بیڈ روم", "prediction": "چھو ٹا بھائی بیڈ روم میں کھیلنا چاہتا ہے۔", "references": ["چھو ٹا بھائی بیڈ روم میں کھیلنا چاہتا ہے۔"]}
+{"input": "subject: بڑا بھائی | verb: ورزش کرتا | object: گھر", "prediction": "بڑا بھائی گھر میں ورزش کرتا ہے", "references": ["بڑا بھائی گھر میں ورزش کرتا ہے"]}
+{"input": "subject: دوست | verb: جیم | object: -", "prediction": "دوست جیم بناتے ہیں", "references": ["دوست جیم بناتے ہیں"]}
+{"input": "subject: بابا | verb: جانا | object: چھوٹے بھائی", "prediction": "بابا چھوٹے بھائی کے ساتھ جانا چاہتے ہیں۔", "references": ["بابا چھوٹے بھائی کے ساتھ جانا چاہتے ہیں۔", "بابا چھوٹے بھائی کے پاس جانا چاہتے ہیں۔"]}
+{"input": "subject: میں | verb: اسکیٹنگ کرتی | object: بازار", "prediction": "میں بازار میں اسکیٹنگ کرتی ہوں", "references": ["میں بازار میں اسکیٹنگ کرتی ہوں"]}
+{"input": "subject: لڑکی | verb: تیرتی | object: چڑیاگھر", "prediction": "لڑکی چڑیاگھر میں تیرتی ہے", "references": ["لڑکی چڑیاگھر میں تیرتی ہے"]}
+{"input": "subject: داداجان | verb: ساٰٰئیکل چلاتے | object: چاول", "prediction": "داداجان چائے کھا کر ساٰٰئیکل چلاتے ہیں", "references": ["داداجان چاول کھا کر ساٰٰئیکل چلاتے ہیں"]}
+{"input": "subject: میں | verb: پسند | object: ٹیڈی بیئر", "prediction": "میں ٹیڈی بیئر پسند کرتا ہوں", "references": ["میں ٹیڈی بیئر پسند کرتا ہوں"]}
+{"input": "subject: بڑا بھائی | verb: خریدنا | object: ٹائی", "prediction": "بڑا بھائی ٹائی خریدنا چاہتا ہے۔", "references": ["بڑا بھائی ٹائی خریدنا چاہتا ہے۔"]}
+{"input": "subject: بچہ | verb: تیرتا | object: بس سٹاپ", "prediction": "بچہ بس سٹاپ پہ تیرتا ہے", "references": ["بچہ بس سٹاپ پہ تیرتا ہے"]}
+{"input": "subject: بہن | verb: خریدنا | object: پھل", "prediction": "بہن پھل خریدنا چاہتی ہے۔", "references": ["بہن پھل خریدنا چاہتی ہے۔"]}
+{"input": "subject: چھوٹا بھائی | verb: کھانا بناتا | object: سٹیشن", "prediction": "چھوٹا بھائی سٹیشن پہ کھانا بناتا ہے", "references": ["چھوٹا بھائی سٹیشن پہ کھانا بناتا ہے"]}
+{"input": "subject: میں | verb: ڈرائنگ کرتا | object: پارک", "prediction": "میں پارک میں ڈرائنگ کرتا ہوں", "references": ["میں پارک میں ڈرائنگ کرتا ہوں", "میں پارک میں ڈرائنگ کرتی ہوں"]}
+{"input": "subject: ماما | verb: دھونا | object: بال", "prediction": "ماما بال دھونا چاہتی ہیں", "references": ["ماما بال دھونا چاہتی ہیں"]}
+{"input": "subject: لڑکا | verb: تیرتا | object: سٹیشن", "prediction": "لڑکا سٹیشن پہ تیرتا ہے", "references": ["لڑکا سٹیشن پہ تیرتا ہے"]}
+{"input": "subject: میں | verb: خریدنا | object: گاڑی", "prediction": "میں گاڑی خریدنا چاہتی ہوں۔", "references": ["میں گاڑی خریدنا چاہتا ہوں۔", "میں گاڑی خریدنا چاہتی ہوں۔"]}
+{"input": "subject: میں | verb: تلاش | object: بس", "prediction": "میں بس تلاش کر رہی ہوں۔", "references": ["میں بس تلاش کر رہا ہوں۔", "میں بس تلاش کر رہی ہوں۔"]}
+{"input": "subject: ماما | verb: اسکیٹنگ کرتی | object: آ ئسکریم", "prediction": "ماما آ ئسکریم کھا کر اسکیٹنگ کرتی ہیں", "references": ["ماما آ ئسکریم کھا کر اسکیٹنگ کرتی ہیں"]}
+{"input": "subject: دادی | verb: تلاش | object: گھوڑا", "prediction": "دادی گھوڑا تلاش کر رہی ہیں۔", "references": ["دادی گھوڑا تلاش کر رہی ہیں۔"]}
+{"input": "subject: دوست | verb: خریدنا | object: فٹ بال", "prediction": "دوست فٹ بال خریدنا چاہتا ہے۔", "references": ["دوست فٹ بال خریدنا چاہتا ہے۔"]}
+{"input": "subject: دوست | verb: ورزش کرتے | object: ٹی وی روم", "prediction": "دوست ٹی وی روم میں ورزش کرتے ہیں", "references": ["دوست ٹی وی روم میں ورزش کرتے ہیں"]}
+{"input": "subject: چھوٹی بہن | verb: ساٰٰئیکل چلاتی | object: ٹوپی", "prediction": "چھوٹی بہن ٹوپی پہن کر سائیکل چلاتی ہے", "references": ["چھوٹی بہن ٹوپی پہن کر سائیکل چلاتی ہے"]}
+{"input": "subject: بابا | verb: پسند نہیں | object: ڈبل روٹی جیم", "prediction": "بابا کو ڈبل روٹی جیم پسند نہیں ہے۔", "references": ["بابا کو ڈبل روٹی جیم پسند نہیں ہے۔"]}
+{"input": "subject: میں | verb: سردی | object: کھیلتا", "prediction": "میں سردی میں جراب پہنتا ہوں", "references": ["میں سردی میں برف کے ساتھ کھیلتا ہوں۔"]}
+{"input": "subject: بہن | verb: خریدنا | object: دوپٹہ", "prediction": "بہن دوپٹہ خریدنا چاہتی ہے۔", "references": ["بہن دوپٹہ خریدنا چاہتی ہے۔"]}
+{"input": "subject: دادی | verb: تلاش | object: جیکٹ", "prediction": "دادی جیکٹ تلاش کر رہی ہیں۔", "references": ["دادی جیکٹ تلاش کر رہی ہیں۔"]}
+{"input": "subject: مجھے | verb: دیکھنا | object: بلاکس", "prediction": "مجھے بلاکس دیکھنا ہے۔", "references": ["مجھے بلاکس دیکھنےہے۔"]}
+{"input": "subject: نانی جان | verb: ڈرائنگ کرتی | object: بلی", "prediction": "نانی جان بلی کی ڈرائنگ کرتی ہیں", "references": ["نانی جان بلی کی ڈرائنگ کرتی ہیں"]}
+{"input": "subject: دادی جان | verb: ڈرائنگ کرتی | object: کیڑے", "prediction": "دادی جان کیڑے کی ڈرائنگ کرتی ہیں", "references": ["دادی جان کیڑے کی ڈرائنگ کرتی ہیں"]}
+{"input": "subject: بابا | verb: کھانا | object: انڈا", "prediction": "بابا انڈا کھانا چاہتے ہیں۔", "references": ["بابا انڈا کھانا چاہتے ہیں۔"]}
+{"input": "subject: میں | verb: ورزش کرتا | object: شرٹ", "prediction": "میں شرٹ پہن کر ورزش کرتا ہوں", "references": ["میں شرٹ پہن کر ورزش کرتا ہوں"]}
+{"input": "subject: ناناجان | verb: پسند | object: ڈبل روٹی جیم", "prediction": "ناناجان کو ڈبل روٹی جیم پسند ہے۔", "references": ["ناناجان کو ڈبل روٹی جیم پسند ہے۔"]}
+{"input": "subject: دوست | verb: پینٹنگ کرتے | object: جیکٹ", "prediction": "دوست جیکٹ کی پینٹنگ کرتے ہیں", "references": ["دوست جیکٹ کی پینٹنگ کرتے ہیں"]}
+{"input": "subject: چھوٹی بہن | verb: غصہ | object: -", "prediction": "چھوٹی بہن کو غصہ آ رہا ہے۔", "references": ["چھوٹی بہن کو غصہ آ رہا ہے۔"]}
+{"input": "subject: چھوٹی بہن | verb: ساٰٰئیکل چلاتی | object: پاستا", "prediction": "چھوٹی بہن پاستاکھا کر سائیکل چلاتی ہے", "references": ["چھوٹی بہن پاستاکھا کر سائیکل چلاتی ہے"]}
+{"input": "subject: بچہ | verb: کھانا | object: ڈبل روٹی", "prediction": "بچہ ڈبل روٹی کھانا چاہتا ہوں۔", "references": ["بچہ ڈبل روٹی کھانا چاہتا ہوں۔"]}
+{"input": "subject: میں | verb: تلاش | object: دادا", "prediction": "میں دادا تلاش کر رہی ہوں۔", "references": ["میں دادا تلاش کر رہا ہوں۔", "میں دادا تلاش کر رہی ہوں۔"]}
+{"input": "subject: ڈاکٹر | verb: ساٰٰئیکل چلاتا | object: شرٹ", "prediction": "ڈاکٹر شرٹ پہن کر سائیکل چلاتا ہے", "references": ["ڈاکٹر شرٹ پہن کر سائیکل چلاتا ہے"]}
+{"input": "subject: ناناجان | verb: ڈرائنگ کرتے | object: پپی", "prediction": "ناناجان پپی کی ڈرائنگ کرتے ہیں", "references": ["ناناجان پپی کی ڈرائنگ کرتے ہیں"]}
+{"input": "subject: بڑے بھائی | verb: کھیلنا | object: ویڈیو گیم", "prediction": "بڑے بھائی ویڈیو گیم سے کھیلنا چاہتا ہے۔", "references": ["بڑے بھائی ویڈیو گیم سے کھیلنا چاہتا ہے۔"]}
+{"input": "subject: داداجان | verb: ساٰٰئیکل چلاتے | object: گلفز", "prediction": "داداجان گلفز پہن کر ساٰٰئیکل چلاتے ہیں", "references": ["داداجان گلفز پہن کر ساٰٰئیکل چلاتے ہیں"]}
+{"input": "subject: میں | verb: گرمی | object: شارٹس", "prediction": "گرمی میں شارٹس تلاش کر رہی ہوں۔", "references": ["میں گرمی میں شارٹس پہنتا ہوں۔"]}
+{"input": "subject: والد | verb: تلاش | object: کچھوا", "prediction": "والد کچھوا تلاش کر رہے ہیں۔", "references": ["والد کچھوا تلاش کر رہے ہیں۔"]}
+{"input": "subject: داداجان | verb: ڈرائنگ کرتے | object: چیونٹی", "prediction": "داداجان چیونٹی کی ڈرائنگ کرتے ہیں", "references": ["داداجان چیونٹی کی ڈرائنگ کرتے ہیں"]}
+{"input": "subject: چھوٹی بہن | verb: پینٹنگ کرتی | object: بینگلز", "prediction": "چھوٹی بہن بینگلز کی پینٹنگ کرتی ہے", "references": ["چھوٹی بہن بینگلز کی پینٹنگ کرتی ہے"]}
+{"input": "subject: لڑکی | verb: اسکیٹنگ کرتی | object: جوتا", "prediction": "لڑکی جوتا پہن کر اسکیٹنگ کرتی ہے", "references": ["لڑکی جوتا پہن کر اسکیٹنگ کرتی ہے"]}
+{"input": "subject: داداجان | verb: ورزش کرتے | object: بنیان", "prediction": "داداجان بنیان پہن کر ورزش کرتے ہیں", "references": ["داداجان بنیان پہن کر ورزش کرتے ہیں"]}
+{"input": "subject: بچہ | verb: پینٹنگ کرتا | object: چوزہ", "prediction": "بچہ چوزے کی پینٹنگ کرتا ہے", "references": ["بچہ چوزے کی پینٹنگ کرتا ہے"]}
+{"input": "subject: ماما | verb: ساٰٰئیکل چلاتی | object: جوتا", "prediction": "ماما جوتا پہن کر ساٰٰئیکل چلاتی ہیں", "references": ["ماما جوتا پہن کر ساٰٰئیکل چلاتی ہیں"]}
+{"input": "subject: نانی جان | verb: کھیلنا | object: بورڈ گیم", "prediction": "نانی جان بورڈ گیم سے کھیلنا چاہتی ہیں۔", "references": ["نانی جان بورڈ گیم سے کھیلنا چاہتی ہیں۔"]}
+{"input": "subject: لڑکا | verb: ساٰٰئیکل چلاتا | object: بنیان", "prediction": "لڑکا بنیان پہن کر سائیکل چلاتا ہے", "references": ["لڑکا بنیان پہن کر سائیکل چلاتا ہے"]}
+{"input": "subject: چھوٹی بہن | verb: صفائی | object: دوپہر", "prediction": "چھوٹی بہن دوپہر سے صفائی کر رہی ہے", "references": ["چھوٹی بہن دوپہر سے صفائی کر رہی ہے"]}
+{"input": "subject: چھوٹی بہن | verb: پسند نہیں | object: میکرونیز", "prediction": "چھوٹی بہن کو میکرونیز پسند نہیں ہے۔", "references": ["چھوٹی بہن کو میکرونیز پسند نہیں ہے۔"]}
+{"input": "subject: دادی جان | verb: شام | object: شرٹ", "prediction": "دادی جان شام کے وقت شرٹ دھونا چاہتی ہیں", "references": ["دادی جان شام کے وقت شرٹ دھونا چاہتی ہیں"]}
+{"input": "subject: دوست | verb: ساٰٰئیکل چلاتے | object: پانی", "prediction": "دوست پانی پی کر ساٰٰئیکل چلاتے ہیں", "references": ["دوست پانی پی کر ساٰٰئیکل چلاتے ہیں"]}
+{"input": "subject: بڑا بھائی | verb: پینٹنگ کرتا | object: بینگلز", "prediction": "بڑا بھائی بینگلز کی پینٹنگ کرتا ہے", "references": ["بڑا بھائی بینگلز کی پینٹنگ کرتا ہے"]}
+{"input": "subject: ماما | verb: ورزش کرتی | object: رات", "prediction": "ماما رات کے وقت ورزش کرتی ہیں", "references": ["ماما رات کے وقت ورزش کرتی ہیں"]}
+{"input": "subject: ڈاکٹر | verb: پسند | object: جوس", "prediction": "ڈاکٹر کو جوس پسند ہے۔", "references": ["ڈاکٹر کو جوس پسند ہے۔"]}
+{"input": "subject: بڑی بہن | verb: انگلیاں | object: درد", "prediction": "بڑی بہن کے انگلیوں میں درد ہو رہا ہے۔", "references": ["بڑی بہن کے انگلیوں میں درد ہو رہا ہے۔"]}
+{"input": "subject: بابا | verb: اتارنا | object: ٹوپی", "prediction": "بابا ٹوپی اتارنا چاہتے ہیں۔", "references": ["بابا ٹوپی اتارنا چاہتے ہیں۔"]}
+{"input": "subject: دوست | verb: پسند نہیں | object: چاول", "prediction": "دوست کو چاول پسند نہیں ہے۔", "references": ["دوست کو چاول پسند نہیں ہے۔"]}
+{"input": "subject: بچہ | verb: تیرتا | object: جوتا", "prediction": "بچہ جوتا پہن کرتیرتا ہے", "references": ["بچہ جوتا پہن کرتیرتا ہے"]}
+{"input": "subject: بچہ | verb: - | object: ٹوپی", "prediction": "بچہ ٹوپی پہن کرکھانا بناتا ہے", "references": ["بچہ ٹوپی پہن کرکھانا بناتا ہے"]}
+{"input": "subject: میں | verb: ورزش کرتا | object: شلوار", "prediction": "میں شلوار پہن کر ورزش کرتا ہوں", "references": ["میں شلوار پہن کر ورزش کرتا ہوں"]}
+{"input": "subject: بڑا بھائی | verb: تیرتا | object: چڑیاگھر", "prediction": "بڑا بھائی چڑیاگھر میں تیرتا ہے", "references": ["بڑا بھائی چڑیاگھر میں تیرتا ہے"]}
+{"input": "subject: بچہ | verb: پہننا | object: ٹوپی", "prediction": "بچہ ٹوپی پہننا چاہتا ہے۔", "references": ["بچہ ٹوپی پہننا چاہتا ہے۔"]}
+{"input": "subject: بابا | verb: پسند | object: نوڈلز", "prediction": "بابا کو نوڈلز پسند ہے۔", "references": ["بابا کو نوڈلز پسند ہے۔"]}
+{"input": "subject: چھوٹا بھائی | verb: اسکیٹنگ کرتا | object: بنیان", "prediction": "چھوٹا بھائی بنیان پہن کر اسکیٹنگ کرتا ہے", "references": ["چھوٹا بھائی بنیان پہن کر اسکیٹنگ کرتا ہے"]}
+{"input": "subject: ماما | verb: کھانا | object: لنچ باکس", "prediction": "ماما اپنا لنچ باکس کھانا چاہتی ہیں۔", "references": ["ماما اپنا لنچ باکس کھانا چاہتی ہیں۔"]}
+{"input": "subject: دادا جان | verb: صبح | object: سکارف", "prediction": "دادا جان صبح کے وقت سکارف دھونا چاہتے ہیں", "references": ["دادا جان صبح کے وقت سکارف دھونا چاہتے ہیں"]}
+{"input": "subject: چھو ٹا بھائی | verb: کھیلنا | object: پینسل", "prediction": "چھو ٹا بھائی پینسل سے کھیلنا چاہتا ہے۔", "references": ["چھو ٹا بھائی پینسل سے کھیلنا چاہتا ہے۔"]}
+{"input": "subject: والد | verb: تلاش | object: پیزا", "prediction": "والد پیزا تلاش کر رہے ہیں۔", "references": ["والد پیزا تلاش کر رہے ہیں۔"]}
+{"input": "subject: نانی جان | verb: شام | object: ٹائی", "prediction": "نانی جان شام کے وقت ٹائی دھونا چاہتی ہیں", "references": ["نانی جان شام کے وقت ٹائی دھونا چاہتی ہیں"]}
+{"input": "subject: ناناجان | verb: ڈرائنگ کرتے | object: سکارف", "prediction": "ناناجان سکارف کی ڈرائنگ کرتے ہیں", "references": ["ناناجان سکارف کی ڈرائنگ کرتے ہیں"]}
+{"input": "subject: ماں | verb: تلاش | object: برگر", "prediction": "ماں برگر تلاش کر رہی ہیں۔", "references": ["ماں برگر تلاش کر رہی ہیں۔"]}
+{"input": "subject: نانی جان | verb: پینا | object: دودھ", "prediction": "نانی جان دودھ پینا چاہتی ہیں۔", "references": ["نانی جان دودھ پینا چاہتی ہیں۔"]}
+{"input": "subject: دادی | verb: تلاش | object: بسکٹ", "prediction": "دادی بسکٹ تلاش کر رہی ہیں۔", "references": ["دادی بسکٹ تلاش کر رہی ہیں۔"]}
+{"input": "subject: چھوٹی بہن | verb: کھیلنا | object: پززل", "prediction": "چھوٹی بہن پززل سے کھیلنا چاہتی ہے۔", "references": ["چھوٹی بہن پززل سے کھیلنا چاہتی ہے۔"]}
+{"input": "subject: دوست | verb: خریدنا | object: ٹی شرٹ", "prediction": "دوست ٹی شرٹ خریدنا چاہتا ہے۔", "references": ["دوست ٹی شرٹ خریدنا چاہتا ہے۔"]}
+{"input": "subject: دوست | verb: تیرتے | object: صبح", "prediction": "دوست صبح کےوقت تیرتے ہیں", "references": ["دوست صبح کےوقت تیرتے ہیں"]}
+{"input": "subject: دادی جان | verb: ورزش کرتی | object: ٹائی", "prediction": "دادی جان ٹائی پہن کر ورزش کرتی ہیں", "references": ["دادی جان ٹائی پہن کر ورزش کرتی ہیں"]}
+{"input": "subject: ڈاکٹر | verb: پسند نہیں | object: سینڈوچ", "prediction": "ڈاکٹر کو سینڈوچ پسند نہیں ہے۔", "references": ["ڈاکٹر کو سینڈوچ پسند نہیں ہے۔"]}
+{"input": "subject: نانی جان | verb: تیرتی | object: ٹی وی روم", "prediction": "نانی جان ٹی وی روم میں تیرتی ہیں", "references": ["نانی جان ٹی وی روم میں تیرتی ہیں"]}
+{"input": "subject: دادی جان | verb: صبح | object: بنیان", "prediction": "دادی جان صبح کے وقت بنیان دھونا چاہتی ہیں", "references": ["دادی جان صبح کے وقت بنیان دھونا چاہتی ہیں"]}
+{"input": "subject: چھوٹا بھائی | verb: ساٰٰئیکل چلاتا | object: جوس", "prediction": "چھوٹا بھائی جوس پی کر سائیکل چلاتا ہے", "references": ["چھوٹا بھائی جوس پی کر سائیکل چلاتا ہے"]}
+{"input": "subject: لڑکا | verb: اسکیٹنگ کرتا | object: ڈبل روٹی", "prediction": "لڑکا ڈبل روٹی کھا کر اسکیٹنگ کرتا ہے", "references": ["لڑکا ڈبل روٹی کھا کر اسکیٹنگ کرتا ہے"]}
+{"input": "subject: دادا | verb: خریدنا | object: پزل", "prediction": "دادا پزل خریدنا چاہتے ہیں۔", "references": ["دادا پزل خریدنا چاہتے ہیں۔"]}
+{"input": "subject: ماما | verb: گرنا | object: سکول", "prediction": "ماما سکول میں گرگئیں", "references": ["ماما سکول میں گرگئیں"]}
+{"input": "subject: بڑا بھائی | verb: ورزش کرتا | object: شام", "prediction": "بڑا بھائی شام کے وقت ورزش کرتا ہے", "references": ["بڑا بھائی شام کے وقت ورزش کرتا ہے"]}
+{"input": "subject: داداجان | verb: پہننا | object: ٹوپی", "prediction": "داداجان ٹوپی پہننا چاہتے ہیں۔", "references": ["داداجان ٹوپی پہننا چاہتے ہیں۔"]}
+{"input": "subject: میں | verb: ساٰٰئیکل چلا تا | object: ڈبل روٹی", "prediction": "میں ڈبل روٹی کھا کر ساٰٰئیکل چلاتا ہوں", "references": ["میں ڈبل روٹی کھا کر ساٰٰئیکل چلاتا ہوں"]}
+{"input": "subject: داداجان | verb: - | object: پاستا", "prediction": "داداجان کو پاستا چاہیے۔", "references": ["داداجان کو پاستا چاہیے۔"]}
+{"input": "subject: ٹیچر | verb: کھیلنا | object: بببلز", "prediction": "ٹیچر بببلز سے کھیلنا چاہتی ہیں۔", "references": ["ٹیچر بببلز سے کھیلنا چاہتی ہیں۔"]}
+{"input": "subject: نانی جان | verb: ڈرائنگ کرتی | object: سٹوری بک", "prediction": "نانی جان سٹوری بک پہ ڈرائنگ کرتی ہیں", "references": ["نانی جان سٹوری بک پہ ڈرائنگ کرتی ہیں"]}
+{"input": "subject: بچہ | verb: ڈرائنگ کرتا | object: کیچن", "prediction": "بچہ کیچن میں ڈرائنگ کرتا ہے", "references": ["بچہ کیچن میں ڈرائنگ کرتا ہے"]}
+{"input": "subject: دادی جان | verb: پسند | object: چائے", "prediction": "دادی جان کو چائے پسند ہے۔", "references": ["دادی جان کو چائے پسند ہے۔"]}
+{"input": "subject: میں | verb: شام | object: جوتا", "prediction": "میں شام کے وقت جوتا دھونا چاہتا ہوں", "references": ["میں شام کے وقت جوتا دھونا چاہتا ہوں", "میں شام کے وقت جوتا دھونا چاہتی ہوں"]}
+{"input": "subject: ناناجان | verb: کھانا | object: چاکلیٹ", "prediction": "ناناجان چاکلیٹ کھانا چاہتے ہیں۔", "references": ["ناناجان چاکلیٹ کھانا چاہتے ہیں۔"]}
+{"input": "subject: ٹیچر | verb: ورزش کرتا | object: بیڈ روم", "prediction": "ٹیچر بیڈ روم میں ورزش کرتا ہے", "references": ["ٹیچر بیڈ روم میں ورزش کرتا ہے"]}
+{"input": "subject: ناناجان | verb: کھانا | object: سوپ", "prediction": "ناناجان سوپ کھانا چاہتے ہیں۔", "references": ["ناناجان سوپ کھانا چاہتے ہیں۔"]}
+{"input": "subject: چھوٹی بہن | verb: ڈرائنگ کرتی | object: شلوار", "prediction": "چھوٹی بہن شلوار کی ڈرائنگ کرتی ہے", "references": ["چھوٹی بہن شلوار کی ڈرائنگ کرتی ہے"]}
+{"input": "subject: ٹیچر | verb: کھیلنا | object: گڑیا", "prediction": "ٹیچر گڑیا سے کھیلنا چاہتی ہیں۔", "references": ["ٹیچر گڑیا سے کھیلنا چاہتی ہیں۔"]}
+{"input": "subject: والد | verb: تلاش | object: چھوٹا بھائی", "prediction": "والد چھوٹا بھائی تلاش کر رہے ہیں۔", "references": ["والد چھوٹا بھائی تلاش کر رہے ہیں۔"]}
+{"input": "subject: چھوٹا بھائی | verb: پہن کر | object: شرٹ", "prediction": "چھوٹا بھائی شرٹ پہن کرکھانا بناتا ہے", "references": ["چھوٹا بھائی شرٹ پہن کرکھانا بناتا ہے"]}
+{"input": "subject: لڑکا | verb: ڈرائنگ کرتا | object: بلی", "prediction": "لڑکا بلی کی ڈرائنگ کرتا ہے", "references": ["لڑکا بلی کی ڈرائنگ کرتا ہے"]}
+{"input": "subject: ماما | verb: رات | object: شوز", "prediction": "ماما رات کے وقت شوز دھونا چاہتی ہیں", "references": ["ماما رات کے وقت شوز دھونا چاہتی ہیں"]}
+{"input": "subject: بڑا بھائی | verb: حلق | object: درد", "prediction": "بڑا بھائی کے حلق میں درد ہو رہا ہے۔", "references": ["بڑا بھائی کے حلق میں درد ہو رہا ہے۔"]}
+{"input": "subject: نانی جان | verb: کھانا بناتی | object: بچہ", "prediction": "نانی جان بچے کے ساتھ کھانا بناتی ہیں", "references": ["نانی جان بچے کے ساتھ کھانا بناتی ہیں"]}
+{"input": "subject: بڑے بھائی | verb: پہننا | object: شلوار", "prediction": "بڑے بھائی شلوار پہننا چاہتا ہے۔", "references": ["بڑے بھائی شلوار پہننا چاہتا ہے۔"]}
+{"input": "subject: ڈاکٹر | verb: پسند نہیں | object: نوڈلز", "prediction": "ڈاکٹر کو نوڈلز پسند نہیں ہے۔", "references": ["ڈاکٹر کو نوڈلز پسند نہیں ہے۔"]}
+{"input": "subject: چھوٹی بہن | verb: پینٹنگ کرتی | object: قمیص", "prediction": "چھوٹی بہن قمیص کی پینٹنگ کرتی ہے", "references": ["چھوٹی بہن قمیص کی پینٹنگ کرتی ہے"]}
+{"input": "subject: ماما | verb: ورزش کرتی | object: جیکٹ", "prediction": "ماما جیکٹ پہن کر ورزش کرتی ہیں", "references": ["ماما جیکٹ پہن کر ورزش کرتی ہیں"]}
+{"input": "subject: بچہ | verb: پسند نہیں | object: پانی", "prediction": "بچہ کو پانی پسند نہیں ہے۔", "references": ["بچہ کو پانی پسند نہیں ہے۔"]}
+{"input": "subject: لڑکا | verb: اسکیٹنگ کرتا | object: پانی", "prediction": "لڑکا پانی پی کر اسکیٹنگ کرتا ہے", "references": ["لڑکا پانی پی کر اسکیٹنگ کرتا ہے"]}
+{"input": "subject: بڑا بھائی | verb: خریدنا | object: اسکرٹ", "prediction": "بڑا بھائی اسکرٹ خریدنا چاہتا ہے۔", "references": ["بڑا بھائی اسکرٹ خریدنا چاہتا ہے۔"]}
+{"input": "subject: میں | verb: اسکیٹنگ کرتی | object: ٹائی", "prediction": "میں ٹائی پہن کر اسکیٹنگ کرتی ہوں", "references": ["میں ٹائی پہن کر اسکیٹنگ کرتی ہوں"]}
+{"input": "subject: بڑی بہن | verb: کھانا | object: فرائز", "prediction": "بڑی بہن فرائز کھانا چاہتی ہیں۔", "references": ["بڑی بہن فرائز کھانا چاہتی ہیں۔"]}
+{"input": "subject: بچہ | verb: جانا | object: بائیک", "prediction": "بچہ بائیک پر جانا چاہتا ہے۔", "references": ["بچہ بائیک پر جانا چاہتا ہے۔"]}
+{"input": "subject: میں | verb: جانا | object: کرکٹ", "prediction": "میں کرکٹ دیکھنے جانا چاہتا ہوں۔", "references": ["میں کرکٹ دیکھنے جانا چاہتا ہوں۔"]}
+{"input": "subject: ماں | verb: خریدنا | object: ویڈیو گیم", "prediction": "ماں ویڈیو گیم خریدنا چاہتی ہیں۔", "references": ["ماں ویڈیو گیم خریدنا چاہتی ہیں۔"]}
+{"input": "subject: دوست | verb: خریدنا | object: ٹافی", "prediction": "دوست ٹافی خریدنا چاہتا ہے۔", "references": ["دوست ٹافی خریدنا چاہتا ہے۔"]}
+{"input": "subject: مجھے | verb: الٹی | object: سبزیاں", "prediction": "مجھے سبزیاں دیکھنا ہے۔", "references": ["مجھے سبزیاں کھا کر الٹی آ رہی ہے"]}
+{"input": "subject: میں | verb: کھولنا | object: دروازہ", "prediction": "میں بریڈ کھولنا چاہتا ہوں", "references": ["میں نے دروازہ کھولا", "میں دروازہ کھولنا چاہتا ہوں"]}
+{"input": "subject: دادی جان | verb: پسند نہیں | object: میکرونیز", "prediction": "دادی جان کو میکرونیز پسند نہیں ہے۔", "references": ["دادی جان کو میکرونیز پسند نہیں ہے۔"]}
+{"input": "subject: نانی جان | verb: جانا | object: بڑے بھائی", "prediction": "نانی جان بڑے بھائی کے ساتھ جانا چاہتی ہیں۔", "references": ["نانی جان بڑے بھائی کے ساتھ جانا چاہتی ہیں۔", "نانی جان بڑے بھائی کے پاس جانا چاہتی ہیں۔"]}
+{"input": "subject: لڑکا | verb: تیرتا | object: گلفز", "prediction": "لڑکا گلفز پہن کرتیرتا ہے", "references": ["لڑکا گلفز پہن کرتیرتا ہے"]}
+{"input": "subject: میں | verb: دھونا | object: جوتا", "prediction": "میں جوتا دھونا چاہتا ہوں", "references": ["میں جوتا دھونا چاہتا ہوں", "میں جوتا دھونا چاہتی ہوں"]}
+{"input": "subject: نانی جان | verb: ڈرائنگ کرتی | object: سٹیشن", "prediction": "نانی جان سٹیشن پہ ڈرائنگ کرتی ہیں", "references": ["نانی جان سٹیشن پہ ڈرائنگ کرتی ہیں"]}
+{"input": "subject: دوست | verb: بات کرنا | object: ڈاکٹر", "prediction": "دوست ڈاکٹر سے بات کرنا چاہتا ہے ۔", "references": ["دوست ڈاکٹر سے بات کرنا چاہتا ہے ۔"]}
+{"input": "subject: ماما | verb: کھانا بناتی | object: بس سٹاپ", "prediction": "ماما بس سٹاپ پہ کھانا بناتی ہیں", "references": ["ماما بس سٹاپ پہ کھانا بناتی ہیں"]}
+{"input": "subject: چھوٹی بہن | verb: پینٹنگ کرتی | object: رات", "prediction": "چھوٹی بہن رات کےوقت پینٹنگ کرتی ہے", "references": ["چھوٹی بہن رات کےوقت پینٹنگ کرتی ہے"]}
+{"input": "subject: لڑکا | verb: اسکیٹنگ کرتا | object: ہسپتال", "prediction": "لڑکا ہسپتال میں اسکیٹنگ کرتا ہے", "references": ["لڑکا ہسپتال میں اسکیٹنگ کرتا ہے"]}
+{"input": "subject: دوست | verb: کھانا بناتے | object: بڑی بہن", "prediction": "دوست بڑی بہن کے ساتھ کھانا بناتے ہیں", "references": ["دوست بڑی بہن کے ساتھ کھانا بناتے ہیں"]}
+{"input": "subject: میں | verb: چپس | object: -", "prediction": "میں چپس بناتا ہوں", "references": ["میں چپس بناتا ہوں", "میں چپس بناتی ہوں"]}
+{"input": "subject: بڑی بہن | verb: جانا | object: بازار", "prediction": "بڑی بہن بازار جانا چاہتی ہے۔", "references": ["بڑی بہن بازار جانا چاہتی ہے۔"]}
+{"input": "subject: بچہ | verb: صفائی | object: بازار", "prediction": "بچہ بازار کی صفائی کر رہا ہے", "references": ["بچہ بازار کی صفائی کر رہا ہے"]}
+{"input": "subject: چھوٹی بہن | verb: اسکیٹنگ کرتی | object: شرٹ", "prediction": "چھوٹی بہن شرٹ پہن کر اسکیٹنگ کرتی ہے", "references": ["چھوٹی بہن شرٹ پہن کر اسکیٹنگ کرتی ہے"]}
+{"input": "subject: بچہ | verb: پسند | object: پانی کی بوتل", "prediction": "بچہ کو پانی کی بوتل پسند ہے۔", "references": ["بچہ کو پانی کی بوتل پسند ہے۔"]}
+{"input": "subject: داداجان | verb: کھیلنا | object: ویڈیو گیم", "prediction": "داداجان ویڈیو گیم سے کھیلنا چاہتے ہیں۔", "references": ["داداجان ویڈیو گیم سے کھیلنا چاہتے ہیں۔"]}
+{"input": "subject: میں | verb: ورزش کرتی | object: چڑیاگھر", "prediction": "میں چڑیاگھر میں ورزش کرتی ہوں", "references": ["میں چڑیاگھر میں ورزش کرتی ہوں"]}
+{"input": "subject: لڑکا | verb: کھانا بناتا | object: بازار", "prediction": "لڑکا بازار میں کھانا بناتا ہے", "references": ["لڑکا بازار میں کھانا بناتا ہے"]}
+{"input": "subject: چھوٹی بہن | verb: پسند نہیں | object: پانی کی بوتل", "prediction": "چھوٹی بہن کو پانی کی بوتل پسند نہیں ہے۔", "references": ["چھوٹی بہن کو پانی کی بوتل پسند نہیں ہے۔"]}
+{"input": "subject: میں | verb: تیرتا | object: صبح", "prediction": "میں صبح کےوقت تیرتی ہوں", "references": ["میں صبح کےوقت تیرتا ہوں", "میں صبح کےوقت تیرتی ہوں"]}
+{"input": "subject: دادی جان | verb: کھانا | object: ٹافی", "prediction": "دادی جان ٹافی کھانا چاہتی ہیں۔", "references": ["دادی جان ٹافی کھانا چاہتی ہیں۔"]}
+{"input": "subject: میں | verb: خریدنا | object: دوپٹہ", "prediction": "میں دوپٹہ خریدنا چاہتی ہوں۔", "references": ["میں دوپٹہ خریدنا چاہتا ہوں۔", "میں دوپٹہ خریدنا چاہتی ہوں۔"]}
+{"input": "subject: دوست | verb: ورزش کرتے | object: یونیفارم", "prediction": "دوست یونیفارم پہن کر ورزش کرتے ہیں", "references": ["دوست یونیفارم پہن کر ورزش کرتے ہیں"]}
+{"input": "subject: ناناجان | verb: اسکیٹنگ کرتے | object: بسکٹ", "prediction": "ناناجان بسکٹ کھا کراسکیٹنگ کرتے ہیں", "references": ["ناناجان بسکٹ کھا کراسکیٹنگ کرتے ہیں"]}
+{"input": "subject: ڈاکٹر | verb: کھانا بناتا | object: سکول", "prediction": "ڈاکٹر سکول میں کھانا بناتا ہے", "references": ["ڈاکٹر سکول میں کھانا بناتا ہے"]}
+{"input": "subject: دوست | verb: ورزش کرتے | object: سٹیشن", "prediction": "دوست سٹیشن پہ ورزش کرتے ہیں", "references": ["دوست سٹیشن پہ ورزش کرتے ہیں"]}
+{"input": "subject: بہن | verb: خریدنا | object: پینٹ", "prediction": "بہن پینٹ خریدنا چاہتی ہے۔", "references": ["بہن پینٹ خریدنا چاہتی ہے۔"]}
+{"input": "subject: بابا | verb: کھانا بناتے | object: ہسپتال", "prediction": "بابا ہسپتال میں کھانا بناتے ہیں", "references": ["بابا ہسپتال میں کھانا بناتے ہیں"]}
+{"input": "subject: ٹیچر | verb: کھانا | object: چاول", "prediction": "ٹیچر چاول کھانا چاہتی ہیں۔", "references": ["ٹیچر چاول کھانا چاہتی ہیں۔"]}
+{"input": "subject: بڑی بہن | verb: ڈرائنگ کرتی | object: طوطا", "prediction": "بڑی بہن طوطے کی ڈرائنگ کرتی ہے", "references": ["بڑی بہن طوطے کی ڈرائنگ کرتی ہے"]}
+{"input": "subject: دادی جان | verb: پہننا | object: گلفز", "prediction": "دادی جان گلفز پہننا چاہتی ہیں۔", "references": ["دادی جان گلفز پہننا چاہتی ہیں۔"]}
+{"input": "subject: دادی جان | verb: شام | object: جوتا", "prediction": "دادی جان شام کے وقت جوتا دھونا چاہتی ہیں", "references": ["دادی جان شام کے وقت جوتا دھونا چاہتی ہیں"]}
+{"input": "subject: میں | verb: گرنا | object: نوڈلز", "prediction": "میں نوڈلز کھاتے ہوئے گرگئی", "references": ["میں نوڈلز کھاتے ہوئے گرگیا", "میں نوڈلز کھاتے ہوئے گرگئی"]}
+{"input": "subject: ڈاکٹر | verb: ساٰٰئیکل چلاتا | object: بیڈ روم", "prediction": "ڈاکٹر بیڈ روم میں سائیکل چلاتا ہے", "references": ["ڈاکٹر بیڈ روم میں سائیکل چلاتا ہے"]}
+{"input": "subject: بابا | verb: صبح | object: سکارف", "prediction": "بابا صبح کے وقت سکارف دھونا چاہتے ہیں", "references": ["بابا صبح کے وقت سکارف دھونا چاہتے ہیں"]}
+{"input": "subject: میں | verb: تیرتا | object: سٹیشن", "prediction": "میں سٹیشن پہ تیرتی ہوں", "references": ["میں سٹیشن پہ تیرتا ہوں", "میں سٹیشن پہ تیرتی ہوں"]}
+{"input": "subject: ڈاکٹر | verb: ورزش کرتا | object: شام", "prediction": "ڈاکٹر شام کے وقت ورزش کرتا ہے", "references": ["ڈاکٹر شام کے وقت ورزش کرتا ہے"]}
+{"input": "subject: دادی جان | verb: کھانا | object: پاستا", "prediction": "دادی جان پاستا کھانا چاہتی ہیں۔", "references": ["دادی جان پاستا کھانا چاہتی ہیں۔"]}
+{"input": "subject: بچہ | verb: کھانا بناتا | object: سٹیشن", "prediction": "بچہ سٹیشن پہ کھانا بناتا ہے", "references": ["بچہ سٹیشن پہ کھانا بناتا ہے"]}
+{"input": "subject: چھوٹی بہن | verb: ڈرائنگ کرتی | object: یونیفارم", "prediction": "چھوٹی بہن یونیفارم کی ڈرائنگ کرتی ہے", "references": ["چھوٹی بہن یونیفارم کی ڈرائنگ کرتی ہے"]}
+{"input": "subject: نانی جان | verb: - | object: ڈبل روٹی جیم", "prediction": "نانی جان کو ڈبل روٹی جیم چاہیے۔", "references": ["نانی جان کو ڈبل روٹی جیم چاہیے۔"]}
+{"input": "subject: لڑکی | verb: پینٹگ کرنا | object: پسند نہیں", "prediction": "لڑکی پینٹنگ کرنا پسند نہیں کرتی ہے", "references": ["لڑکی پینٹنگ کرنا پسند نہیں کرتی ہے"]}
+{"input": "subject: دوست | verb: ورزش کرتے | object: پیزا", "prediction": "دوست پیزا کھا کر ورزش کرتے ہیں", "references": ["دوست پیزا کھا کر ورزش کرتے ہیں"]}
+{"input": "subject: دادا | verb: خریدنا | object: ٹائی", "prediction": "دادا ٹائی خریدنا چاہتے ہیں۔", "references": ["دادا ٹائی خریدنا چاہتے ہیں۔"]}
+{"input": "subject: چھوٹا بھائی | verb: ناخن | object: درد", "prediction": "چھوٹا بھائی کے حلق میں درد ہو رہا ہے۔", "references": ["چھوٹا بھائی کے حلق میں درد ہو رہا ہے۔"]}
+{"input": "subject: لڑکی | verb: اسکیٹنگ کرتی | object: جرابیں", "prediction": "لڑکی جرابیں پہن کر اسکیٹنگ کرتی ہے", "references": ["لڑکی جرابیں پہن کر اسکیٹنگ کرتی ہے"]}
+{"input": "subject: دادی | verb: تلاش | object: چھوٹی بہن", "prediction": "دادی چھوٹی بہن تلاش کر رہی ہیں۔", "references": ["دادی چھوٹی بہن تلاش کر رہی ہیں۔"]}
+{"input": "subject: داداجان | verb: پسند | object: پانی کی بوتل", "prediction": "داداجان کو پانی کی بوتل پسند ہے۔", "references": ["داداجان کو پانی کی بوتل پسند ہے۔"]}
+{"input": "subject: میں | verb: رات | object: بنیان", "prediction": "میں رات کے وقت بنیان دھونا چاہتا ہوں", "references": ["میں رات کے وقت بنیان دھونا چاہتا ہوں", "میں رات کے وقت بنیان دھونا چاہتی ہوں"]}
+{"input": "subject: مجھے | verb: الٹی | object: پھل", "prediction": "مجھے پھل کھا کر الٹی آ رہی ہے", "references": ["مجھے پھل کھا کر الٹی آ رہی ہے"]}
+{"input": "subject: ٹیچر | verb: ورزش کرتا | object: رات", "prediction": "ٹیچر رات کے وقت ورزش کرتا ہے", "references": ["ٹیچر رات کے وقت ورزش کرتا ہے"]}
+{"input": "subject: بڑی بہن | verb: تیرتی | object: پینٹ", "prediction": "بڑی بہن پینٹ پہن کرتیرتی ہے", "references": ["بڑی بہن پینٹ پہن کرتیرتی ہے"]}
+{"input": "subject: دوست | verb: چاول | object: -", "prediction": "دوست چاول بناتے ہیں", "references": ["دوست چاول بناتے ہیں"]}
+{"input": "subject: دوست | verb: پینٹنگ کرتے | object: شلوار", "prediction": "دوست شلوار کی پینٹنگ کرتے ہیں", "references": ["دوست شلوار کی پینٹنگ کرتے ہیں"]}
+{"input": "subject: بڑا بھائی | verb: خریدنا | object: فٹ بال", "prediction": "بڑا بھائی فٹ بال خریدنا چاہتا ہے۔", "references": ["بڑا بھائی فٹ بال خریدنا چاہتا ہے۔"]}
+{"input": "subject: دادی جان | verb: دھونا | object: ناخن", "prediction": "دادی جان ناخن دھونا چاہتی ہیں", "references": ["دادی جان ناخن دھونا چاہتی ہیں"]}
+{"input": "subject: بچہ | verb: ورزش کرتا | object: میکرونی", "prediction": "بچہ میکرونی کھا کر ورزش کرتا ہے", "references": ["بچہ میکرونی کھا کر ورزش کرتا ہے"]}
+{"input": "subject: بہن | verb: خریدنا | object: کرکٹ", "prediction": "بہن کرکٹ خریدنا چاہتی ہے۔", "references": ["بہن کرکٹ خریدنا چاہتی ہے۔"]}
+{"input": "subject: دادا جان | verb: بسکٹ | object: -", "prediction": "دادا جان بسکٹ بناتے ہیں", "references": ["دادا جان بسکٹ بناتے ہیں"]}
+{"input": "subject: بڑی بہن | verb: ڈرائنگ کرتی | object: ٹائی", "prediction": "بڑی بہن ٹائی کی ڈرائنگ کرتی ہے", "references": ["بڑی بہن ٹائی کی ڈرائنگ کرتی ہے"]}
+{"input": "subject: لڑکی | verb: کھانا بناتی | object: چڑیاگھر", "prediction": "لڑکی چڑیاگھر میں کھانا بناتی ہے", "references": ["لڑکی چڑیاگھر میں کھانا بناتی ہے"]}
+{"input": "subject: نانی جان | verb: اسکیٹنگ کرتی | object: یونیفارم", "prediction": "نانی جان یونیفارم پہن کر اسکیٹنگ کرتی ہیں", "references": ["نانی جان یونیفارم پہن کر اسکیٹنگ کرتی ہیں"]}
+{"input": "subject: چھوٹی بہن | verb: صفائی | object: بس سٹاپ", "prediction": "چھوٹی بہن بس سٹاپ کی صفائی کر رہی ہے", "references": ["چھوٹی بہن بس سٹاپ کی صفائی کر رہی ہے"]}
+{"input": "subject: میں | verb: تلاش | object: کتا", "prediction": "میں کتا تلاش کر رہی ہوں۔", "references": ["میں کتا تلاش کر رہا ہوں۔", "میں کتا تلاش کر رہی ہوں۔"]}
+{"input": "subject: بابا | verb: کھیلنا | object: بیڈمنٹن", "prediction": "بابا بیڈمنٹن کھیلنا چاہتے ہیں۔", "references": ["بابا بیڈمنٹن کھیلنا چاہتے ہیں۔"]}
+{"input": "subject: میں | verb: ورزش کرتا | object: ٹی شرٹ", "prediction": "میں ٹی شرٹ پہن کر ورزش کرتا ہوں", "references": ["میں ٹی شرٹ پہن کر ورزش کرتا ہوں"]}
+{"input": "subject: میں | verb: صفائی | object: ٹا ءلٹ", "prediction": "میں ٹا ءلٹ کی صفائی کر رہی ہوں", "references": ["میں ٹا ءلٹ کی صفائی کر رہا ہوں", "میں ٹا ءلٹ کی صفائی کر رہی ہوں"]}
+{"input": "subject: بابا | verb: صفائی | object: بوٹ", "prediction": "بابا بوٹ کی صفائی کر رہے ہیں", "references": ["بابا بوٹ کی صفائی کر رہے ہیں"]}
+{"input": "subject: ٹیچر | verb: اسکیٹنگ کرتا | object: باتھ روم", "prediction": "ٹیچر باتھ روم میں اسکیٹنگ کرتا ہے", "references": ["ٹیچر باتھ روم میں اسکیٹنگ کرتا ہے"]}
+{"input": "subject: لڑکی | verb: ساٰٰئیکل چلاتی | object: شام", "prediction": "لڑکی شام کے وقت سائیکل چلاتی ہے", "references": ["لڑکی شام کے وقت سائیکل چلاتی ہے"]}
+{"input": "subject: میں | verb: پسند | object: بنیان", "prediction": "میں بنیان پسند کرتا ہوں", "references": ["میں بنیان پسند کرتا ہوں"]}
+{"input": "subject: بچہ | verb: - | object: پاستا", "prediction": "بچہ کو پاستا چاہیے۔", "references": ["بچہ کو پاستا چاہیے۔"]}
+{"input": "subject: داداجان | verb: جانا | object: ڈاکٹر", "prediction": "داداجان ڈاکٹر کے ساتھ جانا چاہتے ہیں۔", "references": ["داداجان ڈاکٹر کے ساتھ جانا چاہتے ہیں۔", "داداجان ڈاکٹر کے پاس جانا چاہتے ہیں۔"]}
+{"input": "subject: دادی جان | verb: بازو | object: درد", "prediction": "دادی جان کے بازو میں درد ہو رہا ہے۔", "references": ["دادی جان کے بازو میں درد ہو رہا ہے۔"]}
+{"input": "subject: نانی جان | verb: اتارنا | object: ٹی شرٹ", "prediction": "نانی جان ٹی شرٹ اتارنا چاہتی ہیں۔", "references": ["نانی جان ٹی شرٹ اتارنا چاہتی ہیں۔"]}
+{"input": "subject: ناناجان | verb: - | object: جیم", "prediction": "ناناجان کو جیم چاہیے۔", "references": ["ناناجان کو جیم چاہیے۔"]}
+{"input": "subject: بابا | verb: صفائی | object: سائیکل", "prediction": "بابا سائیکل کی صفائی کر رہے ہیں", "references": ["بابا سائیکل کی صفائی کر رہے ہیں"]}
+{"input": "subject: چھوٹی بہن | verb: ڈرائنگ کرتی | object: کیڑے", "prediction": "چھوٹی بہن کیڑے کی ڈرائنگ کرتی ہے", "references": ["چھوٹی بہن کیڑے کی ڈرائنگ کرتی ہے"]}
+{"input": "subject: ٹیچر | verb: ساٰٰئیکل چلاتا | object: بسکٹ", "prediction": "ٹیچر بسکٹ کھا کر سائیکل چلاتا ہے", "references": ["ٹیچر بسکٹ کھا کر سائیکل چلاتا ہے"]}
+{"input": "subject: ماں | verb: خریدنا | object: کتاب", "prediction": "ماں کتاب خریدنا چاہتی ہیں۔", "references": ["ماں کتاب خریدنا چاہتی ہیں۔"]}
+{"input": "subject: نانی جان | verb: دھونا | object: بازو", "prediction": "نانی جان بازو دھونا چاہتی ہیں", "references": ["نانی جان بازو دھونا چاہتی ہیں"]}
+{"input": "subject: چھوٹی بہن | verb: پسند | object: آئس کریم", "prediction": "چھوٹی بہن کو آئس کریم پسند ہے۔", "references": ["چھوٹی بہن کو آئس کریم پسند ہے۔"]}
+{"input": "subject: ڈاکٹر | verb: اتارنا | object: اسکارف", "prediction": "ڈاکٹر اسکارف اتارنا چاہتا ہے۔", "references": ["ڈاکٹر اسکارف اتارنا چاہتا ہے۔"]}
+{"input": "subject: بڑی بہن | verb: اسکیٹنگ کرتی | object: ٹا ءلٹ", "prediction": "بڑی بہن ٹا ءلٹ میں اسکیٹنگ کرتی ہے", "references": ["بڑی بہن ٹا ءلٹ میں اسکیٹنگ کرتی ہے"]}
+{"input": "subject: نانی جان | verb: جانا | object: چڑیا گھر", "prediction": "نانی جان چڑیا گھر جانا چاہتی ہیں۔", "references": ["نانی جان چڑیا گھر جانا چاہتی ہیں۔"]}
+{"input": "subject: چھوٹی بہن | verb: - | object: فرائز", "prediction": "چھوٹی بہن کو فرائز چاہیے۔", "references": ["چھوٹی بہن کو فرائز چاہیے۔"]}
+{"input": "subject: داداجان | verb: ورزش کرتے | object: برگر", "prediction": "داداجان برگرکھا کر ورزش کرتے ہیں", "references": ["داداجان برگرکھا کر ورزش کرتے ہیں"]}
+{"input": "subject: لڑکی | verb: ساٰٰئیکل چلاتی | object: بازار", "prediction": "لڑکی بازار میں سائیکل چلاتی ہے", "references": ["لڑکی بازار میں سائیکل چلاتی ہے"]}
+{"input": "subject: دادی جان | verb: رات | object: یونیفارم", "prediction": "دادی جان رات کے وقت یونیفارم دھونا چاہتی ہیں", "references": ["دادی جان رات کے وقت یونیفارم دھونا چاہتی ہیں"]}
+{"input": "subject: چھوٹا بھائی | verb: ڈبل روٹی | object: -", "prediction": "چھوٹا بھائی ڈبل روٹی بناتا ہے", "references": ["چھوٹا بھائی ڈبل روٹی بناتا ہے"]}
+{"input": "subject: دادی جان | verb: پینٹنگ کرتی | object: سٹوری بک", "prediction": "دادی جان سٹوری بک پہ پینٹنگ کرتی ہیں", "references": ["دادی جان سٹوری بک پہ پینٹنگ کرتی ہیں"]}
+{"input": "subject: میں | verb: پسند | object: چائے", "prediction": "میں چائے پسند کرتا ہوں۔", "references": ["مجھے چائے پسند ہے۔"]}
+{"input": "subject: بچہ | verb: صفائی | object: بیڈ روم", "prediction": "بچہ بیڈ روم کی صفائی کر رہا ہے", "references": ["بچہ بیڈ روم کی صفائی کر رہا ہے"]}
+{"input": "subject: دادی جان | verb: اسکیٹنگ کرتی | object: بس سٹاپ", "prediction": "دادی جان بس سٹاپ پہ اسکیٹنگ کرتی ہیں", "references": ["دادی جان بس سٹاپ پہ اسکیٹنگ کرتی ہیں"]}
+{"input": "subject: لڑکا | verb: چاکلیٹ | object: -", "prediction": "لڑکا چاکلیٹ بناتا ہے", "references": ["لڑکا چاکلیٹ بناتا ہے"]}
+{"input": "subject: میں | verb: کھانا بناتی | object: ہسپتال", "prediction": "میں ہسپتال میں کھانا بناتی ہوں", "references": ["میں ہسپتال میں کھانا بناتی ہوں"]}
+{"input": "subject: لڑکا | verb: ساٰٰئیکل چلاتا | object: ڈبل روٹی", "prediction": "لڑکا ڈبل روٹی کھا کر سائیکل چلاتا ہے", "references": ["لڑکا ڈبل روٹی کھا کر سائیکل چلاتا ہے"]}
+{"input": "subject: لڑکی | verb: ساٰٰئیکل چلاتی | object: بیڈ روم", "prediction": "لڑکی بیڈ روم میں سائیکل چلاتی ہے", "references": ["لڑکی بیڈ روم میں سائیکل چلاتی ہے"]}
+{"input": "subject: بہن | verb: خریدنا | object: بیگ", "prediction": "بہن بیگ خریدنا چاہتی ہے۔", "references": ["بہن بیگ خریدنا چاہتی ہے۔"]}
+{"input": "subject: دوست | verb: پہننا | object: یونیفارم", "prediction": "دوست یونیفارم پہننا چاہتا ہے۔", "references": ["دوست یونیفارم پہننا چاہتا ہے۔"]}
+{"input": "subject: دادی جان | verb: تیرتی | object: پارک", "prediction": "دادی جان پارک میں تیرتی ہیں", "references": ["دادی جان پارک میں تیرتی ہیں"]}
+{"input": "subject: ٹیچر | verb: بات کرنا | object: دادا جان", "prediction": "ٹیچر دادا جان سے بات کرنا چاہتے ہیں ۔", "references": ["ٹیچر دادا جان سے بات کرنا چاہتے ہیں ۔"]}
+{"input": "subject: بڑی بہن | verb: پینٹنگ کرتی | object: بلی", "prediction": "بڑی بہن بلی کی پینٹنگ کرتی ہے", "references": ["بڑی بہن بلی کی پینٹنگ کرتی ہے"]}
+{"input": "subject: مجھے | verb: دیکھنا | object: پینسل", "prediction": "مجھے پینسل دیکھنا ہے۔", "references": ["مجھے پینسل دیکھنی ہے۔"]}
+{"input": "subject: چھو ٹا بھائی | verb: پہننا | object: ٹائی", "prediction": "چھو ٹا بھائی ٹائی پہننا چاہتا ہے۔", "references": ["چھو ٹا بھائی ٹائی پہننا چاہتا ہے۔"]}
+{"input": "subject: بڑا بھائی | verb: ساٰٰئیکل چلاتا | object: شوز", "prediction": "بڑا بھائی شوز پہن کر سائیکل چلاتا ہے", "references": ["بڑا بھائی شوز پہن کر سائیکل چلاتا ہے"]}
+{"input": "subject: بچہ | verb: اتارنا | object: شلوار", "prediction": "بچہ شلوار اتارنا چاہتا ہے۔", "references": ["بچہ شلوار اتارنا چاہتا ہے۔"]}
+{"input": "subject: ماما | verb: ورزش کرتی | object: بازار", "prediction": "ماما بازار میں ورزش کرتی ہیں", "references": ["ماما بازار میں ورزش کرتی ہیں"]}
+{"input": "subject: نانی جان | verb: شام | object: ٹوپی", "prediction": "نانی جان شام کے وقت ٹوپی دھونا چاہتی ہیں", "references": ["نانی جان شام کے وقت ٹوپی دھونا چاہتی ہیں"]}
+{"input": "subject: لڑکی | verb: پینٹنگ کرتی | object: جوتا", "prediction": "لڑکی جوتے کی پینٹنگ کرتی ہے", "references": ["لڑکی جوتے کی پینٹنگ کرتی ہے"]}
+{"input": "subject: ناناجان | verb: پسند | object: انڈا", "prediction": "ناناجان کو انڈا پسند ہے۔", "references": ["ناناجان کو انڈا پسند ہے۔"]}
+{"input": "subject: دادا | verb: تلاش | object: موزے", "prediction": "دادا موزے تلاش کر رہے ہیں۔", "references": ["دادا موزے تلاش کر رہے ہیں۔"]}
+{"input": "subject: چھوٹی بہن | verb: کھانا | object: صبح کا کھانا", "prediction": "چھوٹی بہن صبح کا کھانا چاہتی ہیں۔", "references": ["چھوٹی بہن صبح کا کھانا چاہتی ہیں۔"]}
+{"input": "subject: دوست | verb: - | object: بنیان", "prediction": "دوست بنیان پہن کرکھانا بناتے ہیں", "references": ["دوست بنیان پہن کرکھانا بناتے ہیں"]}
+{"input": "subject: والد | verb: تلاش | object: رنگین پنسل", "prediction": "والد رنگین پنسل تلاش کر رہے ہیں۔", "references": ["والد رنگین پنسل تلاش کر رہے ہیں۔"]}
+{"input": "subject: نانی جان | verb: پسند | object: جیم", "prediction": "نانی جان کو جیم پسند ہے۔", "references": ["نانی جان کو جیم پسند ہے۔"]}
+{"input": "subject: چھوٹی بہن | verb: صفائی | object: سکول", "prediction": "چھوٹی بہن سکول کی صفائی کر رہی ہے", "references": ["چھوٹی بہن سکول کی صفائی کر رہی ہے"]}
+{"input": "subject: ٹیچر | verb: ساٰٰئیکل چلاتا | object: جیکٹ", "prediction": "ٹیچر جیکٹ پہن کر سائیکل چلاتا ہے", "references": ["ٹیچر جیکٹ پہن کر سائیکل چلاتا ہے"]}
+{"input": "subject: بڑی بہن | verb: ڈرائنگ کرتی | object: جوتا", "prediction": "بڑی بہن جوتے کی ڈرائنگ کرتی ہے", "references": ["بڑی بہن جوتے کی ڈرائنگ کرتی ہے"]}
+{"input": "subject: مجھے | verb: یاد | object: دادا", "prediction": "مجھے دادا یاد آرہی ہیں", "references": ["مجھے دادا یاد آرہے ہیں"]}
+{"input": "subject: میں | verb: ساٰٰئیکل چلا تا | object: سٹیشن", "prediction": "میں سٹیشن پہ ساٰٰئیکل چلاتا ہوں", "references": ["میں سٹیشن پہ ساٰٰئیکل چلاتا ہوں"]}
+{"input": "subject: دادا | verb: تلاش | object: ٹی شرٹ", "prediction": "دادا ٹی شرٹ تلاش کر رہے ہیں۔", "references": ["دادا ٹی شرٹ تلاش کر رہے ہیں۔"]}
+{"input": "subject: ماں | verb: تلاش | object: ٹرین", "prediction": "ماں ٹرین تلاش کر رہی ہیں۔", "references": ["ماں ٹرین تلاش کر رہی ہیں۔"]}
+{"input": "subject: لڑکی | verb: پینٹنگ کرتی | object: رات", "prediction": "لڑکی رات کےوقت پینٹنگ کرتی ہے", "references": ["لڑکی رات کےوقت پینٹنگ کرتی ہے"]}
+{"input": "subject: چھوٹا بھائی | verb: تیرتا | object: پینٹ", "prediction": "چھوٹا بھائی پینٹ پہن کرتیرتا ہے", "references": ["چھوٹا بھائی پینٹ پہن کرتیرتا ہے"]}
+{"input": "subject: دادی جان | verb: ڈرائنگ کرتی | object: ٹی شرٹ", "prediction": "دادی جان ٹی شرٹ کی ڈرائنگ کرتی ہیں", "references": ["دادی جان ٹی شرٹ کی ڈرائنگ کرتی ہیں"]}
+{"input": "subject: ٹیچر | verb: پسند نہیں | object: دودھ", "prediction": "ٹیچر کو دودھ پسند نہیں ہے۔", "references": ["ٹیچر کو دودھ پسند نہیں ہے۔"]}
+{"input": "subject: میں | verb: ساٰٰئیکل چلا تا | object: گلفز", "prediction": "میں گلفز پہن کر ساٰٰئیکل چلاتا ہوں", "references": ["میں گلفز پہن کر ساٰٰئیکل چلاتا ہوں"]}
+{"input": "subject: ٹیچر | verb: ساٰٰئیکل چلاتا | object: سوپ", "prediction": "ٹیچر سوپ پی کر سائیکل چلاتا ہے", "references": ["ٹیچر سوپ پی کر سائیکل چلاتا ہے"]}
+{"input": "subject: ماما | verb: ڈرائنگ کرتی | object: سکارف", "prediction": "ماما سکارف کی ڈرائنگ کرتی ہیں", "references": ["ماما سکارف کی ڈرائنگ کرتی ہیں"]}
+{"input": "subject: بڑی بہن | verb: ڈبل روٹی | object: -", "prediction": "بڑی بہن ڈبل روٹی بناتی ہے", "references": ["بڑی بہن ڈبل روٹی بناتی ہے"]}
+{"input": "subject: ماں | verb: تلاش | object: استاد", "prediction": "ماں استاد تلاش کر رہی ہیں۔", "references": ["ماں استاد تلاش کر رہی ہیں۔"]}
+{"input": "subject: چھوٹا بھائی | verb: شام | object: سکارف", "prediction": "چھوٹا بھائی شام کے وقت سکارف دھونا چاہتا ہے", "references": ["چھوٹا بھائی شام کے وقت سکارف دھونا چاہتا ہے"]}
+{"input": "subject: چھوٹی بہن | verb: پہننا | object: ٹائی", "prediction": "چھوٹی بہن ٹائی پہننا چاہتی ہے۔", "references": ["چھوٹی بہن ٹائی پہننا چاہتی ہے۔"]}
+{"input": "subject: چھوٹی بہن | verb: ڈرائنگ کرتی | object: چوہا", "prediction": "چھوٹی بہن چوہے کی ڈرائنگ کرتی ہے", "references": ["چھوٹی بہن چوہے کی ڈرائنگ کرتی ہے"]}
+{"input": "subject: بڑی بہن | verb: تیرتی | object: ٹی وی روم", "prediction": "بڑی بہن ٹی وی روم میں تیرتی ہے", "references": ["بڑی بہن ٹی وی روم میں تیرتی ہے"]}
+{"input": "subject: چھوٹی بہن | verb: کھانا بناتی | object: چھوٹا بھائی", "prediction": "چھوٹی بہن چھوٹے بھائی کے ساتھ کھانا بناتی ہے", "references": ["چھوٹی بہن چھوٹے بھائی کے ساتھ کھانا بناتی ہے"]}
+{"input": "subject: دوست | verb: کھیلنا | object: باتھ روم", "prediction": "دوست باتھ روم میں کھیلنا چاہتا ہے۔", "references": ["دوست باتھ روم میں کھیلنا چاہتا ہے۔"]}
+{"input": "subject: ڈاکٹر | verb: بات کرنا | object: بڑی بہن", "prediction": "ڈاکٹر بڑی بہن سے بات کرنا چاہتے ہیں ۔", "references": ["ڈاکٹر بڑی بہن سے بات کرنا چاہتے ہیں ۔"]}
+{"input": "subject: بہن | verb: خریدنا | object: دودھ", "prediction": "بہن دودھ خریدنا چاہتی ہے۔", "references": ["بہن دودھ خریدنا چاہتی ہے۔"]}
+{"input": "subject: میں | verb: خریدنا | object: برگر", "prediction": "میں برگر خریدنا چاہتی ہوں۔", "references": ["میں برگر خریدنا چاہتا ہوں۔", "میں برگر خریدنا چاہتی ہوں۔"]}
+{"input": "subject: داداجان | verb: پینٹنگ کرتے | object: دوپہر", "prediction": "داداجان دوپہر کےوقت پینٹنگ کرتے ہیں", "references": ["داداجان دوپہر کےوقت پینٹنگ کرتے ہیں"]}
+{"input": "subject: بڑا بھائی | verb: ساٰٰئیکل چلاتا | object: سوپ", "prediction": "بڑا بھائی سوپ پی کر سائیکل چلاتا ہے", "references": ["بڑا بھائی سوپ پی کر سائیکل چلاتا ہے"]}
+{"input": "subject: دادی جان | verb: ورزش کرتی | object: دودھ", "prediction": "دادی جان دودھ پی کر ورزش کرتی ہیں", "references": ["دادی جان دودھ پی کر ورزش کرتی ہیں"]}
+{"input": "subject: داداجان | verb: - | object: چاول", "prediction": "داداجان کو چاول چاہیے۔", "references": ["داداجان کو چاول چاہیے۔"]}
+{"input": "subject: نانا جان | verb: بخار | object: -", "prediction": "نانا جان کو بخار ہوا ہے۔", "references": ["نانا جان کو بخار ہوا ہے۔"]}
+{"input": "subject: چھوٹا بھائی | verb: صبح | object: یونیفارم", "prediction": "چھوٹا بھائی صبح کے وقت یونیفارم دھونا چاہتا ہے", "references": ["چھوٹا بھائی صبح کے وقت یونیفارم دھونا چاہتا ہے"]}
+{"input": "subject: میں | verb: اسکیٹنگ کرتا | object: ٹوفی", "prediction": "میں ٹوفی کھا کر اسکیٹنگ کرتا ہوں", "references": ["میں ٹوفی کھا کر اسکیٹنگ کرتا ہوں"]}
+{"input": "subject: بابا | verb: پینٹنگ کرتے | object: شام", "prediction": "بابا شام کےوقت پینٹنگ کرتے ہیں", "references": ["بابا شام کےوقت پینٹنگ کرتے ہیں"]}
+{"input": "subject: ٹیچر | verb: - | object: برگر", "prediction": "ٹیچر کو برگر چاہیے۔", "references": ["ٹیچر کو برگر چاہیے۔"]}
+{"input": "subject: دادی جان | verb: دھونا | object: زبان", "prediction": "دادی جان زبان دھونا چاہتی ہیں", "references": ["دادی جان زبان دھونا چاہتی ہیں"]}
+{"input": "subject: داداجان | verb: صفائی | object: بوٹ", "prediction": "داداجان بوٹ کی صفائی کر رہے ہیں", "references": ["داداجان بوٹ کی صفائی کر رہے ہیں"]}
+{"input": "subject: میں | verb: ساٰٰئیکل چلا تا | object: ٹائی", "prediction": "میں ٹائی پہن کر ساٰٰئیکل چلاتا ہوں", "references": ["میں ٹائی پہن کر ساٰٰئیکل چلاتا ہوں"]}
+{"input": "subject: داداجان | verb: گرنا | object: سٹیشن", "prediction": "داداجان سٹیشن پہ گرگئے", "references": ["داداجان سٹیشن پہ گرگئے"]}
+{"input": "subject: بابا | verb: پہننا | object: یونیفارم", "prediction": "بابا یونیفارم پہننا چاہتے ہیں۔", "references": ["بابا یونیفارم پہننا چاہتے ہیں۔"]}
+{"input": "subject: سردی | verb: پینا | object: کافی", "prediction": "سردی میں کافی پینا چاہتا ہوں۔", "references": ["سردی میں کافی پینا چاہتا ہوں۔"]}
+{"input": "subject: میں | verb: پینا | object: دودھ", "prediction": "میں دودھ پینا چاہتا ہوں۔", "references": ["میں دودھ پینا چاہتا ہوں۔", "میں دودھ پینا چاہتی ہوں۔"]}
+{"input": "subject: چھوٹی بہن | verb: ورزش کرتی | object: جوتا", "prediction": "چھوٹی بہن جوتا پہن کر ورزش کرتی ہے", "references": ["چھوٹی بہن جوتا پہن کر ورزش کرتی ہے"]}
+{"input": "subject: بابا | verb: پسند | object: چاکلیٹ", "prediction": "بابا کو چاکلیٹ پسند ہے۔", "references": ["بابا کو چاکلیٹ پسند ہے۔"]}
+{"input": "subject: بچہ | verb: صفائی | object: چڑیاگھر", "prediction": "بچہ چڑیاگھر کی صفائی کر رہا ہے", "references": ["بچہ چڑیاگھر کی صفائی کر رہا ہے"]}
+{"input": "subject: بڑا بھائی | verb: ساٰٰئیکل چلاتا | object: آ ئسکریم", "prediction": "بڑا بھائی آ ئسکریم کھا کر سائیکل چلاتا ہے", "references": ["بڑا بھائی آ ئسکریم کھا کر سائیکل چلاتا ہے"]}
+{"input": "subject: نانی جان | verb: پسند | object: برگر", "prediction": "نانی جان کو برگر پسند ہے۔", "references": ["نانی جان کو برگر پسند ہے۔"]}
+{"input": "subject: بڑا بھائی | verb: ڈرائنگ کرتا | object: ٹوپی", "prediction": "بڑا بھائی ٹوپی کی ڈرائنگ کرتا ہے", "references": ["بڑا بھائی ٹوپی کی ڈرائنگ کرتا ہے"]}
+{"input": "subject: ڈاکٹر | verb: اسکیٹنگ کرتا | object: بیڈ روم", "prediction": "ڈاکٹر بیڈ روم میں اسکیٹنگ کرتا ہے", "references": ["ڈاکٹر بیڈ روم میں اسکیٹنگ کرتا ہے"]}
+{"input": "subject: بچہ | verb: پسند | object: آئس کریم", "prediction": "بچہ کو آئس کریم پسند ہے۔", "references": ["بچہ کو آئس کریم پسند ہے۔"]}
+{"input": "subject: دادا | verb: تلاش | object: موبائل", "prediction": "دادا موبائل تلاش کر رہے ہیں۔", "references": ["دادا موبائل تلاش کر رہے ہیں۔"]}
+{"input": "subject: لڑکی | verb: ڈرائنگ کرتی | object: ٹی وی روم", "prediction": "لڑکی ٹی وی روم میں ڈرائنگ کرتی ہے", "references": ["لڑکی ٹی وی روم میں ڈرائنگ کرتی ہے"]}
+{"input": "subject: ناناجان | verb: - | object: سوپ", "prediction": "ناناجان کو سوپ چاہیے۔", "references": ["ناناجان کو سوپ چاہیے۔"]}
+{"input": "subject: نانی جان | verb: جانا | object: رکشا", "prediction": "نانی جان رکشے پر جانا چاہتی ہیں۔", "references": ["نانی جان رکشے پر جانا چاہتی ہیں۔"]}
+{"input": "subject: ڈاکٹر | verb: ساٰٰئیکل چلاتا | object: پیزا", "prediction": "ڈاکٹر پیزا کھا کر ساٰٰئیکل چلاتا ہے", "references": ["ڈاکٹر پیزا کھا کر سائیکل چلاتا ہے"]}
+{"input": "subject: دوست | verb: کھانا بناتے | object: پارک", "prediction": "دوست پارک میں کھانا بناتے ہیں", "references": ["دوست پارک میں کھانا بناتے ہیں"]}
+{"input": "subject: بچہ | verb: - | object: پینٹ", "prediction": "بچہ پینٹ پہن کرکھانا بناتا ہے", "references": ["بچہ پینٹ پہن کرکھانا بناتا ہے"]}
+{"input": "subject: ناناجان | verb: - | object: لنچ باکس", "prediction": "ناناجان کو لنچ باکس چاہیے۔", "references": ["ناناجان کو لنچ باکس چاہیے۔"]}
+{"input": "subject: دوست | verb: تیرتے | object: ٹی وی روم", "prediction": "دوست ٹی وی روم میں تیرتے ہیں", "references": ["دوست ٹی وی روم میں تیرتے ہیں"]}
+{"input": "subject: ڈاکٹر | verb: ساٰٰئیکل چلاتا | object: بسکٹ", "prediction": "ڈاکٹر بسکٹ کھا کر سائیکل چلاتا ہے", "references": ["ڈاکٹر بسکٹ کھا کر ساٰٰئیکل چلاتا ہے"]}
+{"input": "subject: ڈاکٹر | verb: جانا | object: بس", "prediction": "ڈاکٹر بس پر جانا چاہتا ہے۔", "references": ["ڈاکٹر بس پر جانا چاہتا ہے۔"]}
+{"input": "subject: بابا | verb: ڈرائنگ کرتے | object: شرٹ", "prediction": "بابا شرٹ کی ڈرائنگ کرتے ہیں", "references": ["بابا شرٹ کی ڈرائنگ کرتے ہیں"]}
+{"input": "subject: دادی جان | verb: ڈرائنگ کرتی | object: کوا", "prediction": "دادی جان کوے کی ڈرائنگ کرتی ہیں", "references": ["دادی جان کوے کی ڈرائنگ کرتی ہیں"]}
+{"input": "subject: مجھے | verb: الٹی | object: بسکٹ", "prediction": "مجھے بسکٹ کھا کر الٹی آ رہی ہے", "references": ["مجھے بسکٹ کھا کر الٹی آ رہی ہے"]}
+{"input": "subject: میں | verb: کھانا بناتی | object: صبح", "prediction": "میں صبح کا کھانا بناتی ہوں", "references": ["میں صبح کا کھانا بناتی ہوں"]}
+{"input": "subject: میں | verb: بات کرنا | object: بڑا بھائی", "prediction": "میں بڑا بھائی سے بات کرنا چاہتا ہوں۔", "references": ["میں بڑا بھائی سے بات کرنا چاہتا ہوں۔", "میں بڑا بھائی سے بات کرنا چاہتی ہوں۔"]}
+{"input": "subject: میں | verb: اتارنا | object: پینٹ", "prediction": "میں پینٹ اتارنا چاہتا ہوں۔", "references": ["میں پینٹ اتارنا چاہتا ہوں۔"]}
+{"input": "subject: دادی جان | verb: ساٰٰئیکل چلاتی | object: ٹائی", "prediction": "دادی جان ٹائی پہن کر ساٰٰئیکل چلاتی ہیں", "references": ["دادی جان ٹائی پہن کر سائیکل چلاتی ہیں"]}
+{"input": "subject: میں | verb: اسکیٹنگ کرتی | object: برگر", "prediction": "میں برگرکھا کر اسکیٹنگ کرتی ہوں", "references": ["میں برگرکھا کر اسکیٹنگ کرتی ہوں"]}
+{"input": "subject: نانی جان | verb: ورزش کرتی | object: پاستا", "prediction": "نانی جان پاستاکھا کر ورزش کرتی ہیں", "references": ["نانی جان پاستاکھا کر ورزش کرتی ہیں"]}
+{"input": "subject: بچہ | verb: اسکیٹنگ کرتا | object: دوپہر", "prediction": "بچہ دوپہر کے وقت اسکیٹنگ کرتا ہے", "references": ["بچہ دوپہر کے وقت اسکیٹنگ کرتا ہے"]}
+{"input": "subject: دوست | verb: خریدنا | object: ہوائی جہاز", "prediction": "دوست ہوائی جہاز خریدنا چاہتا ہے۔", "references": ["دوست ہوائی جہاز خریدنا چاہتا ہے۔"]}
+{"input": "subject: لڑکا | verb: تیرتا | object: جرابیں", "prediction": "لڑکا جرابیں پہن کرتیرتا ہے", "references": ["لڑکا جرابیں پہن کرتیرتا ہے"]}
+{"input": "subject: دوست | verb: کیچپ | object: -", "prediction": "دوست کیچپ بناتے ہیں", "references": ["دوست کیچپ بناتے ہیں"]}
+{"input": "subject: ابو | verb: - | object: نزلا زکام", "prediction": "امی کو نزلا زکام ہو گیا ہے", "references": ["ابو کو نزلا زکام ہو گیا ہے"]}
+{"input": "subject: دادا جان | verb: شام | object: بینگلز", "prediction": "دادا جان شام کے وقت بینگلز دھونا چاہتے ہیں", "references": ["دادا جان شام کے وقت بینگلز دھونا چاہتے ہیں"]}
+{"input": "subject: لڑکی | verb: تیرتی | object: باتھ روم", "prediction": "لڑکی باتھ روم میں تیرتی ہے", "references": ["لڑکی باتھ روم میں تیرتی ہے"]}
+{"input": "subject: دادا جان | verb: کھانا بناتے | object: ہسپتال", "prediction": "دادا جان ہسپتال میں کھانا بناتے ہیں", "references": ["دادا جان ہسپتال میں کھانا بناتے ہیں"]}
+{"input": "subject: چھوٹی بہن | verb: بخار | object: -", "prediction": "چھوٹی بہن کو بخار ہوا ہے۔", "references": ["چھوٹی بہن کو بخار ہوا ہے۔"]}
+{"input": "subject: بڑی بہن | verb: ڈرائنگ کرتی | object: دوپہر", "prediction": "بڑی بہن دوپہر کےوقت ڈرائنگ کرتی ہے", "references": ["بڑی بہن دوپہر کےوقت ڈرائنگ کرتی ہے"]}
+{"input": "subject: دادی جان | verb: - | object: جیکٹ", "prediction": "دادی جان جیکٹ پہن کرکھانا بناتی ہیں", "references": ["دادی جان جیکٹ پہن کرکھانا بناتی ہیں"]}
+{"input": "subject: دوست | verb: جانا | object: رات", "prediction": "دوست رات کو جانا چاہتا ہے۔", "references": ["دوست رات کو جانا چاہتا ہے۔"]}
+{"input": "subject: ٹیچر | verb: ورزش کرتا | object: چاکلیٹ", "prediction": "ٹیچر چاکلیٹ کھا کر ورزش کرتا ہے", "references": ["ٹیچر چاکلیٹ کھا کر ورزش کرتا ہے"]}
+{"input": "subject: میں | verb: صبح | object: بینگلز", "prediction": "میں صبح کے وقت بینگلز دھونا چاہتا ہوں", "references": ["میں صبح کے وقت بینگلز دھونا چاہتا ہوں", "میں صبح کے وقت بینگلز دھونا چاہتی ہوں"]}
+{"input": "subject: ماما | verb: پینٹنگ کرتی | object: کیچن", "prediction": "ماما کیچن میں پینٹنگ کرتی ہیں", "references": ["ماما کیچن میں پینٹنگ کرتی ہیں"]}
+{"input": "subject: ماما | verb: صفائی | object: کار", "prediction": "ماما کار کی صفائی کر رہی ہیں", "references": ["ماما کار کی صفائی کر رہی ہیں"]}
+{"input": "subject: بچہ | verb: ٹوفی | object: -", "prediction": "بچہ ٹوفی بناتا ہے", "references": ["بچہ ٹوفی بناتا ہے"]}
+{"input": "subject: بابا | verb: پینٹنگ کرتے | object: رات", "prediction": "بابا رات کےوقت پینٹنگ کرتے ہیں", "references": ["بابا رات کےوقت پینٹنگ کرتے ہیں"]}
+{"input": "subject: دادی | verb: تلاش | object: کتاب", "prediction": "دادی کتاب تلاش کر رہی ہیں۔", "references": ["دادی کتاب تلاش کر رہی ہیں۔"]}
+{"input": "subject: دادی جان | verb: ساٰٰئیکل چلاتی | object: ٹی وی روم", "prediction": "دادی جان ٹی وی روم میں سائیکل چلاتی ہیں", "references": ["دادی جان ٹی وی روم میں سائیکل چلاتی ہیں"]}
+{"input": "subject: بچہ | verb: اتارنا | object: قمیض", "prediction": "بچہ قمیض اتارنا چاہتا ہے۔", "references": ["بچہ قمیض اتارنا چاہتا ہے۔"]}
+{"input": "subject: چھوٹا بھائی | verb: - | object: پینٹ", "prediction": "چھوٹا بھائی پینٹ پہن کرکھانا بناتا ہے", "references": ["چھوٹا بھائی پینٹ پہن کرکھانا بناتا ہے"]}
+{"input": "subject: چھوٹی بہن | verb: ساٰٰئیکل چلاتی | object: میکرونی", "prediction": "چھوٹی بہن میکرونی کھا کر سائیکل چلاتی ہے", "references": ["چھوٹی بہن میکرونی کھا کر سائیکل چلاتی ہے"]}
+{"input": "subject: لڑکی | verb: چاول | object: -", "prediction": "لڑکی چاول بناتی ہے", "references": ["لڑکی چاول بناتی ہے"]}
+{"input": "subject: نانی جان | verb: ڈرائنگ کرتی | object: قمیص", "prediction": "نانی جان قمیص کی ڈرائنگ کرتی ہیں", "references": ["نانی جان قمیص کی ڈرائنگ کرتی ہیں"]}
+{"input": "subject: ماما | verb: گرنا | object: ہسپتال", "prediction": "ماما ہسپتال میں گرگئیں", "references": ["ماما ہسپتال میں گرگئیں"]}
+{"input": "subject: ماما | verb: - | object: بسکٹ", "prediction": "ماما کو بسکٹ چاہیے۔", "references": ["ماما کو بسکٹ چاہیے۔"]}
+{"input": "subject: نانی جان | verb: ورزش کرتی | object: سکارف", "prediction": "نانی جان سکارف پہن کر ورزش کرتی ہیں", "references": ["نانی جان سکارف پہن کر ورزش کرتی ہیں"]}
+{"input": "subject: چھوٹی بہن | verb: جانا | object: بڑی بہن", "prediction": "چھوٹی بہن بڑی بہن کے ساتھ جانا چاہتی ہے۔", "references": ["چھوٹی بہن بڑی بہن کے ساتھ جانا چاہتی ہے۔", "چھوٹی بہن بڑی بہن کے پاس جانا چاہتی ہے۔"]}
+{"input": "subject: دادی جان | verb: کھانا | object: چاکلیٹ", "prediction": "دادی جان چاکلیٹ کھانا چاہتی ہیں۔", "references": ["دادی جان چاکلیٹ کھانا چاہتی ہیں۔"]}
+{"input": "subject: نانا جان | verb: دھونا | object: جرابیں", "prediction": "نانا جان جرابیں دھونا چاہتے ہیں", "references": ["نانا جان جرابیں دھونا چاہتے ہیں"]}
+{"input": "subject: ماں | verb: تلاش | object: مرغی", "prediction": "ماں مرغی تلاش کر رہی ہیں۔", "references": ["ماں مرغی تلاش کر رہی ہیں۔"]}
+{"input": "subject: بڑی بہن | verb: پسند | object: پیزا", "prediction": "بڑی بہن کو پیزا پسند ہے۔", "references": ["بڑی بہن کو پیزا پسند ہے۔"]}
+{"input": "subject: دوست | verb: جانا | object: سکوٹر", "prediction": "دوست سکوٹر پر جانا چاہتا ہے۔", "references": ["دوست سکوٹر پر جانا چاہتا ہے۔"]}
+{"input": "subject: میں | verb: کھانا بناتی | object: ناناجان", "prediction": "میں ناناجان کے ساتھ کھانا بناتی ہوں", "references": ["میں ناناجان کے ساتھ کھانا بناتی ہوں"]}
+{"input": "subject: دادا جان | verb: - | object: ٹی شرٹ", "prediction": "دادا جان ٹی شرٹ پہن کرکھانا بناتے ہیں", "references": ["دادا جان ٹی شرٹ پہن کرکھانا بناتے ہیں"]}
+{"input": "subject: لڑکی | verb: - | object: قمیص", "prediction": "لڑکی قمیص پہن کرکھانا بناتی ہے", "references": ["لڑکی قمیص پہن کرکھانا بناتی ہے"]}
+{"input": "subject: میں | verb: اسکیٹنگ | object: -", "prediction": "میں اسکیٹنگ کرتا ہوں", "references": ["میں ہر ہفتے اسکیٹنگ کے لئے پارک جاتا ہوں"]}
+{"input": "subject: ناناجان | verb: گرنا | object: دوپہر", "prediction": "ناناجان دوپہر کے وقت گرگئے", "references": ["ناناجان دوپہر کے وقت گرگئے"]}
+{"input": "subject: چھوٹا بھائی | verb: ڈرائنگ کرتا | object: جیکٹ", "prediction": "چھوٹا بھائی جیکٹ کی ڈرائنگ کرتا ہے", "references": ["چھوٹا بھائی جیکٹ کی ڈرائنگ کرتا ہے"]}
+{"input": "subject: بڑا بھائی | verb: ورزش کرنا | object: پسند", "prediction": "بڑا بھائی ورزش کرنا پسند کرتا ہے", "references": ["بڑا بھائی ورزش کرنا پسند کرتا ہے"]}
+{"input": "subject: لڑکی | verb: کھانا بناتی | object: ٹیچر", "prediction": "لڑکی ٹیچر کے ساتھ کھانا بناتی ہے", "references": ["لڑکی ٹیچر کے ساتھ کھانا بناتی ہے"]}
+{"input": "subject: بابا | verb: پسند نہیں | object: چاکلیٹ", "prediction": "بابا کو چاکلیٹ پسند نہیں ہے۔", "references": ["بابا کو چاکلیٹ پسند نہیں ہے۔"]}
+{"input": "subject: دادا | verb: تلاش | object: بچه", "prediction": "دادا بچه تلاش کر رہے ہیں۔", "references": ["دادا بچه تلاش کر رہے ہیں۔"]}
+{"input": "subject: لڑکی | verb: صفائی | object: چڑیاگھر", "prediction": "لڑکی چڑیاگھر کی صفائی کر رہی ہے", "references": ["لڑکی چڑیاگھر کی صفائی کر رہی ہے"]}
+{"input": "subject: لڑکا | verb: کھانا بناتا | object: دوست", "prediction": "لڑکا دوست کے ساتھ کھانا بناتا ہے", "references": ["لڑکا دوست کے ساتھ کھانا بناتا ہے"]}
+{"input": "subject: میں | verb: جانا | object: اسکول", "prediction": "میں اسکول جانا چاہتا ہوں۔", "references": ["میں اسکول جانا چاہتا ہوں۔"]}
+{"input": "subject: میں | verb: دھونا | object: ناخن", "prediction": "میں ناخن دھونا چاہتا ہوں", "references": ["میں ناخن دھونا چاہتا ہوں", "میں ناخن دھونا چاہتی ہوں"]}
+{"input": "subject: میں | verb: ورزش کرتا | object: بنیان", "prediction": "میں بنیان پہن کر ورزش کرتا ہوں", "references": ["میں بنیان پہن کر ورزش کرتا ہوں"]}
+{"input": "subject: میں | verb: گرنا | object: کیچن", "prediction": "میں کیچن میں گرگئی", "references": ["میں کیچن میں گرگیا", "میں کیچن میں گرگئی"]}
+{"input": "subject: ڈاکٹر | verb: - | object: برگر", "prediction": "ڈاکٹر کو برگر چاہیے۔", "references": ["ڈاکٹر کو برگر چاہیے۔"]}
+{"input": "subject: بابا | verb: گرنا | object: پارک", "prediction": "بابا پارک میں گرگئے", "references": ["بابا پارک میں گرگئے"]}
+{"input": "subject: بچہ | verb: کھیلنا | object: کریونز", "prediction": "بچہ کریونز سے کھیلنا چاہتا ہے۔", "references": ["بچہ کریونز سے کھیلنا چاہتا ہے۔"]}
+{"input": "subject: چھوٹی بہن | verb: - | object: جیم", "prediction": "چھوٹی بہن کو جیم چاہیے۔", "references": ["چھوٹی بہن کو جیم چاہیے۔"]}
+{"input": "subject: بابا | verb: اسکیٹنگ کرتے | object: رات", "prediction": "بابا رات کے وقت اسکیٹنگ کرتے ہیں", "references": ["بابا رات کے وقت اسکیٹنگ کرتے ہیں"]}
+{"input": "subject: میں | verb: پینا | object: پانی", "prediction": "میں پانی پینا چاہتا ہوں۔", "references": ["میں پانی پینا چاہتا ہوں۔", "میں پانی پینا چاہتی ہوں۔"]}
+{"input": "subject: دادا جان | verb: دھونا | object: زبان", "prediction": "دادا جان زبان دھونا چاہتے ہیں", "references": ["دادا جان زبان دھونا چاہتے ہیں"]}
+{"input": "subject: بڑا بھائی | verb: ساٰٰئیکل چلاتا | object: شلوار", "prediction": "بڑا بھائی شلوار پہن کر سائیکل چلاتا ہے", "references": ["بڑا بھائی شلوار پہن کر سائیکل چلاتا ہے"]}
+{"input": "subject: چھوٹی بہن | verb: پسند | object: جیم", "prediction": "چھوٹی بہن کو جیم پسند ہے۔", "references": ["چھوٹی بہن کو جیم پسند ہے۔"]}
+{"input": "subject: دادی جان | verb: جانا | object: بازار", "prediction": "دادی جان بازار جانا چاہتی ہیں۔", "references": ["دادی جان بازار جانا چاہتی ہیں۔"]}
+{"input": "subject: میں | verb: ساٰٰئیکل چلاتی | object: نوڈلز", "prediction": "میں نوڈلزکھا کر ساٰٰئیکل چلاتی ہوں", "references": ["میں نوڈلزکھا کر ساٰٰئیکل چلاتی ہوں"]}
+{"input": "subject: دادی جان | verb: - | object: قمیص", "prediction": "دادی جان قمیص پہن کرکھانا بناتی ہیں", "references": ["دادی جان قمیص پہن کرکھانا بناتی ہیں"]}
+{"input": "subject: بہن | verb: خریدنا | object: بس", "prediction": "بہن بس خریدنا چاہتی ہے۔", "references": ["بہن بس خریدنا چاہتی ہے۔"]}
+{"input": "subject: بڑا بھائی | verb: پینٹگ کرنا | object: پسند", "prediction": "بڑا بھائی پینٹنگ کرنا پسند کرتا ہے", "references": ["بڑا بھائی پینٹنگ کرنا پسند کرتا ہے"]}
+{"input": "subject: لڑکا | verb: ورزش کرتا | object: سوپ", "prediction": "لڑکا سوپ پی کر ورزش کرتا ہے", "references": ["لڑکا سوپ پی کر ورزش کرتا ہے"]}
+{"input": "subject: بابا | verb: پینٹنگ کرتے | object: تتلی", "prediction": "بابا تتلی کی پینٹنگ کرتے ہیں", "references": ["بابا تتلی کی پینٹنگ کرتے ہیں"]}
+{"input": "subject: ماں | verb: خریدنا | object: رنگین پنسل", "prediction": "ماں رنگین پنسل خریدنا چاہتی ہیں۔", "references": ["ماں رنگین پنسل خریدنا چاہتی ہیں۔"]}
+{"input": "subject: لڑکی | verb: ورزش کرتی | object: چاکلیٹ", "prediction": "لڑکی چاکلیٹ کھا کر ورزش کرتی ہے", "references": ["لڑکی چاکلیٹ کھا کر ورزش کرتی ہے"]}
+{"input": "subject: بڑا بھائی | verb: ورزش کرتا | object: لنچ باکس", "prediction": "بڑا بھائی لنچ باکس کھا کر ورزش کرتا ہے", "references": ["بڑا بھائی لنچ باکس کھا کر ورزش کرتا ہے"]}
+{"input": "subject: چھوٹا بھائی | verb: تیرتا | object: قمیص", "prediction": "چھوٹا بھائی قمیص پہن کرتیرتا ہے", "references": ["چھوٹا بھائی قمیص پہن کرتیرتا ہے"]}
+{"input": "subject: ناناجان | verb: - | object: پیزا", "prediction": "ناناجان کو پیزا چاہیے۔", "references": ["ناناجان کو پیزا چاہیے۔"]}
+{"input": "subject: داداجان | verb: ورزش کرتے | object: صبح", "prediction": "داداجان صبح کے وقت ورزش کرتے ہیں", "references": ["داداجان صبح کے وقت ورزش کرتے ہیں"]}
+{"input": "subject: داداجان | verb: ساٰٰئیکل چلاتے | object: چڑیاگھر", "prediction": "داداجان چڑیاگھر میں ساٰٰئیکل چلاتے ہیں", "references": ["داداجان چڑیاگھر میں ساٰٰئیکل چلاتے ہیں"]}
+{"input": "subject: ڈاکٹر | verb: کھیلنا | object: چڑیاگھر", "prediction": "ڈاکٹر چڑیاگھر میں کھیلنا چاہتا ہے۔", "references": ["ڈاکٹر چڑیاگھر میں کھیلنا چاہتا ہے۔"]}
+{"input": "subject: ماما | verb: تیرتی | object: جرابیں", "prediction": "ماما جرابیں پہن کرتیرتی ہیں", "references": ["ماما جرابیں پہن کرتیرتی ہیں"]}
+{"input": "subject: دادا جان | verb: تیرتے | object: جیکٹ", "prediction": "دادا جان جیکٹ پہن کرتیرتے ہیں", "references": ["دادا جان جیکٹ پہن کرتیرتے ہیں"]}
+{"input": "subject: بچہ | verb: جانا | object: پارک", "prediction": "بچہ پارک جانا چاہتا ہے۔", "references": ["بچہ پارک جانا چاہتا ہے۔"]}
+{"input": "subject: چھوٹا بھائی | verb: صفائی | object: بوٹ", "prediction": "چھوٹا بھائی بوٹ کی صفائی کر رہا ہے", "references": ["چھوٹا بھائی بوٹ کی صفائی کر رہا ہے"]}
+{"input": "subject: بابا | verb: اسکیٹنگ کرتے | object: یونیفارم", "prediction": "بابا یونیفارم پہن کر اسکیٹنگ کرتے ہیں", "references": ["بابا یونیفارم پہن کر اسکیٹنگ کرتے ہیں"]}
+{"input": "subject: نانی جان | verb: چپس | object: -", "prediction": "نانی جان چپس بناتی ہیں", "references": ["نانی جان چپس بناتی ہیں"]}
+{"input": "subject: دوست | verb: پینٹنگ کرتے | object: چھپکلی", "prediction": "دوست چھپکلی کی پینٹنگ کرتے ہیں", "references": ["دوست چھپکلی کی پینٹنگ کرتے ہیں"]}
+{"input": "subject: بابا | verb: کھانا بناتے | object: سکول", "prediction": "بابا سکول میں کھانا بناتے ہیں", "references": ["بابا سکول میں کھانا بناتے ہیں"]}
+{"input": "subject: ڈاکٹر | verb: ساٰٰئیکل چلاتا | object: بنیان", "prediction": "ڈاکٹر بنیان پہن کر سائیکل چلاتا ہے", "references": ["ڈاکٹر بنیان پہن کر سائیکل چلاتا ہے"]}
+{"input": "subject: بابا | verb: پینٹنگ کرتے | object: گلفز", "prediction": "بابا گلفز کی پینٹنگ کرتے ہیں", "references": ["بابا گلفز کی پینٹنگ کرتے ہیں"]}
+{"input": "subject: بابا | verb: رات | object: بنیان", "prediction": "بابا رات کے وقت بنیان دھونا چاہتے ہیں", "references": ["بابا رات کے وقت بنیان دھونا چاہتے ہیں"]}
+{"input": "subject: داداجان | verb: ورزش کرتے | object: یونیفارم", "prediction": "داداجان یونیفارم پہن کر ورزش کرتے ہیں", "references": ["داداجان یونیفارم پہن کر ورزش کرتے ہیں"]}
+{"input": "subject: ڈاکٹر | verb: میکرونی | object: -", "prediction": "ڈاکٹر میکرونی بناتا ہے", "references": ["ڈاکٹر میکرونی بناتا ہے"]}
+{"input": "subject: بچہ | verb: صفائی | object: -", "prediction": "بچہ صفائی کو ضروری سمجھتا ہے", "references": ["بچہ صفائی کو ضروری سمجھتا ہے"]}
+{"input": "subject: چھوٹی بہن | verb: - | object: ڈبل روٹی جیم", "prediction": "چھوٹی بہن کو ڈبل روٹی جیم چاہیے۔", "references": ["چھوٹی بہن کو ڈبل روٹی جیم چاہیے۔"]}
+{"input": "subject: داداجان | verb: پسند | object: چاکلیٹ", "prediction": "داداجان کو چاکلیٹ پسند ہے۔", "references": ["داداجان کو چاکلیٹ پسند ہے۔"]}
+{"input": "subject: بچہ | verb: صفائی | object: رکشہ", "prediction": "بچہ رکشہ کی صفائی کر رہا ہے", "references": ["بچہ رکشہ کی صفائی کر رہا ہے"]}
+{"input": "subject: چھوٹا بھائی | verb: کھانا بنانا | object: پسند", "prediction": "چھوٹا بھائی کھانا بنانا پسند کرتا ہے", "references": ["چھوٹا بھائی کھانا بنانا پسند کرتا ہے", "بڑی بہن کھانا بنانا پسند کرتی ہے"]}
+{"input": "subject: بڑی بہن | verb: ساٰٰئیکل چلاتی | object: بازار", "prediction": "بڑی بہن بازار میں سائیکل چلاتی ہے", "references": ["بڑی بہن بازار میں سائیکل چلاتی ہے"]}
+{"input": "subject: نانی جان | verb: کھانا بنانا | object: پسند", "prediction": "نانی جان کھانا بنانا پسند کرتی ہیں", "references": ["نانی جان کھانا بنانا پسند کرتی ہیں"]}
+{"input": "subject: میں | verb: دھونا | object: شلوار", "prediction": "میں شلوار دھونا چاہتا ہوں", "references": ["میں شلوار دھونا چاہتا ہوں", "میں شلوار دھونا چاہتی ہوں"]}
+{"input": "subject: نانا جان | verb: رات | object: شلوار", "prediction": "نانا جان رات کے وقت شلوار دھونا چاہتے ہیں", "references": ["نانا جان رات کے وقت شلوار دھونا چاہتے ہیں"]}
+{"input": "subject: میں | verb: پسند | object: جیکٹ", "prediction": "میں جیکٹ پسند کرتا ہوں", "references": ["میں جیکٹ پسند کرتا ہوں"]}
+{"input": "subject: چھوٹی بہن | verb: کھانا بناتی | object: ڈاکٹر", "prediction": "چھوٹی بہن ڈاکٹر کے ساتھ کھانا بناتی ہے", "references": ["چھوٹی بہن ڈاکٹر کے ساتھ کھانا بناتی ہے"]}
+{"input": "subject: دوست | verb: - | object: ڈبل روٹی", "prediction": "دوست کو ڈبل روٹی چاہیے۔", "references": ["دوست کو ڈبل روٹی چاہیے۔"]}
+{"input": "subject: میں | verb: پسند | object: سوپ", "prediction": "میں سوپ پسند کرتا ہوں۔", "references": ["میں سوپ پسند کرتا ہوں۔"]}
+{"input": "subject: نانی جان | verb: رات | object: شوز", "prediction": "نانی جان رات کے وقت شوز دھونا چاہتی ہیں", "references": ["نانی جان رات کے وقت شوز دھونا چاہتی ہیں"]}
+{"input": "subject: میں | verb: کھانا بناتی | object: چڑیاگھر", "prediction": "میں چڑیاگھر میں کھانا بناتی ہوں", "references": ["میں چڑیاگھر میں کھانا بناتی ہوں"]}
+{"input": "subject: چھوٹی بہن | verb: ڈرائنگ کرتی | object: کوکروچ", "prediction": "چھوٹی بہن کوکروچ کی ڈرائنگ کرتی ہے", "references": ["چھوٹی بہن کوکروچ کی ڈرائنگ کرتی ہے"]}
+{"input": "subject: لڑکا | verb: کھانا بناتا | object: سکول", "prediction": "لڑکا سکول میں کھانا بناتا ہے", "references": ["لڑکا سکول میں کھانا بناتا ہے"]}
+{"input": "subject: نانی جان | verb: ورزش کرتی | object: بنیان", "prediction": "نانی جان بنیان پہن کر ورزش کرتی ہیں", "references": ["نانی جان بنیان پہن کر ورزش کرتی ہیں"]}
+{"input": "subject: میں | verb: اسکیٹنگ کرتا | object: ہسپتال", "prediction": "میں ہسپتال میں اسکیٹنگ کرتا ہوں", "references": ["میں ہسپتال میں اسکیٹنگ کرتا ہوں"]}
+{"input": "subject: دوست | verb: ساٰٰئیکل چلاتے | object: شام", "prediction": "دوست شام کے وقت ساٰٰئیکل چلاتے ہیں", "references": ["دوست شام کے وقت سائیکل چلاتے ہیں"]}
+{"input": "subject: بابا | verb: جانا | object: بائیک", "prediction": "بابا بائیک پر جانا چاہتے ہیں۔", "references": ["بابا بائیک پر جانا چاہتے ہیں۔"]}
+{"input": "subject: داداجان | verb: صفائی | object: لفٹ", "prediction": "داداجان لفٹ کی صفائی کر رہے ہیں", "references": ["داداجان لفٹ کی صفائی کر رہے ہیں"]}
+{"input": "subject: لڑکی | verb: پینٹنگ کرتی | object: ٹی شرٹ", "prediction": "لڑکی ٹی شرٹ کی پینٹنگ کرتی ہے", "references": ["لڑکی ٹی شرٹ کی پینٹنگ کرتی ہے"]}
+{"input": "subject: چھوٹا بھائی | verb: ڈرائنگ کرتا | object: کوا", "prediction": "چھوٹا بھائی کوے کی ڈرائنگ کرتا ہے", "references": ["چھوٹا بھائی کوے کی ڈرائنگ کرتا ہے"]}
+{"input": "subject: نانی جان | verb: - | object: بسکٹ", "prediction": "نانی جان کو بسکٹ چاہیے۔", "references": ["نانی جان کو بسکٹ چاہیے۔"]}
+{"input": "subject: داداجان | verb: پسند | object: نوڈلز", "prediction": "داداجان کو نوڈلز پسند ہے۔", "references": ["داداجان کو نوڈلز پسند ہے۔"]}
+{"input": "subject: بڑا بھائی | verb: ساٰٰئیکل چلاتا | object: ٹا ءلٹ", "prediction": "بڑا بھائی ٹا ءلٹ میں سائیکل چلاتا ہے", "references": ["بڑا بھائی ٹا ءلٹ میں سائیکل چلاتا ہے"]}
+{"input": "subject: مجھے | verb: کھولنا | object: چاکلیٹ", "prediction": "مجھے چاکلیٹ کھول دو", "references": ["مجھے چاکلیٹ کھول دو"]}
+{"input": "subject: بچہ | verb: ساٰٰئیکل چلاتا | object: چاکلیٹ", "prediction": "بچہ چاکلیٹ کھا کر سائیکل چلاتا ہے", "references": ["بچہ چاکلیٹ کھا کر سائیکل چلاتا ہے"]}
+{"input": "subject: داداجان | verb: پسند | object: ڈبل روٹی جیم", "prediction": "داداجان کو ڈبل روٹی جیم پسند ہے۔", "references": ["داداجان کو ڈبل روٹی جیم پسند ہے۔"]}
+{"input": "subject: میں | verb: کھیلنا | object: ہسپتال", "prediction": "میں ہسپتال میں کھیلنا چاہتا ہوں۔", "references": ["میں ہسپتال میں کھیلنا چاہتا ہوں۔"]}
+{"input": "subject: نانی جان | verb: ورزش کرتی | object: باتھ روم", "prediction": "نانی جان باتھ روم میں ورزش کرتی ہیں", "references": ["نانی جان باتھ روم میں ورزش کرتی ہیں"]}
+{"input": "subject: ڈاکٹر | verb: کھیلنا | object: پینسل", "prediction": "ڈاکٹر پینسل سے کھیلنا چاہتا ہے۔", "references": ["ڈاکٹر پینسل سے کھیلنا چاہتا ہے۔"]}
+{"input": "subject: چھوٹی بہن | verb: جیم | object: -", "prediction": "چھوٹی بہن جیم بناتی ہے", "references": ["چھوٹی بہن جیم بناتی ہے"]}
+{"input": "subject: چھوٹی بہن | verb: کھانا بناتی | object: داداجان", "prediction": "چھوٹی بہن داداجان کے ساتھ کھانا بناتی ہے", "references": ["چھوٹی بہن داداجان کے ساتھ کھانا بناتی ہے"]}
+{"input": "subject: دوست | verb: تیرتے | object: بس سٹاپ", "prediction": "دوست بس سٹاپ پہ تیرتے ہیں", "references": ["دوست بس سٹاپ پہ تیرتے ہیں"]}
+{"input": "subject: دادی جان | verb: کھانا | object: ڈبل روٹی", "prediction": "دادی جان ڈبل روٹی کھانا چاہتی ہیں۔", "references": ["دادی جان ڈبل روٹی کھانا چاہتی ہیں۔"]}
+{"input": "subject: بچہ | verb: پہننا | object: یونیفارم", "prediction": "بچہ یونیفارم پہننا چاہتا ہے۔", "references": ["بچہ یونیفارم پہننا چاہتا ہے۔"]}
+{"input": "subject: ماما | verb: - | object: فرائز", "prediction": "ماما کو فرائز چاہیے۔", "references": ["ماما کو فرائز چاہیے۔"]}
+{"input": "subject: ٹیچر | verb: اسکیٹنگ کرتا | object: دودھ", "prediction": "ٹیچر دودھ پی کر اسکیٹنگ کرتا ہے", "references": ["ٹیچر دودھ پی کر اسکیٹنگ کرتا ہے"]}
+{"input": "subject: دادی جان | verb: تیرتی | object: جیکٹ", "prediction": "دادی جان جیکٹ پہن کرتیرتی ہیں", "references": ["دادی جان جیکٹ پہن کرتیرتی ہیں"]}
+{"input": "subject: دوست | verb: ساٰٰئیکل چلاتے | object: پیزا", "prediction": "دوست پیزا کھا کر سائیکل چلاتے ہیں", "references": ["دوست پیزا کھا کر سائیکل چلاتے ہیں"]}
+{"input": "subject: نانی جان | verb: گرنا | object: فرائز", "prediction": "نانی جان فرائز کھاتے ہوئے گرگئیں", "references": ["نانی جان فرائز کھاتے ہوئے گرگئیں"]}
+{"input": "subject: دادی جان | verb: کھانا | object: پیزا", "prediction": "دادی جان پیزا کھانا چاہتی ہیں۔", "references": ["دادی جان پیزا کھانا چاہتی ہیں۔"]}
+{"input": "subject: میں | verb: - | object: چاکلیٹ", "prediction": "میں چاکلیٹ کھانا چاہتا ہوں۔", "references": ["میں چاکلیٹ کھانا چاہتا ہوں۔"]}
+{"input": "subject: لڑکی | verb: تیرتی | object: دوپہر", "prediction": "لڑکی دوپہر کےوقت تیرتی ہے", "references": ["لڑکی دوپہر کےوقت تیرتی ہے"]}
+{"input": "subject: ناناجان | verb: اسکیٹنگ کرتے | object: شلوار", "prediction": "ناناجان شلوار پہن کراسکیٹنگ کرتے ہیں", "references": ["ناناجان شلوار پہن کراسکیٹنگ کرتے ہیں"]}
+{"input": "subject: بچہ | verb: جانا | object: بس", "prediction": "بچہ بس پر جانا چاہتا ہے۔", "references": ["بچہ بس پر جانا چاہتا ہے۔"]}
+{"input": "subject: ڈاکٹر | verb: اسکیٹنگ | object: پسند نہیں", "prediction": "ڈاکٹر اسکیٹنگ پسند نہیں کرتا ہے", "references": ["ڈاکٹر اسکیٹنگ پسند نہیں کرتا ہے"]}
+{"input": "subject: دادا | verb: تلاش | object: گاڑی", "prediction": "دادا گاڑی تلاش کر رہے ہیں۔", "references": ["دادا گاڑی تلاش کر رہے ہیں۔"]}
+{"input": "subject: دادی جان | verb: ڈرائنگ کرتی | object: جرابیں", "prediction": "دادی جان جرابوں کی ڈرائنگ کرتی ہیں", "references": ["دادی جان جرابوں کی ڈرائنگ کرتی ہیں"]}
+{"input": "subject: دوست | verb: ورزش کرتے | object: چپس", "prediction": "دوست چپس کھا کر ورزش کرتے ہیں", "references": ["دوست چپس کھا کر ورزش کرتے ہیں"]}
+{"input": "subject: دادا جان | verb: بات کرنا | object: ٹیچر", "prediction": "دادا جان ٹیچر سے بات کرنا چاہتے ہیں ۔", "references": ["دادا جان ٹیچر سے بات کرنا چاہتے ہیں ۔"]}
+{"input": "subject: بڑی بہن | verb: دکھی | object: -", "prediction": "بڑی بہن دکھی ہے۔", "references": ["بڑی بہن دکھی ہے۔"]}
+{"input": "subject: بابا | verb: - | object: میکرونیز", "prediction": "بابا کو میکرونیز چاہیے۔", "references": ["بابا کو میکرونیز چاہیے۔"]}
+{"input": "subject: ڈاکٹر | verb: ورزش کرنا | object: پسند نہیں", "prediction": "ڈاکٹر ورزش کرنا پسند نہیں کرتا ہے", "references": ["ڈاکٹر ورزش کرنا پسند نہیں کرتا ہے"]}
+{"input": "subject: بڑی بہن | verb: کھانا بناتی | object: دوپہر", "prediction": "بڑی بہن دوپہر کا کھانا بناتی ہے", "references": ["بڑی بہن دوپہر کا کھانا بناتی ہے"]}
+{"input": "subject: ڈاکٹر | verb: - | object: دانت صاف کرنا", "prediction": "ڈاکٹر دانت صاف کرنا چاہتا ہے۔", "references": ["ڈاکٹر دانت صاف کرنا چاہتا ہے۔"]}
+{"input": "subject: ناناجان | verb: صفائی | object: بازار", "prediction": "ناناجان بازار کی صفائی کر رہے ہیں", "references": ["ناناجان بازار کی صفائی کر رہے ہیں"]}
+{"input": "subject: دادی جان | verb: صبح | object: ٹی شرٹ", "prediction": "دادی جان صبح کے وقت ٹی شرٹ دھونا چاہتی ہیں", "references": ["دادی جان صبح کے وقت ٹی شرٹ دھونا چاہتی ہیں"]}
+{"input": "subject: والد | verb: خریدنا | object: ٹوپی", "prediction": "والد ٹوپی خریدنا چاہتے ہیں۔", "references": ["والد ٹوپی خریدنا چاہتے ہیں۔"]}
+{"input": "subject: لڑکا | verb: ڈرائنگ کرتا | object: بازار", "prediction": "لڑکا بازار میں ڈرائنگ کرتا ہے", "references": ["لڑکا بازار میں ڈرائنگ کرتا ہے"]}
+{"input": "subject: بڑا بھائی | verb: رات | object: جوتا", "prediction": "بڑا بھائی رات کے وقت جوتا دھونا چاہتا ہے", "references": ["بڑا بھائی رات کے وقت جوتا دھونا چاہتا ہے"]}
+{"input": "subject: ٹیچر | verb: ورزش کرتا | object: شوز", "prediction": "ٹیچر شوز پہن کر ورزش کرتا ہے", "references": ["ٹیچر شوز پہن کر ورزش کرتا ہے"]}
+{"input": "subject: ڈاکٹر | verb: - | object: قمیص", "prediction": "ڈاکٹر قمیص پہن کرکھانا بناتا ہے", "references": ["ڈاکٹر قمیص پہن کرکھانا بناتا ہے"]}
+{"input": "subject: ماما | verb: ساٰٰئیکل چلاتی | object: سٹیشن", "prediction": "ماما سٹیشن پہ ساٰٰئیکل چلاتی ہیں", "references": ["ماما سٹیشن پہ ساٰٰئیکل چلاتی ہیں"]}
+{"input": "subject: ماما | verb: صفائی | object: گھر", "prediction": "ماما گھر کی صفائی کر رہی ہیں", "references": ["ماما گھر کی صفائی کر رہی ہیں"]}
+{"input": "subject: دادی جان | verb: کھانا بناتی | object: بس سٹاپ", "prediction": "دادی جان بس سٹاپ پہ کھانا بناتی ہیں", "references": ["دادی جان بس سٹاپ پہ کھانا بناتی ہیں"]}
+{"input": "subject: بچہ | verb: پسند | object: جوس", "prediction": "بچہ کو جوس پسند ہے۔", "references": ["بچہ کو جوس پسند ہے۔"]}
+{"input": "subject: بڑی بہن | verb: ساٰٰئیکل چلاتی | object: یونیفارم", "prediction": "بڑی بہن یونیفارم پہن کر سائیکل چلاتی ہے", "references": ["بڑی بہن یونیفارم پہن کر سائیکل چلاتی ہے"]}
+{"input": "subject: ٹیچر | verb: ورزش کرتا | object: جوتا", "prediction": "ٹیچر جوتا پہن کر ورزش کرتا ہے", "references": ["ٹیچر جوتا پہن کر ورزش کرتا ہے"]}
+{"input": "subject: داداجان | verb: اتارنا | object: گلفز", "prediction": "داداجان گلفز اتارنا چاہتے ہیں۔", "references": ["داداجان گلفز اتارنا چاہتے ہیں۔"]}
+{"input": "subject: میں | verb: ساٰٰئیکل چلا تا | object: لنچ باکس", "prediction": "میں لنچ باکس کھا کر ساٰٰئیکل چلاتا ہوں", "references": ["میں لنچ باکس کھا کر ساٰٰئیکل چلاتا ہوں"]}
+{"input": "subject: چھوٹا بھائی | verb: تیرتا | object: جیکٹ", "prediction": "چھوٹا بھائی جیکٹ پہن کرتیرتا ہے", "references": ["چھوٹا بھائی جیکٹ پہن کرتیرتا ہے"]}
+{"input": "subject: میں | verb: تلاش | object: پینسل", "prediction": "میں پینسل تلاش کر رہی ہوں۔", "references": ["میں پینسل تلاش کر رہا ہوں۔", "میں پینسل تلاش کر رہی ہوں۔"]}
+{"input": "subject: دادا جان | verb: کھانا بناتے | object: صبح", "prediction": "دادا جان صبح کا کھانا بناتے ہیں", "references": ["دادا جان صبح کا کھانا بناتے ہیں"]}
+{"input": "subject: دادی جان | verb: کھیلنا | object: پینسل", "prediction": "دادی جان پینسل سے کھیلنا چاہتی ہیں۔", "references": ["دادی جان پینسل سے کھیلنا چاہتی ہیں۔"]}
+{"input": "subject: لڑکا | verb: صفائی | object: ہوائی جہاز", "prediction": "لڑکا ہوائی جہاز کی صفائی کر رہا ہے", "references": ["لڑکا ہوائی جہاز کی صفائی کر رہا ہے"]}
+{"input": "subject: بڑی بہن | verb: اتارنا | object: یونیفارم", "prediction": "بڑی بہن یونیفارم اتارنا چاہتی ہے۔", "references": ["بڑی بہن یونیفارم اتارنا چاہتی ہے۔"]}
+{"input": "subject: نانی جان | verb: پسند | object: دودھ", "prediction": "نانی جان کو دودھ پسند ہے۔", "references": ["نانی جان کو دودھ پسند ہے۔"]}
+{"input": "subject: نانی جان | verb: اسکیٹنگ کرتی | object: آ ئسکریم", "prediction": "نانی جان آ ئسکریم کھا کر اسکیٹنگ کرتی ہیں", "references": ["نانی جان آ ئسکریم کھا کر اسکیٹنگ کرتی ہیں"]}
+{"input": "subject: ڈاکٹر | verb: ساٰٰئیکل چلاتا | object: ہسپتال", "prediction": "ڈاکٹر ہسپتال میں سائیکل چلاتا ہے", "references": ["ڈاکٹر ہسپتال میں سائیکل چلاتا ہے"]}
+{"input": "subject: بابا | verb: جانا | object: ہسپتال", "prediction": "بابا ہسپتال جانا چاہتے ہیں۔", "references": ["بابا ہسپتال جانا چاہتے ہیں۔"]}
+{"input": "subject: دادی جان | verb: دھونا | object: بازو", "prediction": "دادی جان بازو دھونا چاہتی ہیں", "references": ["دادی جان بازو دھونا چاہتی ہیں"]}
+{"input": "subject: لڑکا | verb: چائے | object: -", "prediction": "لڑکا چائے بناتا ہے", "references": ["لڑکا چائے بناتا ہے"]}
+{"input": "subject: ماں | verb: تلاش | object: آئس کریم", "prediction": "ماں آئس کریم تلاش کر رہی ہیں۔", "references": ["ماں آئس کریم تلاش کر رہی ہیں۔"]}
+{"input": "subject: نانا جان | verb: بات کرنا | object: بڑا بھائی", "prediction": "نانا جان بڑا بھائی سے بات کرنا چاہتے ہیں ۔", "references": ["نانا جان بڑا بھائی سے بات کرنا چاہتے ہیں ۔"]}
+{"input": "subject: نانا جان | verb: تیرتے | object: پینٹ", "prediction": "نانا جان پینٹ پہن کرتیرتے ہیں", "references": ["نانا جان پینٹ پہن کرتیرتے ہیں"]}
+{"input": "subject: بڑا بھائی | verb: ورزش کرتا | object: دودھ", "prediction": "بڑا بھائی دودھ پی کر ورزش کرتا ہے", "references": ["بڑا بھائی دودھ پی کر ورزش کرتا ہے"]}
+{"input": "subject: دوست | verb: تیرتے | object: بنیان", "prediction": "دوست بنیان پہن کرتیرتے ہیں", "references": ["دوست بنیان پہن کرتیرتے ہیں"]}
+{"input": "subject: ڈاکٹر | verb: کھیلنا | object: گھر", "prediction": "ڈاکٹر گھر میں کھیلنا چاہتا ہے۔", "references": ["ڈاکٹر گھر میں کھیلنا چاہتا ہے۔"]}
+{"input": "subject: بڑی بہن | verb: پسند نہیں | object: فرائز", "prediction": "بڑی بہن کو فرائز پسند نہیں ہے۔", "references": ["بڑی بہن کو فرائز پسند نہیں ہے۔"]}
+{"input": "subject: ماں | verb: خریدنا | object: برگر", "prediction": "ماں برگر خریدنا چاہتی ہیں۔", "references": ["ماں برگر خریدنا چاہتی ہیں۔"]}
+{"input": "subject: لڑکی | verb: ساٰٰئیکل چلاتی | object: ٹی وی روم", "prediction": "لڑکی ٹی وی روم میں سائیکل چلاتی ہے", "references": ["لڑکی ٹی وی روم میں سائیکل چلاتی ہے"]}
+{"input": "subject: بڑا بھائی | verb: کھانا بناتا | object: بچہ", "prediction": "بڑا بھائی بچے کے ساتھ کھانا بناتا ہے", "references": ["بڑا بھائی بچے کے ساتھ کھانا بناتا ہے"]}
+{"input": "subject: دادا جان | verb: تیرتے | object: دوپہر", "prediction": "دادا جان دوپہر کےوقت تیرتے ہیں", "references": ["دادا جان دوپہر کےوقت تیرتے ہیں"]}
+{"input": "subject: ناناجان | verb: ڈرائنگ کرنا | object: پسند", "prediction": "ناناجان ڈرائنگ کرنا پسند کرتے ہیں", "references": ["ناناجان ڈرائنگ کرنا پسند کرتے ہیں"]}
+{"input": "subject: بڑا بھائی | verb: ٹوفی | object: -", "prediction": "بڑا بھائی ٹوفی بناتا ہے", "references": ["بڑا بھائی ٹوفی بناتا ہے"]}
+{"input": "subject: بڑا بھائی | verb: شام | object: پینٹ", "prediction": "بڑا بھائی شام کے وقت پینٹ دھونا چاہتا ہے", "references": ["بڑا بھائی شام کے وقت پینٹ دھونا چاہتا ہے"]}
+{"input": "subject: دادا | verb: خریدنا | object: نوڈلز", "prediction": "دادا نوڈلز خریدنا چاہتے ہیں۔", "references": ["دادا نوڈلز خریدنا چاہتے ہیں۔"]}
+{"input": "subject: ڈاکٹر | verb: اتارنا | object: جرابیں", "prediction": "ڈاکٹر جرابیں اتارنا چاہتا ہے۔", "references": ["ڈاکٹر جرابیں اتارنا چاہتا ہے۔"]}
+{"input": "subject: ناناجان | verb: اسکیٹنگ کرتے | object: جرابیں", "prediction": "ناناجان جرابیں پہن کراسکیٹنگ کرتے ہیں", "references": ["ناناجان جرابیں پہن کراسکیٹنگ کرتے ہیں"]}
+{"input": "subject: بڑا بھائی | verb: کیچپ | object: -", "prediction": "بڑا بھائی کیچپ بناتا ہے", "references": ["بڑا بھائی کیچپ بناتا ہے"]}
+{"input": "subject: والد | verb: تلاش | object: نوڈلز", "prediction": "والد نوڈلز تلاش کر رہے ہیں۔", "references": ["والد نوڈلز تلاش کر رہے ہیں۔"]}
+{"input": "subject: ماما | verb: کھانا بناتی | object: داداجان", "prediction": "ماما داداجان کے ساتھ کھانا بناتی ہیں", "references": ["ماما داداجان کے ساتھ کھانا بناتی ہیں"]}
+{"input": "subject: میں | verb: تلاش | object: آئس کریم", "prediction": "میں آئس کریم تلاش کر رہی ہوں۔", "references": ["میں آئس کریم تلاش کر رہا ہوں۔", "میں آئس کریم تلاش کر رہی ہوں۔"]}
+{"input": "subject: دادا | verb: تلاش | object: جوتے", "prediction": "دادا جوتے تلاش کر رہے ہیں۔", "references": ["دادا جوتے تلاش کر رہے ہیں۔"]}
+{"input": "subject: بابا | verb: ڈرائنگ کرتے | object: کیڑے", "prediction": "بابا کیڑے کی ڈرائنگ کرتے ہیں", "references": ["بابا کیڑے کی ڈرائنگ کرتے ہیں"]}
+{"input": "subject: ٹیچر | verb: پینا | object: دودھ", "prediction": "ٹیچر دودھ پینا چاہتی ہیں۔", "references": ["ٹیچر دودھ پینا چاہتی ہیں۔"]}
+{"input": "subject: بڑی بہن | verb: ڈرائنگ کرتی | object: چوزہ", "prediction": "بڑی بہن چوزے کی ڈرائنگ کرتی ہے", "references": ["بڑی بہن چوزے کی ڈرائنگ کرتی ہے"]}
+{"input": "subject: دادی جان | verb: ورزش کرتی | object: چڑیاگھر", "prediction": "دادی جان چڑیاگھر میں ورزش کرتی ہیں", "references": ["دادی جان چڑیاگھر میں ورزش کرتی ہیں"]}
+{"input": "subject: نانی جان | verb: ڈرائنگ کرتی | object: بینگلز", "prediction": "نانی جان بینگلز کی ڈرائنگ کرتی ہیں", "references": ["نانی جان بینگلز کی ڈرائنگ کرتی ہیں"]}
+{"input": "subject: ڈاکٹر | verb: اسکیٹنگ کرتا | object: پانی", "prediction": "ڈاکٹر پانی پی کر اسکیٹنگ کرتا ہے", "references": ["ڈاکٹر پانی پی کر اسکیٹنگ کرتا ہے"]}
+{"input": "subject: نانی جان | verb: اتارنا | object: جیکٹ", "prediction": "نانی جان جیکٹ اتارنا چاہتی ہیں۔", "references": ["نانی جان جیکٹ اتارنا چاہتی ہیں۔"]}
+{"input": "subject: ماما | verb: صفائی | object: لفٹ", "prediction": "ماما لفٹ کی صفائی کر رہی ہیں", "references": ["ماما لفٹ کی صفائی کر رہی ہیں"]}
+{"input": "subject: بڑا بھائی | verb: ڈرائنگ کرتا | object: ٹائی", "prediction": "بڑا بھائی ٹائی کی ڈرائنگ کرتا ہے", "references": ["بڑا بھائی ٹائی کی ڈرائنگ کرتا ہے"]}
+{"input": "subject: میں | verb: تلاش | object: سکوٹر", "prediction": "میں سکوٹر تلاش کر رہی ہوں۔", "references": ["میں سکوٹر تلاش کر رہا ہوں۔", "میں سکوٹر تلاش کر رہی ہوں۔"]}
+{"input": "subject: بابا | verb: تیرتے | object: بنیان", "prediction": "بابا بنیان پہن کرتیرتے ہیں", "references": ["بابا بنیان پہن کرتیرتے ہیں"]}
+{"input": "subject: میں | verb: پسند نہیں | object: پیزا", "prediction": "میں پیزا پسند نہیں کرتا ہوں۔", "references": ["میں پانی کی بوتل پسند نہیں ہے۔"]}
+{"input": "subject: دادا | verb: خریدنا | object: کرکٹ", "prediction": "دادا کرکٹ خریدنا چاہتے ہیں۔", "references": ["دادا کرکٹ خریدنا چاہتے ہیں۔"]}
+{"input": "subject: میں | verb: کھانا بنانا | object: رات", "prediction": "میں رات کا کھانا بناتا ہوں", "references": ["میں رات کا کھانا بناتا ہوں"]}
+{"input": "subject: بڑی بہن | verb: ورزش کرتی | object: ٹائی", "prediction": "بڑی بہن ٹائی پہن کر ورزش کرتی ہے", "references": ["بڑی بہن ٹائی پہن کر ورزش کرتی ہے"]}
+{"input": "subject: دادی جان | verb: پینٹنگ کرتی | object: صبح", "prediction": "دادی جان صبح کےوقت پینٹنگ کرتی ہیں", "references": ["دادی جان صبح کےوقت پینٹنگ کرتی ہیں"]}
+{"input": "subject: نانی جان | verb: حلق | object: درد", "prediction": "نانی جان کے حلق میں درد ہو رہا ہے۔", "references": ["نانی جان کے حلق میں درد ہو رہا ہے۔"]}
+{"input": "subject: دادی جان | verb: صفائی | object: موٹر بائیک", "prediction": "دادی جان موٹر بائیک کی صفائی کر رہی ہیں", "references": ["دادی جان موٹر بائیک کی صفائی کر رہی ہیں"]}
+{"input": "subject: ڈاکٹر | verb: اسکیٹنگ کرتا | object: شام", "prediction": "ڈاکٹر شام کے وقت اسکیٹنگ کرتا ہے", "references": ["ڈاکٹر شام کے وقت اسکیٹنگ کرتا ہے"]}
+{"input": "subject: بابا | verb: تیرتے | object: دوپہر", "prediction": "بابا دوپہر کےوقت تیرتے ہیں", "references": ["بابا دوپہر کےوقت تیرتے ہیں"]}
+{"input": "subject: داداجان | verb: پینٹنگ کرتے | object: سکارف", "prediction": "داداجان سکارف کی پینٹنگ کرتے ہیں", "references": ["داداجان سکارف کی پینٹنگ کرتے ہیں"]}
+{"input": "subject: دوست | verb: ورزش کرتے | object: باتھ روم", "prediction": "دوست باتھ روم میں ورزش کرتے ہیں", "references": ["دوست باتھ روم میں ورزش کرتے ہیں"]}
+{"input": "subject: لڑکا | verb: چاول | object: -", "prediction": "لڑکا چاول بناتا ہے", "references": ["لڑکا چاول بناتا ہے"]}
+{"input": "subject: ٹیچر | verb: پسند | object: سوپ", "prediction": "ٹیچر کو سوپ پسند ہے۔", "references": ["ٹیچر کو سوپ پسند ہے۔"]}
+{"input": "subject: لڑکی | verb: صفائی | object: سٹیشن", "prediction": "لڑکی سٹیشن کی صفائی کر رہی ہے", "references": ["لڑکی سٹیشن کی صفائی کر رہی ہے"]}
+{"input": "subject: چھوٹی بہن | verb: ساٰٰئیکل چلاتی | object: ٹائی", "prediction": "چھوٹی بہن ٹائی پہن کر سائیکل چلاتی ہے", "references": ["چھوٹی بہن ٹائی پہن کر سائیکل چلاتی ہے"]}
+{"input": "subject: بڑا بھائی | verb: ساٰٰئیکل چلاتا | object: چپس", "prediction": "بڑا بھائی چپس کھا کر سائیکل چلاتا ہے", "references": ["بڑا بھائی چپس کھا کر سائیکل چلاتا ہے"]}
+{"input": "subject: دوست | verb: کھانا بناتے | object: لڑکی", "prediction": "دوست لڑکی کے ساتھ کھانا بناتے ہیں", "references": ["دوست لڑکی کے ساتھ کھانا بناتے ہیں"]}
+{"input": "subject: لڑکا | verb: - | object: ٹی شرٹ", "prediction": "لڑکا ٹی شرٹ پہن کرکھانا بناتا ہے", "references": ["لڑکا ٹی شرٹ پہن کرکھانا بناتا ہے"]}
+{"input": "subject: ماما | verb: کھانا | object: صبح کا کھانا", "prediction": "ماما صبح کا کھانا چاہتی ہیں۔", "references": ["ماما صبح کا کھانا چاہتی ہیں۔"]}
+{"input": "subject: ڈاکٹر | verb: ورزش کرتا | object: ہسپتال", "prediction": "ڈاکٹر ہسپتال میں ورزش کرتا ہے", "references": ["ڈاکٹر ہسپتال میں ورزش کرتا ہے"]}
+{"input": "subject: لڑکی | verb: ورزش کرتی | object: چپس", "prediction": "لڑکی چپس کھا کر ورزش کرتی ہے", "references": ["لڑکی چپس کھا کر ورزش کرتی ہے"]}
+{"input": "subject: نانا جان | verb: درد | object: -", "prediction": "نانا جان کو درد ہو رہا ہے۔", "references": ["نانا جان کو درد ہو رہا ہے۔"]}
+{"input": "subject: بچہ | verb: اتارنا | object: ٹائی", "prediction": "بچہ ٹائی اتارنا چاہتا ہے۔", "references": ["بچہ ٹائی اتارنا چاہتا ہے۔"]}
+{"input": "subject: دوست | verb: تیرتے | object: بیڈ روم", "prediction": "دوست بیڈ روم میں تیرتے ہیں", "references": ["دوست بیڈ روم میں تیرتے ہیں"]}
+{"input": "subject: چھوٹا بھائی | verb: دھونا | object: جیکٹ", "prediction": "چھوٹا بھائی جیکٹ دھونا چاہتا ہے", "references": ["چھوٹا بھائی جیکٹ دھونا چاہتا ہے"]}
+{"input": "subject: بابا | verb: کھانا بناتے | object: سٹیشن", "prediction": "بابا سٹیشن پہ کھانا بناتے ہیں", "references": ["بابا سٹیشن پہ کھانا بناتے ہیں"]}
+{"input": "subject: چھوٹی بہن | verb: کھیلنا | object: کریونز", "prediction": "چھوٹی بہن کریونز سے کھیلنا چاہتی ہے۔", "references": ["چھوٹی بہن کریونز سے کھیلنا چاہتی ہے۔"]}
+{"input": "subject: چھوٹی بہن | verb: پینٹنگ کرتی | object: پپی", "prediction": "چھوٹی بہن پپی کی پینٹنگ کرتی ہے", "references": ["چھوٹی بہن پپی کی پینٹنگ کرتی ہے"]}
+{"input": "subject: داداجان | verb: گرنا | object: گھر", "prediction": "داداجان گھرمیں گرگئے", "references": ["داداجان گھرمیں گرگئے"]}
+{"input": "subject: بڑا بھائی | verb: دھونا | object: ٹی شرٹ", "prediction": "بڑا بھائی ٹی شرٹ دھونا چاہتا ہے", "references": ["بڑا بھائی ٹی شرٹ دھونا چاہتا ہے"]}
+{"input": "subject: میں | verb: خریدنا | object: عینک", "prediction": "میں عینک خریدنا چاہتی ہوں۔", "references": ["میں عینک خریدنا چاہتا ہوں۔", "میں عینک خریدنا چاہتی ہوں۔"]}
+{"input": "subject: میں | verb: ورزش کرتا | object: آ ئسکریم", "prediction": "میں آ ئسکریم کھا کر ورزش کرتا ہوں", "references": ["میں آ ئسکریم کھا کر ورزش کرتا ہوں"]}
+{"input": "subject: داداجان | verb: ڈرائنگ کرتے | object: چوہا", "prediction": "داداجان چوہا کی ڈرائنگ کرتے ہیں", "references": ["داداجان چوہا کی ڈرائنگ کرتے ہیں"]}
+{"input": "subject: بچہ | verb: ڈرائنگ کرتا | object: جوتا", "prediction": "بچہ جوتے کی ڈرائنگ کرتا ہے", "references": ["بچہ جوتے کی ڈرائنگ کرتا ہے"]}
+{"input": "subject: ماما | verb: گرنا | object: سائیکل", "prediction": "ماما سائیکل سے گرگئیں", "references": ["ماما سائیکل سے گرگئیں"]}
+{"input": "subject: بڑا بھائی | verb: پینٹنگ کرتا | object: بیڈ روم", "prediction": "بڑا بھائی بیڈ روم میں پینٹنگ کرتا ہے", "references": ["بڑا بھائی بیڈ روم میں پینٹنگ کرتا ہے"]}
+{"input": "subject: سردی | verb: پسند | object: سائیکل چلانا", "prediction": "میں سائیکل پسند کرتا ہوں", "references": ["سردی میں سائیکل چلانا پسند ہے۔"]}
+{"input": "subject: دادی | verb: تلاش | object: پینٹ", "prediction": "دادی پینٹ تلاش کر رہی ہیں۔", "references": ["دادی پینٹ تلاش کر رہی ہیں۔"]}
+{"input": "subject: داداجان | verb: ساٰٰئیکل چلاتے | object: شرٹ", "prediction": "داداجان شرٹ پہن کر ساٰٰئیکل چلاتے ہیں", "references": ["داداجان شرٹ پہن کر ساٰٰئیکل چلاتے ہیں"]}
+{"input": "subject: بڑا بھائی | verb: بات کرنا | object: دادی جان", "prediction": "بڑا بھائی دادی جان سے بات کرنا چاہتے ہیں ۔", "references": ["بڑا بھائی دادی جان سے بات کرنا چاہتے ہیں ۔"]}
+{"input": "subject: میں | verb: کھانا بناتی | object: ٹیچر", "prediction": "میں ٹیچر کے ساتھ کھانا بناتی ہوں", "references": ["میں ٹیچر کے ساتھ کھانا بناتی ہوں"]}
+{"input": "subject: بڑی بہن | verb: - | object: جیکٹ", "prediction": "بڑی بہن جیکٹ پہن کرکھانا بناتی ہے", "references": ["بڑی بہن جیکٹ پہن کرکھانا بناتی ہے"]}
+{"input": "subject: بابا | verb: ڈرائنگ کرتے | object: یونیفارم", "prediction": "بابا یونیفارم کی ڈرائنگ کرتے ہیں", "references": ["بابا یونیفارم کی ڈرائنگ کرتے ہیں"]}
+{"input": "subject: دادی | verb: تلاش | object: وین", "prediction": "دادی وین تلاش کر رہی ہیں۔", "references": ["دادی وین تلاش کر رہی ہیں۔"]}
+{"input": "subject: دادی جان | verb: پینٹنگ کرتی | object: ہسپتال", "prediction": "دادی جان ہسپتال میں پینٹنگ کرتی ہیں", "references": ["دادی جان ہسپتال میں پینٹنگ کرتی ہیں"]}
+{"input": "subject: لڑکا | verb: پینٹنگ کرتا | object: ہسپتال", "prediction": "لڑکا ہسپتال میں پینٹنگ کرتا ہے", "references": ["لڑکا ہسپتال میں پینٹنگ کرتا ہے"]}
+{"input": "subject: لڑکا | verb: ڈرائنگ کرتا | object: کبوتر", "prediction": "لڑکا کبوتر کی ڈرائنگ کرتا ہے", "references": ["لڑکا کبوتر کی ڈرائنگ کرتا ہے"]}
+{"input": "subject: نانی جان | verb: تیرتی | object: صبح", "prediction": "نانی جان صبح کےوقت تیرتی ہیں", "references": ["نانی جان صبح کےوقت تیرتی ہیں"]}
+{"input": "subject: میں | verb: صفائی | object: باتھ روم", "prediction": "میں باتھ روم کی صفائی کر رہی ہوں", "references": ["میں باتھ روم کی صفائی کر رہا ہوں", "میں باتھ روم کی صفائی کر رہی ہوں"]}
+{"input": "subject: نانی جان | verb: گرنا | object: باتھ روم", "prediction": "نانی جان باتھ روم میں گرگئیں", "references": ["نانی جان باتھ روم میں گرگئیں"]}
+{"input": "subject: لڑکی | verb: ورزش کرنا | object: پسند نہیں", "prediction": "لڑکی ورزش کرنا پسند نہیں کرتی ہے", "references": ["لڑکی ورزش کرنا پسند نہیں کرتی ہے"]}
+{"input": "subject: چھوٹی بہن | verb: تیرتی | object: سکرٹ", "prediction": "چھوٹی بہن سکرٹ پہن کرتیرتی ہے", "references": ["چھوٹی بہن سکرٹ پہن کرتیرتی ہے"]}
+{"input": "subject: مجھے | verb: - | object: ٹینس", "prediction": "مجھے ٹینس چاہیے۔", "references": ["مجھے ٹینس چاہیے۔"]}
+{"input": "subject: بچہ | verb: ڈرائنگ کرتا | object: قمیص", "prediction": "بچہ قمیص کی ڈرائنگ کرتا ہے", "references": ["بچہ قمیص کی ڈرائنگ کرتا ہے"]}
+{"input": "subject: میں | verb: ساٰٰئیکل چلا تا | object: سکول", "prediction": "میں سکول میں ساٰٰئیکل چلاتا ہوں", "references": ["میں سکول میں ساٰٰئیکل چلاتا ہوں"]}
+{"input": "subject: چھوٹا بھائی | verb: ساٰٰئیکل چلاتا | object: ٹی شرٹ", "prediction": "چھوٹا بھائی ٹی شرٹ پہن کر سائیکل چلاتا ہے", "references": ["چھوٹا بھائی ٹی شرٹ پہن کر سائیکل چلاتا ہے"]}
+{"input": "subject: ڈاکٹر | verb: جانا | object: اسکول", "prediction": "ڈاکٹر اسکول جانا چاہتا ہے۔", "references": ["ڈاکٹر اسکول جانا چاہتا ہے۔"]}
+{"input": "subject: لڑکا | verb: کھانا بناتا | object: بڑی بہن", "prediction": "لڑکا بڑی بہن کے ساتھ کھانا بناتا ہے", "references": ["لڑکا بڑی بہن کے ساتھ کھانا بناتا ہے"]}
+{"input": "subject: چھوٹا بھائی | verb: اسکیٹنگ کرتا | object: گھر", "prediction": "چھوٹا بھائی گھر میں اسکیٹنگ کرتا ہے", "references": ["چھوٹا بھائی گھر میں اسکیٹنگ کرتا ہے"]}
+{"input": "subject: ٹیچر | verb: اسکیٹنگ کرتا | object: رات", "prediction": "ٹیچر رات کے وقت اسکیٹنگ کرتا ہے", "references": ["ٹیچر رات کے وقت اسکیٹنگ کرتا ہے"]}
+{"input": "subject: بڑا بھائی | verb: زبان | object: درد", "prediction": "بڑا بھائی کے زبان میں درد ہو رہا ہے۔", "references": ["بڑا بھائی کے زبان میں درد ہو رہا ہے۔"]}
+{"input": "subject: لڑکا | verb: ورزش کرتا | object: شوز", "prediction": "لڑکا شوز پہن کر ورزش کرتا ہے", "references": ["لڑکا شوز پہن کر ورزش کرتا ہے"]}
+{"input": "subject: ڈاکٹر | verb: کھانا | object: لنچ باکس", "prediction": "ڈاکٹر اپنا لنچ باکس کھانا چاہتے ہیں۔", "references": ["ڈاکٹر اپنا لنچ باکس کھانا چاہتے ہیں۔"]}
+{"input": "subject: ڈاکٹر | verb: کھانا بناتا | object: صبح", "prediction": "ڈاکٹر صبح کا کھانا بناتا ہے", "references": ["چھوٹا بھائی گاجر کا حلوہ بناتا ہے"]}
+{"input": "subject: داداجان | verb: کھیلنا | object: بلاکس", "prediction": "داداجان بلاکس سے کھیلنا چاہتے ہیں۔", "references": ["داداجان بلاکس سے کھیلنا چاہتے ہیں۔"]}
+{"input": "subject: بڑے بھائی | verb: کھیلنا | object: بس سٹاپ", "prediction": "بڑے بھائی بس سٹاپ پر کھیلنا چاہتا ہے۔", "references": ["بڑے بھائی بس سٹاپ پر کھیلنا چاہتا ہے۔"]}
+{"input": "subject: چھوٹی بہن | verb: ڈرائنگ کرتی | object: چڑیاگھر", "prediction": "چھوٹی بہن چڑیاگھر میں ڈرائنگ کرتی ہے", "references": ["چھوٹی بہن چڑیاگھر میں ڈرائنگ کرتی ہے"]}
+{"input": "subject: ٹیچر | verb: جانا | object: سکوٹر", "prediction": "ٹیچر سکوٹر پر جانا چاہتی ہیں۔", "references": ["ٹیچر سکوٹر پر جانا چاہتی ہیں۔"]}
+{"input": "subject: چھوٹی بہن | verb: جانا | object: کشتی", "prediction": "چھوٹی بہن رکشے پر جانا چاہتی ہے۔", "references": ["چھوٹی بہن رکشے پر جانا چاہتی ہے۔"]}
+{"input": "subject: چھوٹی بہن | verb: اسکیٹنگ کرتی | object: ٹائی", "prediction": "چھوٹی بہن ٹائی پہن کر اسکیٹنگ کرتی ہے", "references": ["چھوٹی بہن ٹائی پہن کر اسکیٹنگ کرتی ہے"]}
+{"input": "subject: لڑکی | verb: پینٹنگ کرتی | object: یونیفارم", "prediction": "لڑکی یونیفارم کی پینٹنگ کرتی ہے", "references": ["لڑکی یونیفارم کی پینٹنگ کرتی ہے"]}
+{"input": "subject: داداجان | verb: اتارنا | object: بنیان", "prediction": "داداجان بنیان اتارنا چاہتے ہیں۔", "references": ["داداجان بنیان اتارنا چاہتے ہیں۔"]}
+{"input": "subject: ڈاکٹر | verb: جانا | object: دادی جان", "prediction": "ڈاکٹر دادی جان کے ساتھ جانا چاہتا ہے۔", "references": ["ڈاکٹر دادی جان کے ساتھ جانا چاہتا ہے۔", "ڈاکٹر دادی جان کے پاس جانا چاہتا ہے۔"]}
+{"input": "subject: ٹیچر | verb: ورزش کرتا | object: ہسپتال", "prediction": "ٹیچر ہسپتال میں ورزش کرتا ہے", "references": ["ٹیچر ہسپتال میں ورزش کرتا ہے"]}
+{"input": "subject: ماں | verb: تلاش | object: ٹی وی", "prediction": "ماں ٹی وی تلاش کر رہی ہیں۔", "references": ["ماں ٹی وی تلاش کر رہی ہیں۔"]}
+{"input": "subject: بچہ | verb: شور | object: -", "prediction": "بچہ کو شور پسند نہیں ہے۔", "references": ["بچے کو شور پسند نہیں ہے۔"]}
+{"input": "subject: دوست | verb: - | object: پانی کی بوتل", "prediction": "دوست کو پانی کی بوتل چاہیے۔", "references": ["دوست کو پانی کی بوتل چاہیے۔"]}
+{"input": "subject: داداجان | verb: جانا | object: بڑے بھائی", "prediction": "داداجان بڑے بھائی کے ساتھ جانا چاہتے ہیں۔", "references": ["داداجان بڑے بھائی کے ساتھ جانا چاہتے ہیں۔", "داداجان بڑے بھائی کے پاس جانا چاہتے ہیں۔"]}
+{"input": "subject: بڑا بھائی | verb: ساٰٰئیکل چلاتا | object: رات", "prediction": "بڑا بھائی رات کے وقت سائیکل چلاتا ہے", "references": ["بڑا بھائی رات کے وقت سائیکل چلاتا ہے"]}
+{"input": "subject: مجھے | verb: کھولنا | object: پانی کی بوتل", "prediction": "مجھے پانی کی بوتل چاہیے۔", "references": ["مجھے پانی کی بوتل کھول دو"]}
+{"input": "subject: ماما | verb: پسند | object: پانی", "prediction": "ماما کو پانی پسند ہے۔", "references": ["ماما کو پانی پسند ہے۔"]}
+{"input": "subject: میں | verb: ورزش کرتا | object: شام", "prediction": "میں شام کے وقت ورزش کرتا ہوں", "references": ["میں شام کے وقت ورزش کرتا ہوں"]}
+{"input": "subject: بڑا بھائی | verb: صفائی | object: بازار", "prediction": "بڑا بھائی بازار کی صفائی کر رہا ہے", "references": ["بڑا بھائی بازار کی صفائی کر رہا ہے"]}
+{"input": "subject: ماما | verb: - | object: نوڈلز", "prediction": "ماما کو نوڈلز چاہیے۔", "references": ["ماما کو نوڈلز چاہیے۔"]}
+{"input": "subject: دوست | verb: ڈرائنگ کرتے | object: جوتا", "prediction": "دوست جوتے کی ڈرائنگ کرتے ہیں", "references": ["دوست جوتے کی ڈرائنگ کرتے ہیں"]}
+{"input": "subject: نانی جان | verb: - | object: بنیان", "prediction": "نانی جان بنیان پہن کرکھانا بناتی ہیں", "references": ["نانی جان بنیان پہن کرکھانا بناتی ہیں"]}
+{"input": "subject: میں | verb: ساٰٰئیکل چلا تا | object: ٹی وی روم", "prediction": "میں ٹی وی روم میں ساٰٰئیکل چلاتا ہوں", "references": ["میں ٹی وی روم میں ساٰٰئیکل چلاتا ہوں"]}
+{"input": "subject: بہن | verb: خریدنا | object: گاڑی", "prediction": "بہن گاڑی خریدنا چاہتی ہے۔", "references": ["بہن گاڑی خریدنا چاہتی ہے۔"]}
+{"input": "subject: بچہ | verb: اسکیٹنگ کرتا | object: آ ئسکریم", "prediction": "بچہ آ ئسکریم کھا کر اسکیٹنگ کرتا ہے", "references": ["بچہ آ ئسکریم کھا کر اسکیٹنگ کرتا ہے"]}
+{"input": "subject: میں | verb: چاول | object: -", "prediction": "میں چاول بناتا ہوں", "references": ["میں چاول بناتا ہوں", "میں چاول بناتی ہوں"]}
+{"input": "subject: بڑا بھائی | verb: اسکیٹنگ کرتا | object: چڑیاگھر", "prediction": "بڑا بھائی چڑیاگھر میں اسکیٹنگ کرتا ہے", "references": ["بڑا بھائی چڑیاگھر میں اسکیٹنگ کرتا ہے"]}
+{"input": "subject: میں | verb: اسکیٹنگ کرتی | object: جوس", "prediction": "میں جوس پی کر اسکیٹنگ کرتی ہوں", "references": ["میں جوس پی کر اسکیٹنگ کرتی ہوں"]}
+{"input": "subject: میں | verb: پسند | object: پینسل", "prediction": "میں پینسل پسند کرتا ہوں", "references": ["میں پینسل پسند کرتا ہوں"]}
+{"input": "subject: لڑکی | verb: کھانا بناتی | object: دوست", "prediction": "لڑکی دوست کے ساتھ کھانا بناتی ہے", "references": ["لڑکی دوست کے ساتھ کھانا بناتی ہے"]}
+{"input": "subject: دوست | verb: ڈرائنگ کرتے | object: ٹی شرٹ", "prediction": "دوست ٹی شرٹ کی ڈرائنگ کرتے ہیں", "references": ["دوست ٹی شرٹ کی ڈرائنگ کرتے ہیں"]}
+{"input": "subject: بابا | verb: تیرتے | object: سکول", "prediction": "بابا سکول میں تیرتے ہیں", "references": ["بابا سکول میں تیرتے ہیں"]}
+{"input": "subject: دادی جان | verb: کھانا | object: لنچ باکس", "prediction": "دادی جان اپنا لنچ باکس کھانا چاہتی ہیں۔", "references": ["دادی جان اپنا لنچ باکس کھانا چاہتی ہیں۔"]}
+{"input": "subject: میں | verb: - | object: پاستا", "prediction": "میں پاستا کھانا چاہتا ہوں۔", "references": ["میں پاستا کھانا چاہتا ہوں۔"]}
+{"input": "subject: نانی جان | verb: ساٰٰئیکل چلاتی | object: چپس", "prediction": "نانی جان چپس کھا کر ساٰٰئیکل چلاتی ہیں", "references": ["نانی جان چپس کھا کر ساٰٰئیکل چلاتی ہیں"]}
+{"input": "subject: مجھے | verb: یاد | object: چھوٹا بھائی", "prediction": "مجھے چھوٹا بھائی یاد آرہی ہے", "references": ["مجھے چھوٹا بھائی یاد آرہے ہے"]}
+{"input": "subject: بابا | verb: پسند | object: لنچ باکس", "prediction": "بابا کو لنچ باکس پسند ہے۔", "references": ["بابا کو لنچ باکس پسند ہے۔"]}
+{"input": "subject: میں | verb: ساٰٰئیکل چلا تا | object: جیکٹ", "prediction": "میں جیکٹ پہن کر ساٰٰئیکل چلاتا ہوں", "references": ["میں جیکٹ پہن کر ساٰٰئیکل چلاتا ہوں"]}
+{"input": "subject: بچہ | verb: ساٰٰئیکل چلاتا | object: قمیص", "prediction": "بچہ قمیص پہن کر سائیکل چلاتا ہے", "references": ["بچہ قمیص پہن کر سائیکل چلاتا ہے"]}
+{"input": "subject: دادی | verb: خریدنا | object: گاڑی", "prediction": "دادی گاڑی خریدنا چاہتی ہیں۔", "references": ["دادی گاڑی خریدنا چاہتی ہیں۔"]}
+{"input": "subject: چھوٹی بہن | verb: تیرتی | object: یونیفارم", "prediction": "چھوٹی بہن یونیفارم پہن کرتیرتی ہے", "references": ["چھوٹی بہن یونیفارم پہن کرتیرتی ہے"]}
+{"input": "subject: نانا جان | verb: - | object: قمیص", "prediction": "نانا جان قمیص پہن کرکھانا بناتے ہیں", "references": ["نانا جان قمیص پہن کرکھانا بناتے ہیں"]}
+{"input": "subject: دوست | verb: پینٹنگ کرتے | object: بلی", "prediction": "دوست بلی کی پینٹنگ کرتے ہیں", "references": ["دوست بلی کی پینٹنگ کرتے ہیں"]}
+{"input": "subject: ٹیچر | verb: بات کرنا | object: دوست", "prediction": "ٹیچر اپنے دوست سے بات کرنا چاہتے ہیں ۔", "references": ["ٹیچر اپنے دوست سے بات کرنا چاہتے ہیں ۔"]}
+{"input": "subject: نانا جان | verb: تیرتے | object: پارک", "prediction": "نانا جان پارک میں تیرتے ہیں", "references": ["نانا جان پارک میں تیرتے ہیں"]}
+{"input": "subject: چھوٹی بہن | verb: ساٰٰئیکل چلاتی | object: لنچ باکس", "prediction": "چھوٹی بہن لنچ باکس کھا کر سائیکل چلاتی ہے", "references": ["چھوٹی بہن لنچ باکس کھا کر سائیکل چلاتی ہے"]}
+{"input": "subject: بہن | verb: خریدنا | object: اسکرٹ", "prediction": "بہن اسکرٹ خریدنا چاہتی ہے۔", "references": ["بہن اسکرٹ خریدنا چاہتی ہے۔"]}
+{"input": "subject: نانی جان | verb: دھونا | object: گھٹنا", "prediction": "نانی جان گھٹنا دھونا چاہتی ہیں", "references": ["نانی جان گھٹنا دھونا چاہتی ہیں"]}
+{"input": "subject: بڑی بہن | verb: پینٹنگ کرتی | object: پینٹ", "prediction": "بڑی بہن پینٹ کی پینٹنگ کرتی ہے", "references": ["بڑی بہن پینٹ کی پینٹنگ کرتی ہے"]}
+{"input": "subject: میں | verb: جانا | object: بیڈروم", "prediction": "میں بیڈروم جانا چاہتا ہوں۔", "references": ["میں بیڈروم جانا چاہتا ہوں۔"]}
+{"input": "subject: دادا جان | verb: کھانا بناتے | object: رات", "prediction": "دادا جان رات کا کھانا بناتے ہیں", "references": ["دادا جان رات کا کھانا بناتے ہیں"]}
+{"input": "subject: ناناجان | verb: ساٰٰئیکل چلاتے | object: برگر", "prediction": "ناناجان برگرکھا کرساٰٰئیکل چلاتے ہیں", "references": ["ناناجان برگرکھا کرساٰٰئیکل چلاتے ہیں"]}
+{"input": "subject: ماما | verb: صفائی | object: دوپہر", "prediction": "ماما دوپہر سے صفائی کر رہی ہیں", "references": ["ماما دوپہر سے صفائی کر رہی ہیں"]}
+{"input": "subject: دادا جان | verb: کھانا بناتے | object: بڑی بہن", "prediction": "دادا جان بڑی بہن کے ساتھ کھانا بناتے ہیں", "references": ["دادا جان بڑی بہن کے ساتھ کھانا بناتے ہیں"]}
+{"input": "subject: ماما | verb: ساٰٰئیکل چلاتی | object: بس سٹاپ", "prediction": "ماما بس سٹاپ پہ ساٰٰئیکل چلاتی ہیں", "references": ["ماما بس سٹاپ پہ ساٰٰئیکل چلاتی ہیں"]}
+{"input": "subject: چھوٹا بھائی | verb: صبح | object: بنیان", "prediction": "چھوٹا بھائی صبح کے وقت بنیان دھونا چاہتا ہے", "references": ["چھوٹا بھائی صبح کے وقت بنیان دھونا چاہتا ہے"]}
+{"input": "subject: داداجان | verb: ڈرائنگ کرتے | object: سٹوری بک", "prediction": "داداجان سٹوری بک پہ ڈرائنگ کرتے ہیں", "references": ["داداجان سٹوری بک پہ ڈرائنگ کرتے ہیں"]}
+{"input": "subject: لڑکی | verb: پینٹنگ کرتی | object: قمیص", "prediction": "لڑکی قمیص کی پینٹنگ کرتی ہے", "references": ["لڑکی قمیص کی پینٹنگ کرتی ہے"]}
+{"input": "subject: بابا | verb: صبح | object: بینگلز", "prediction": "بابا صبح کے وقت بینگلز دھونا چاہتے ہیں", "references": ["بابا صبح کے وقت بینگلز دھونا چاہتے ہیں"]}
+{"input": "subject: ماں | verb: خریدنا | object: ٹی شرٹ", "prediction": "ماں ٹی شرٹ خریدنا چاہتی ہیں۔", "references": ["ماںٹی شرٹ خریدنا چاہتی ہیں۔"]}
+{"input": "subject: لڑکی | verb: - | object: بنیان", "prediction": "لڑکی بنیان پہن کرکھانا بناتی ہے", "references": ["لڑکی بنیان پہن کرکھانا بناتی ہے"]}
+{"input": "subject: لڑکا | verb: اسکیٹنگ کرتا | object: بازار", "prediction": "لڑکا بازار میں اسکیٹنگ کرتا ہے", "references": ["لڑکا بازار میں اسکیٹنگ کرتا ہے"]}
+{"input": "subject: ٹیچر | verb: - | object: ہسپتال", "prediction": "ٹیچر ہسپتال میں ہیں۔", "references": ["ٹیچر ہسپتال میں ہیں۔"]}
+{"input": "subject: بڑے بھائی | verb: کھیلنا | object: بورڈ گیم", "prediction": "بڑے بھائی بورڈ گیم سے کھیلنا چاہتا ہے۔", "references": ["بڑے بھائی بورڈ گیم سے کھیلنا چاہتا ہے۔"]}
+{"input": "subject: بڑی بہن | verb: - | object: کیچپ", "prediction": "بڑی بہن کو کیچپ چاہیے۔", "references": ["بڑی بہن کو کیچپ چاہیے۔"]}
+{"input": "subject: لڑکا | verb: ورزش کرتا | object: پاستا", "prediction": "لڑکا پاستاکھا کر ورزش کرتا ہے", "references": ["لڑکا پاستاکھا کر ورزش کرتا ہے"]}
+{"input": "subject: بڑی بہن | verb: کھانا بناتی | object: چڑیاگھر", "prediction": "بڑی بہن چڑیاگھر میں کھانا بناتی ہے", "references": ["بڑی بہن چڑیاگھر میں کھانا بناتی ہے"]}
+{"input": "subject: میں | verb: کھانا بنانا | object: صبح", "prediction": "میں صبح کا کھانا بناتا ہوں", "references": ["میں صبح کا کھانا بناتا ہوں"]}
+{"input": "subject: استاد | verb: خریدنا | object: کتا", "prediction": "استاد کتا خریدنا چاہتا ہے۔", "references": ["استاد کتا خریدنا چاہتا ہے۔"]}
+{"input": "subject: بڑی بہن | verb: اسکیٹنگ کرتی | object: جوس", "prediction": "بڑی بہن جوس پی کر اسکیٹنگ کرتی ہے", "references": ["بڑی بہن جوس پی کر اسکیٹنگ کرتی ہے"]}
+{"input": "subject: لڑکا | verb: اسکیٹنگ کرتا | object: شام", "prediction": "لڑکا شام کے وقت اسکیٹنگ کرتا ہے", "references": ["لڑکا شام کے وقت اسکیٹنگ کرتا ہے"]}
+{"input": "subject: میں | verb: جانا | object: بابا", "prediction": "میں بابا کے ساتھ جانا چاہتا ہوں۔", "references": ["میں بابا کے ساتھ جانا چاہتا ہوں۔", "میں بابا کے پاس جانا چاہتا ہوں۔"]}
+{"input": "subject: ناناجان | verb: کھانا | object: آئس کریم", "prediction": "ناناجان آئس کریم کھانا چاہتے ہیں۔", "references": ["ناناجان آئس کریم کھانا چاہتے ہیں۔"]}
+{"input": "subject: ناناجان | verb: پسند نہیں | object: چاول", "prediction": "ناناجان کو چاول پسند نہیں ہے۔", "references": ["ناناجان کو چاول پسند نہیں ہے۔"]}
+{"input": "subject: ماما | verb: ورزش کرتی | object: نوڈلز", "prediction": "ماما نوڈلزکھا کر ورزش کرتی ہیں", "references": ["ماما نوڈلزکھا کر ورزش کرتی ہیں"]}
+{"input": "subject: دوست | verb: خریدنا | object: چاول", "prediction": "دوست چاول خریدنا چاہتا ہے۔", "references": ["دوست چاول خریدنا چاہتا ہے۔"]}
+{"input": "subject: دوست | verb: ساٰٰئیکل چلاتے | object: رات", "prediction": "دوست رات کے وقت سائیکل چلاتے ہیں", "references": ["دوست رات کے وقت سائیکل چلاتے ہیں"]}
+{"input": "subject: نانی جان | verb: پہننا | object: پینٹ", "prediction": "نانی جان پینٹ پہننا چاہتی ہیں۔", "references": ["نانی جان پینٹ پہننا چاہتی ہیں۔"]}
+{"input": "subject: بچہ | verb: اسکیٹنگ کرتا | object: سوپ", "prediction": "بچہ سوپ پی کر اسکیٹنگ کرتا ہے", "references": ["بچہ سوپ پی کر اسکیٹنگ کرتا ہے"]}
+{"input": "subject: ناناجان | verb: پسند | object: بسکٹ", "prediction": "ناناجان کو بسکٹ پسند ہے۔", "references": ["ناناجان کو بسکٹ پسند ہے۔"]}
+{"input": "subject: میں | verb: کال | object: ماں", "prediction": "میں ماں کو کال کر رہی ہوں۔", "references": ["میں ماں کو کال کر رہا ہوں۔", "میں ماں کو کال کر رہی ہوں۔"]}
+{"input": "subject: مجھے | verb: نزلہ زکام | object: نہیں", "prediction": "مجھے نزلہ نہیں آ رہا ہے۔", "references": ["مجھے نزلہ زکام نہیں ہے۔"]}
+{"input": "subject: میں | verb: ڈرائنگ کرتا | object: پپی", "prediction": "میں پپی کی ڈرائنگ کرتا ہوں", "references": ["میں پپی کی ڈرائنگ کرتا ہوں", "میں پپی کی ڈرائنگ کرتی ہوں"]}
+{"input": "subject: ماما | verb: پینٹنگ کرتی | object: قمیص", "prediction": "ماما قمیص کی پینٹنگ کرتی ہیں", "references": ["ماما قمیص کی پینٹنگ کرتی ہیں"]}
+{"input": "subject: میں | verb: ڈرائنگ کرتا | object: تتلی", "prediction": "میں تتلی کی ڈرائنگ کرتا ہوں", "references": ["میں تتلی کی ڈرائنگ کرتا ہوں", "میں تتلی کی ڈرائنگ کرتی ہوں"]}
+{"input": "subject: بچہ | verb: ساٰٰئیکل چلاتا | object: دوپہر", "prediction": "بچہ دوپہر کے وقت سائیکل چلاتا ہے", "references": ["بچہ دوپہر کے وقت سائیکل چلاتا ہے"]}
+{"input": "subject: نانی جان | verb: کھیلنا | object: کیچن", "prediction": "نانی جان کیچن میں کھیلنا چاہتی ہیں۔", "references": ["نانی جان کیچن میں کھیلنا چاہتی ہیں۔"]}
+{"input": "subject: میں | verb: ورزش کرتی | object: شلوار", "prediction": "میں شلوار پہن کر ورزش کرتی ہوں", "references": ["میں شلوار پہن کر ورزش کرتی ہوں"]}
+{"input": "subject: ڈاکٹر | verb: جوس | object: -", "prediction": "ڈاکٹر جوس بناتا ہے", "references": ["ڈاکٹر جوس بناتا ہے"]}
+{"input": "subject: بچہ | verb: خوش | object: -", "prediction": "بچہ خوش ہے۔", "references": ["بچہ خوش ہے۔"]}
+{"input": "subject: چھوٹا بھائی | verb: - | object: ٹی شرٹ", "prediction": "چھوٹا بھائی ٹی شرٹ پہن کرکھانا بناتا ہے", "references": ["چھوٹا بھائی ٹی شرٹ پہن کرکھانا بناتا ہے"]}
+{"input": "subject: دادی جان | verb: پسند | object: جوس", "prediction": "دادی جان کو جوس پسند ہے۔", "references": ["دادی جان کو جوس پسند ہے۔"]}
+{"input": "subject: بابا | verb: اسکیٹنگ کرتے | object: شرٹ", "prediction": "بابا شرٹ پہن کر اسکیٹنگ کرتے ہیں", "references": ["بابا شرٹ پہن کر اسکیٹنگ کرتے ہیں"]}
+{"input": "subject: لڑکی | verb: اسکیٹنگ کرتی | object: پیزا", "prediction": "لڑکی پیزا کھا کر اسکیٹنگ کرتی ہے", "references": ["لڑکی پیزا کھا کر اسکیٹنگ کرتی ہے"]}
+{"input": "subject: مجھے | verb: ڈر | object: -", "prediction": "مجھے ڈر لگ رہا ہے۔", "references": ["مجھے ڈر لگ رہا ہے۔"]}
+{"input": "subject: ٹیچر | verb: اتارنا | object: جوتے", "prediction": "ٹیچر جوتے اتارنا چاہتی ہیں۔", "references": ["ٹیچر جوتے اتارنا چاہتی ہیں۔"]}
+{"input": "subject: میں | verb: کھانا بناتی | object: لڑکی", "prediction": "میں لڑکی کے ساتھ کھانا بناتی ہوں", "references": ["میں لڑکی کے ساتھ کھانا بناتی ہوں"]}
+{"input": "subject: دادی | verb: خریدنا | object: ہوائی جہاز", "prediction": "دادی ہوائی جہاز خریدنا چاہتی ہیں۔", "references": ["دادی ہوائی جہاز خریدنا چاہتی ہیں۔"]}
+{"input": "subject: چھوٹی بہن | verb: اسکیٹنگ کرتی | object: سکول", "prediction": "چھوٹی بہن سکول میں اسکیٹنگ کرتی ہے", "references": ["چھوٹی بہن سکول میں اسکیٹنگ کرتی ہے"]}
+{"input": "subject: ڈاکٹر | verb: پسند | object: برگر", "prediction": "ڈاکٹر کو برگر پسند ہے۔", "references": ["ڈاکٹر کو برگر پسند ہے۔"]}
+{"input": "subject: بچہ | verb: ساٰٰئیکل چلاتا | object: سکول", "prediction": "بچہ سکول میں سائیکل چلاتا ہے", "references": ["بچہ سکول میں سائیکل چلاتا ہے"]}
+{"input": "subject: دادا جان | verb: صبح | object: سکرٹ", "prediction": "دادا جان صبح کے وقت سکرٹ دھونا چاہتے ہیں", "references": ["دادا جان صبح کے وقت سکرٹ دھونا چاہتے ہیں"]}
+{"input": "subject: میں | verb: ورزش کرتا | object: باتھ روم", "prediction": "میں باتھ روم میں ورزش کرتا ہوں", "references": ["میں باتھ روم میں ورزش کرتا ہوں"]}
+{"input": "subject: دادی جان | verb: اسکیٹنگ کرتی | object: ٹوپی", "prediction": "دادی جان ٹوپی پہن کر اسکیٹنگ کرتی ہیں", "references": ["دادی جان ٹوپی پہن کر اسکیٹنگ کرتی ہیں"]}
+{"input": "subject: بڑا بھائی | verb: خریدنا | object: ٹی شرٹ", "prediction": "بڑا بھائی ٹی شرٹ خریدنا چاہتا ہے۔", "references": ["بڑا بھائی ٹی شرٹ خریدنا چاہتا ہے۔"]}
+{"input": "subject: چھو ٹا بھائی | verb: کھیلنا | object: ٹیڈی بیئر", "prediction": "چھو ٹا بھائی ٹیڈی بیئر سے کھیلنا چاہتا ہے۔", "references": ["چھو ٹا بھائی ٹیڈی بیئر سے کھیلنا چاہتا ہے۔"]}
+{"input": "subject: داداجان | verb: - | object: کیچپ", "prediction": "داداجان کو کیچپ چاہیے۔", "references": ["داداجان کو کیچپ چاہیے۔"]}
+{"input": "subject: نانا جان | verb: شام | object: سکرٹ", "prediction": "نانا جان شام کے وقت سکرٹ دھونا چاہتے ہیں", "references": ["نانا جان شام کے وقت سکرٹ دھونا چاہتے ہیں"]}
+{"input": "subject: بابا | verb: گرنا | object: صبح", "prediction": "بابا صبح کے وقت گرگئے", "references": ["بابا صبح کے وقت گرگئے"]}
+{"input": "subject: چھوٹی بہن | verb: - | object: پانی", "prediction": "چھوٹی بہن کو پانی چاہیے۔", "references": ["چھوٹی بہن کو پانی چاہیے۔"]}
+{"input": "subject: ٹیچر | verb: - | object: فرائز", "prediction": "ٹیچر کو فرائز چاہیے۔", "references": ["ٹیچر کو فرائز چاہیے۔"]}
+{"input": "subject: میں | verb: تلاش | object: استاد", "prediction": "میں استاد تلاش کر رہی ہوں۔", "references": ["میں استاد تلاش کر رہا ہوں۔", "میں استاد تلاش کر رہی ہوں۔"]}
+{"input": "subject: لڑکا | verb: پینٹنگ کرتا | object: بس سٹاپ", "prediction": "لڑکا بس سٹاپ پہ پینٹنگ کرتا ہے", "references": ["لڑکا بس سٹاپ پہ پینٹنگ کرتا ہے"]}
+{"input": "subject: ماما | verb: سوپ | object: -", "prediction": "ماما سوپ بناتی ہیں", "references": ["ماما سوپ بناتی ہیں"]}
+{"input": "subject: والد | verb: تلاش | object: ماں", "prediction": "والد ماں تلاش کر رہے ہیں۔", "references": ["والد ماں تلاش کر رہے ہیں۔"]}
+{"input": "subject: میں | verb: اسکیٹنگ کرتی | object: سٹیشن", "prediction": "میں سٹیشن پہ اسکیٹنگ کرتی ہوں", "references": ["میں سٹیشن پہ اسکیٹنگ کرتی ہوں"]}
+{"input": "subject: بڑے بھائی | verb: - | object: دانت صاف کرنا", "prediction": "بڑے بھائی دانت صاف کرنا چاہتا ہے۔", "references": ["بڑے بھائی دانت صاف کرنا چاہتا ہے۔"]}
+{"input": "subject: میں | verb: صبح | object: سکارف", "prediction": "میں صبح کے وقت سکارف دھونا چاہتا ہوں", "references": ["میں صبح کے وقت سکارف دھونا چاہتا ہوں", "میں صبح کے وقت سکارف دھونا چاہتی ہوں"]}
+{"input": "subject: چھوٹی بہن | verb: صفائی | object: پارک", "prediction": "چھوٹی بہن پارک کی صفائی کر رہی ہے", "references": ["چھوٹی بہن پارک کی صفائی کر رہی ہے"]}
+{"input": "subject: چھوٹا بھائی | verb: الٹی | object: -", "prediction": "چھوٹا بھائی کو الٹی آ رہی ہے۔", "references": ["چھوٹا بھائی کو الٹی آ رہی ہے۔"]}
+{"input": "subject: ناناجان | verb: ساٰٰئیکل چلاتے | object: چڑیاگھر", "prediction": "ناناجان چڑیاگھر میں ساٰٰئیکل چلاتے ہیں", "references": ["ناناجان چڑیاگھر میں ساٰٰئیکل چلاتے ہیں"]}
+{"input": "subject: چھوٹا بھائی | verb: تیرتا | object: سکول", "prediction": "چھوٹا بھائی سکول میں تیرتا ہے", "references": ["چھوٹا بھائی سکول میں تیرتا ہے"]}
+{"input": "subject: چھوٹا بھائی | verb: ورزش کرتا | object: ٹی شرٹ", "prediction": "چھوٹا بھائی ٹی شرٹ پہن کر ورزش کرتا ہے", "references": ["چھوٹا بھائی ٹی شرٹ پہن کر ورزش کرتا ہے"]}
+{"input": "subject: نانی جان | verb: - | object: یونیفارم", "prediction": "نانی جان یونیفارم پہن کرکھانا بناتی ہیں", "references": ["نانی جان یونیفارم پہن کرکھانا بناتی ہیں"]}
+{"input": "subject: چھوٹا بھائی | verb: پینٹگ کرنا | object: پسند", "prediction": "چھوٹا بھائی پینٹنگ کرنا پسند کرتا ہے", "references": ["چھوٹا بھائی پینٹنگ کرنا پسند کرتا ہے", "بڑی بہن پینٹنگ کرنا پسند کرتی ہے"]}
+{"input": "subject: لڑکا | verb: ساٰٰئیکل چلانا | object: پسند", "prediction": "لڑکا ساٰٰئیکل چلانا پسند کرتا ہے", "references": ["لڑکا ساٰٰئیکل چلانا پسند کرتا ہے"]}
+{"input": "subject: چھوٹی بہن | verb: ورزش کرتی | object: گلفز", "prediction": "چھوٹی بہن گلفز پہن کر ورزش کرتی ہے", "references": ["چھوٹی بہن گلفز پہن کر ورزش کرتی ہے"]}
+{"input": "subject: نانی جان | verb: اسکیٹنگ کرتی | object: شرٹ", "prediction": "نانی جان شرٹ پہن کر اسکیٹنگ کرتی ہیں", "references": ["نانی جان شرٹ پہن کر اسکیٹنگ کرتی ہیں"]}
+{"input": "subject: دادی جان | verb: اتارنا | object: اسکرٹ", "prediction": "دادی جان اسکرٹ اتارنا چاہتی ہیں۔", "references": ["دادی جان اسکرٹ اتارنا چاہتی ہیں۔"]}
+{"input": "subject: داداجان | verb: ڈرائنگ کرتے | object: جرابیں", "prediction": "داداجان جرابوں کی ڈرائنگ کرتے ہیں", "references": ["داداجان جرابوں کی ڈرائنگ کرتے ہیں"]}
+{"input": "subject: ڈاکٹر | verb: - | object: پانی کی بوتل", "prediction": "ڈاکٹر کو پانی کی بوتل چاہیے۔", "references": ["ڈاکٹر کو پانی کی بوتل چاہیے۔"]}
+{"input": "subject: بڑا بھائی | verb: تیرتا | object: ٹی وی روم", "prediction": "بڑا بھائی ٹی وی روم میں تیرتا ہے", "references": ["بڑا بھائی ٹی وی روم میں تیرتا ہے"]}
+{"input": "subject: بچہ | verb: پینٹنگ کرتا | object: کیڑے", "prediction": "بچہ کیڑے کی پینٹنگ کرتا ہے", "references": ["بچہ کیڑے کی پینٹنگ کرتا ہے"]}
+{"input": "subject: میں | verb: پسند | object: کارٹون", "prediction": "میں کوا پسند کرتا ہوں", "references": ["میں کارٹون پسند کرتا ہوں"]}
+{"input": "subject: بڑا بھائی | verb: چائے | object: -", "prediction": "بڑا بھائی چائے بناتا ہے", "references": ["بڑا بھائی چائے بناتا ہے"]}
+{"input": "subject: دوست | verb: اتارنا | object: شلوار", "prediction": "دوست شلوار اتارنا چاہتا ہے۔", "references": ["دوست شلوار اتارنا چاہتا ہے۔"]}
+{"input": "subject: دادا جان | verb: دھونا | object: جوتا", "prediction": "دادا جان جوتا دھونا چاہتے ہیں", "references": ["دادا جان جوتا دھونا چاہتے ہیں"]}
+{"input": "subject: بہن | verb: خریدنا | object: بسکٹ", "prediction": "بہن بسکٹ خریدنا چاہتی ہے۔", "references": ["بہن بسکٹ خریدنا چاہتی ہے۔"]}
+{"input": "subject: بابا | verb: اسکیٹنگ کرتے | object: ہسپتال", "prediction": "بابا ہسپتال میں اسکیٹنگ کرتے ہیں", "references": ["بابا ہسپتال میں اسکیٹنگ کرتے ہیں"]}
+{"input": "subject: ٹیچر | verb: کھانا | object: جیم", "prediction": "ٹیچر جیم کھانا چاہتی ہیں۔", "references": ["ٹیچر جیم کھانا چاہتی ہیں۔"]}
+{"input": "subject: نانی جان | verb: ورزش کرتی | object: شام", "prediction": "نانی جان شام کے وقت ورزش کرتی ہیں", "references": ["نانی جان شام کے وقت ورزش کرتی ہیں"]}
+{"input": "subject: بہن | verb: خریدنا | object: رنگین پنسل", "prediction": "بہن رنگین پنسل خریدنا چاہتی ہے۔", "references": ["بہن رنگین پنسل خریدنا چاہتی ہے۔"]}
+{"input": "subject: بڑی بہن | verb: اتارنا | object: پینٹ", "prediction": "بڑی بہن پینٹ اتارنا چاہتی ہے۔", "references": ["بڑی بہن پینٹ اتارنا چاہتی ہے۔"]}
+{"input": "subject: میں | verb: پینٹگ کرنا | object: کوا", "prediction": "میں کوے کی پینٹنگ کرتا ہوں", "references": ["میں کوے کی پینٹنگ کرتا ہوں", "میں کوے کی پینٹنگ کرتی ہوں"]}
+{"input": "subject: بڑی بہن | verb: کھانا بناتی | object: رات", "prediction": "بڑی بہن رات کا کھانا بناتی ہے", "references": ["بڑی بہن رات کا کھانا بناتی ہے"]}
+{"input": "subject: نانی جان | verb: پینا | object: پانی", "prediction": "نانی جان پانی پینا چاہتی ہیں۔", "references": ["نانی جان پانی پینا چاہتی ہیں۔"]}
+{"input": "subject: ناناجان | verb: ڈرائنگ کرتے | object: چڑیاگھر", "prediction": "ناناجان چڑیاگھر میں ڈرائنگ کرتے ہیں", "references": ["ناناجان چڑیاگھر میں ڈرائنگ کرتے ہیں"]}
+{"input": "subject: چھوٹی بہن | verb: پسند | object: سینڈوچ", "prediction": "چھوٹی بہن کو سینڈوچ پسند ہے۔", "references": ["چھوٹی بہن کو سینڈوچ پسند ہے۔"]}
+{"input": "subject: ماما | verb: پسند نہیں | object: نوڈلز", "prediction": "ماما کو نوڈلز پسند نہیں ہے۔", "references": ["ماما کو نوڈلز پسند نہیں ہے۔"]}
+{"input": "subject: داداجان | verb: ورزش کرتے | object: سوپ", "prediction": "داداجان سوپ پی کر ورزش کرتے ہیں", "references": ["داداجان سوپ پی کر ورزش کرتے ہیں"]}
+{"input": "subject: دادی جان | verb: کھیلنا | object: کمپیوٹر", "prediction": "دادی جان کمپیوٹر سے کھیلنا چاہتی ہیں۔", "references": ["دادی جان کمپیوٹر سے کھیلنا چاہتی ہیں۔"]}
+{"input": "subject: بچہ | verb: پسند نہیں | object: سینڈوچ", "prediction": "بچہ کو سینڈوچ پسند نہیں ہے۔", "references": ["بچہ کو سینڈوچ پسند نہیں ہے۔"]}
+{"input": "subject: ماما | verb: پینٹنگ کرتی | object: بینگلز", "prediction": "ماما بینگلز کی پینٹنگ کرتی ہیں", "references": ["ماما بینگلز کی پینٹنگ کرتی ہیں"]}
+{"input": "subject: دوست | verb: پہننا | object: گلفز", "prediction": "دوست گلفز پہننا چاہتا ہے۔", "references": ["دوست گلفز پہننا چاہتا ہے۔"]}
+{"input": "subject: لڑکا | verb: تیرتا | object: بازار", "prediction": "لڑکا بازار میں تیرتا ہے", "references": ["لڑکا بازار میں تیرتا ہے"]}
+{"input": "subject: بڑی بہن | verb: پینٹنگ کرتی | object: جوتا", "prediction": "بڑی بہن جوتے کی پینٹنگ کرتی ہے", "references": ["بڑی بہن جوتے کی پینٹنگ کرتی ہے"]}
+{"input": "subject: میں | verb: - | object: گلفز", "prediction": "میں گلفز پہن کرکھانا بناتا ہوں", "references": ["میں گلفز پہن کرکھانا بناتا ہوں", "میں گلفز پہن کرکھانا بناتی ہوں"]}
+{"input": "subject: چھوٹا بھائی | verb: پینٹنگ کرتا | object: بنیان", "prediction": "چھوٹا بھائی بنیان کی پینٹنگ کرتا ہے", "references": ["چھوٹا بھائی بنیان کی پینٹنگ کرتا ہے"]}
+{"input": "subject: بابا | verb: گرنا | object: سوپ", "prediction": "بابا سوپ پیتے ہوئے گرگئے", "references": ["بابا سوپ پیتے ہوئے گرگئے"]}
+{"input": "subject: بڑا بھائی | verb: ساٰٰئیکل چلاتا | object: شرٹ", "prediction": "بڑا بھائی شرٹ پہن کر سائیکل چلاتا ہے", "references": ["بڑا بھائی شرٹ پہن کر سائیکل چلاتا ہے"]}
+{"input": "subject: ناناجان | verb: - | object: چاکلیٹ", "prediction": "ناناجان کو چاکلیٹ چاہیے۔", "references": ["ناناجان کو چاکلیٹ چاہیے۔"]}
+{"input": "subject: چھوٹی بہن | verb: پسند | object: ڈبل روٹی جیم", "prediction": "چھوٹی بہن کو ڈبل روٹی جیم پسند ہے۔", "references": ["چھوٹی بہن کو ڈبل روٹی جیم پسند ہے۔"]}
+{"input": "subject: چھوٹے بھائی | verb: بات کرنا | object: چھوٹی بہن", "prediction": "چھوٹے بھائی چھوٹی بہن سے بات کرنا چاہتے ہیں ۔", "references": ["چھوٹے بھائی چھوٹی بہن سے بات کرنا چاہتے ہیں ۔"]}
+{"input": "subject: ڈاکٹر | verb: ورزش کرتا | object: چائے", "prediction": "ڈاکٹر چائے پی کر ورزش کرتا ہے", "references": ["ڈاکٹر چائے پی کر ورزش کرتا ہے"]}
+{"input": "subject: لڑکا | verb: ڈرائنگ کرتا | object: کوا", "prediction": "لڑکا کوے کی ڈرائنگ کرتا ہے", "references": ["لڑکا کوے کی ڈرائنگ کرتا ہے"]}
+{"input": "subject: دادی جان | verb: ڈرائنگ کرتی | object: بازار", "prediction": "دادی جان بازار میں ڈرائنگ کرتی ہیں", "references": ["دادی جان بازار میں ڈرائنگ کرتی ہیں"]}
+{"input": "subject: بابا | verb: ورزش کرتے | object: ٹائی", "prediction": "بابا ٹائی پہن کر ورزش کرتے ہیں", "references": ["بابا ٹائی پہن کر ورزش کرتے ہیں"]}
+{"input": "subject: ماما | verb: صبح | object: ٹائی", "prediction": "ماما صبح کے وقت ٹائی دھونا چاہتی ہیں", "references": ["ماما صبح کے وقت ٹائی دھونا چاہتی ہیں"]}
+{"input": "subject: لڑکی | verb: ساٰٰئیکل چلاتی | object: جوتا", "prediction": "لڑکی جوتا پہن کر سائیکل چلاتی ہے", "references": ["لڑکی جوتا پہن کر سائیکل چلاتی ہے"]}
+{"input": "subject: چھوٹی بہن | verb: کھانا | object: ٹافی", "prediction": "چھوٹی بہن ٹافی کھانا چاہتی ہیں۔", "references": ["چھوٹی بہن ٹافی کھانا چاہتی ہیں۔"]}
+{"input": "subject: دوست | verb: کھیلنا | object: بس سٹاپ", "prediction": "دوست بس سٹاپ پر کھیلنا چاہتا ہے۔", "references": ["دوست بس سٹاپ پر کھیلنا چاہتا ہے۔"]}
+{"input": "subject: لڑکا | verb: ساٰٰئیکل چلاتا | object: گھر", "prediction": "لڑکا گھر میں سائیکل چلاتا ہے", "references": ["لڑکا گھر میں سائیکل چلاتا ہے"]}
+{"input": "subject: بچہ | verb: اداس | object: -", "prediction": "بچہ اُداس ہے۔", "references": ["بچہ اُداس ہے۔"]}
+{"input": "subject: میں | verb: خریدنا | object: سائیکل", "prediction": "میں سائیکل خریدنا چاہتی ہوں۔", "references": ["میں سائیکل خریدنا چاہتا ہوں۔", "میں سائیکل خریدنا چاہتی ہوں۔"]}

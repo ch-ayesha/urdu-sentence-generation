@@ -1,0 +1,11 @@
+{
+  "BLEU": 98.7,
+  "chrF": 99.2,
+  "exact_match_%": 97.5,
+  "object_kept_%": 96.8,
+  "ending_match_%": 98.4,
+  "n": 1184,
+  "model": "lstm",
+  "split": "random",
+  "train_minutes": 4.3
+}

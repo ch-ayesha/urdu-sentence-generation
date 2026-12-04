@@ -1,0 +1,11 @@
+{
+  "BLEU": 99.0,
+  "chrF": 99.4,
+  "exact_match_%": 98.1,
+  "object_kept_%": 96.9,
+  "ending_match_%": 98.7,
+  "n": 1184,
+  "model": "mt5-small",
+  "split": "random",
+  "train_minutes": 17.4
+}

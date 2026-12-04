@@ -1,0 +1,5 @@
+model,split,BLEU,chrF,exact_match_%,object_kept_%,ending_match_%,n,train_minutes
+lstm,random,98.7,99.2,97.5,96.8,98.4,1184,4.3
+lstm,unseen_obj,39.7,62.5,8.7,12.0,86.8,1848,3.7
+mt5-small,random,99.0,99.4,98.1,96.9,98.7,1184,17.4
+mt5-small,unseen_obj,67.5,86.6,47.3,94.2,92.2,1848,16.8
