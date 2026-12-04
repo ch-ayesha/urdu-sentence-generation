@@ -1,0 +1,8 @@
+transformers>=4.46
+datasets
+accelerate
+sentencepiece
+protobuf
+sacrebleu
+pandas
+matplotlib
